@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-30T20:10:25+00:00",
+ "generated_at": "2026-11-30T22:22:51+00:00",
  "rules_version": 4,
  "ticker": "NVDA",
  "asset": {
   "kind": "stock",
   "name": "Nvidia",
   "ipo": null,
-  "sessions": 1003,
+  "sessions": 1002,
   "too_young": false,
   "validated": true,
   "evidence": "tsla_framework"
@@ -49,13 +49,13 @@
   },
   {
    "name": "Realized volatility vs its past year",
-   "value": "127% ann. (p99)",
+   "value": "128% ann. (p100)",
    "score": 1.5,
    "weight": 1.5,
    "lean": "good",
    "note": "NVDA's realized volatility is in the top decile of its own past year. The TSLA-validated framework scores this +1.5 (provisional on NVDA): elevated single-name chaos tended to mark better entries on the calibrated name.",
    "viz": {
-    "pos": 99.2,
+    "pos": 99.6,
     "labels": [
      "quiet year",
      "p90+ scores"
@@ -72,13 +72,13 @@
   },
   {
    "name": "Distance from 52-week high",
-   "value": "37.3%",
+   "value": "36.2%",
    "score": 0.0,
    "weight": 1.0,
    "lean": "good",
    "note": "A 35%+ drawdown - the deep-value zone. Validation showed +13pt over the next quarter on average, but the effect was era-fragile (t=1.1) and narrowly missed the scoring bar. Reads good; scores nothing.",
    "viz": {
-    "pos": 74.6,
+    "pos": 72.4,
     "labels": [
      "at the high",
      "\u221250%"
@@ -112,7 +112,7 @@
   },
   {
    "name": "Market backdrop (VIX & fear)",
-   "value": "VIX 22.0 (p85), F&G 30",
+   "value": "VIX 22.0 (p85), F&G 29",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -128,15 +128,15 @@
   }
  ],
  "fund": {
-  "price": 150.0671,
+  "price": 152.55,
   "as_of": "2026-11-30",
-  "bar": "provisional",
-  "day_change_pct": -0.28,
-  "sma50": 200.83,
-  "sma200": 202.49,
+  "bar": "final",
+  "day_change_pct": 1.37,
+  "sma50": 200.88,
+  "sma200": 202.5,
   "high52w": 239.24,
   "high_label": "52-week high",
-  "drawdown_pct": 37.3,
+  "drawdown_pct": 36.2,
   "series": [
    {
     "d": "2026-03-16",
@@ -1214,7 +1214,7 @@
    },
    {
     "d": "2026-11-30",
-    "c": 150.0671,
+    "c": 152.55,
     "t": "ok",
     "s": 59
    }
@@ -1224,13 +1224,13 @@
  "report_card": {
   "horizon_days": 21,
   "start": "2023-10-27",
-  "end": "2026-11-27",
-  "days_total": 774,
+  "end": "2026-11-30",
+  "days_total": 775,
   "backfilled_days": 711,
   "fg_coverage_start": "2025-12-01",
   "baseline": {
-   "n": 753,
-   "avg_pct": 4.52,
+   "n": 754,
+   "avg_pct": 4.47,
    "median_pct": 3.0
   },
   "bands": [
@@ -1258,15 +1258,15 @@
    {
     "tone": "caution",
     "label": "Worse-than-average zone (score \u2264 44)",
-    "n": 133,
-    "avg_pct": 6.42,
-    "median_pct": 5.96
+    "n": 134,
+    "avg_pct": 6.16,
+    "median_pct": 5.94
    }
   ]
  },
  "income": {
-  "ttm_yield_pct": 0.3465,
-  "tbill_3mo": 4.34
+  "ttm_yield_pct": 0.3409,
+  "tbill_3mo": 4.35
  },
  "distributions": {
   "history": [
@@ -1349,13 +1349,13 @@
  },
  "underlying": {
   "symbol": "NVDA",
-  "price": 150.0671,
-  "sma200": 202.49,
+  "price": 152.55,
+  "sma200": 202.5,
   "above_200d": false
  },
  "vol": {
   "index": "20d realized",
-  "level": 127.3
+  "level": 127.6
  },
  "fomc": {
   "next": "2026-12-09",
@@ -1372,62 +1372,62 @@
   "estimate": false
  },
  "backtest": {
-  "start": "2022-11-30",
+  "start": "2022-12-01",
   "end": "2026-11-30",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 21000.0,
-  "dca_value": 46019.05,
-  "dca_return_pct": 119.14,
-  "dip_value": 45975.12,
-  "dip_return_pct": 118.93,
+  "dca_value": 46767.61,
+  "dca_return_pct": 122.7,
+  "dip_value": 46734.15,
+  "dip_return_pct": 122.54,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 182,
   "winner": "dca"
  },
  "headlines": [
   {
-   "title": "Should You Buy Nvidia Stock Now That Jensen Huang Is Back?",
-   "source": "The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWVFwQV9icnFDWDJlTGQ2YU1XT2VzUGtLM1NCVXh5WXRneVhGa3JVSEdLaE50U01oR0VFeUdEckxRNWVoY2JIUUhqNXBuSkhFR2pjM1ZwQUVvVk45OFdCZG1ybEIyZHJ3LUtlOXVXWTZIbzRwdlhaeE12aW8ycUU0WTJEaWZHUW5tbTkxZHpIZzJxNTlWdHVUUy16bHd1LU40alE?oc=5",
-   "published": "2026-11-30T19:37:13+00:00"
+   "title": "Monolithic Power Systems executives sued over claims of Nvidia chip defects",
+   "source": "Courthouse News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOekZtcHc5RDh5YVoweC1hUmh0UElXVko5WWhkRUJ4ZV91RHRyS3JVdVhucUdQVDRtTkhnTjF2S0xWdzNnbzdiRjdSbkhYQ3pIcVZrbTFXbXdLTW9qbE14OW5sMHdjZDJrMjE2Y1VXdDJKN05WU0otVmd4c25lUXVwbW8xRVFKNkU5bWlaeDRfa2FSQ3M1c2IwYi0zaVEzbW9SY2FnVFBJRzhEbGs?oc=5",
+   "published": "2026-11-30T22:11:17+00:00"
   },
   {
-   "title": "Nvidia vs. Anthropic: There May Only Be Room for 1 Winner",
-   "source": "The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSy1rLXE0SVNWX2dtRXJCWUxzNXlBekRCY01mdGYxb3gzZDNoaXA0TlJpbktPcHk2V3dpbW4wcjZYbDVSSjI0Sm5EN3ctcU1ic0ZVcW1CMGlqV2JpNlRTQW42XzNtSllEUkNHSWdrTWFaVjBPUkxNcVBBcERLcW5wZWtBcG45UGpha18yTVhVZWszQ0lrT25nbWRQbHdIWUE?oc=5",
-   "published": "2026-11-30T19:35:02+00:00"
+   "title": "58% of The Information Readers Oppose Nvidia\u2019s Decision to Reinstate Jensen Huang",
+   "source": "The Information",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR0U4YlQ5TmhOcXdBa2ZpREZzRzE0WTJuRVpjckwwQ2FUaFRRam1fSC1ndW5MVjFxOGhOVjFhQmJSamx5UlgtUVFXTkZNVDkzVmlZU3BjX19fTVRWTXhXLVh2WlpCU1lzRzJfM05LaW9Nb2lrdG5ZYVlpN2FVVDRrSUhicG1nVjJqS3pnUTAxREdGTmZfcTlmSlFHeFV2R29UWE1rcnNJZlhvVEdMaVE?oc=5",
+   "published": "2026-11-30T22:10:00+00:00"
   },
   {
-   "title": "Nvidia Weighs Sweeping Board Shake-Up Following Jensen Huang\u2019s Reinstatement: Report",
-   "source": "Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaUhnZTZmLWtFTWQtelRTdXZ5d2JxTFV0T0xGZkYwS01JWnFJRmpWbGFGYS1NUW01QnZxS2VoQjl6X1FRQjMxLXFsUTE3ZnBGUTZhVWhRdzN3blJXLWZFRmM5WEM3bVg1N2JzMWQtcW55aFpnbzVLZjMtX0F1akg3dWVrLVpPRFNVQ29hME1yUmthVVRpMFhTV2hnTV9NQlB1OWc?oc=5",
-   "published": "2026-11-30T19:29:08+00:00"
+   "title": "The Jensen Huang Nvidia scandal reveals the rot of American business and politics",
+   "source": "America Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOHdDRGVOajd2VVNNbEMzSGVmcFI5bC1uTzFzS3hGUGhHTFNsUVpLWFpPSkZ6M2lUMGdqQTFQN1cwREZyMkdSWklvanlNaTlCUXBrRDhCQVlTbTdUMmMzUFNBczd1RkdheWRCOVBoZjFHQkVkdEFDX2lmY0tDa19lNWRyazNKbjhNT0pDSElaU0JQRVQ3R1MySjFVYzhwX2NYMXNHeTRKVkhKbE05cVBXNUUtWmtxM2pCZXdRT0xkbzBhZnNVVmNFQQ?oc=5",
+   "published": "2026-11-30T22:04:57+00:00"
   },
   {
-   "title": "Nvidia hosts GTC DC event as CEO Jensen Huang testifies across town",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWmtmMHZtZnhTQkZua2JoUC0wVDRLUlVIbUJ1M2xhSVhZbk5lS0ZHU3hOMDVLM0hBZ2MyT0JMdF9KenhVZE1CQm5wV0YyNF9WT1BOZHFoSC1lSDhfcUxDVTdoRnU5RUZ2RXdyNGFzTmZXLTg2RF9GcUhOZkhMQUJpNndjakFyQ25COVRicHo2YjNmYlVZNkdUMDVjdVFEVG9LWkFmeFFkRHA5dm12cG1Vc1NUdEFzS3JpWENkZHlMLTBMVUdabUE?oc=5",
-   "published": "2026-11-30T19:23:55+00:00"
+   "title": "Congressional lawmakers to grill Nvidia\u2019s Huang",
+   "source": "www.localnewslive.com",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdGRJOVd0UExyLUlDZGdYT2lyVmZ6UkY0aVgweWJYdXNNY0FGb0RCV1ZDYnIyY1lUdU84a1lHUGYxVURseDlzS1JHLW1VUjJmdGx4QV9JVDVxS3phbHZfMDkxUW03SEdnRU1FOUtvMmF3TzVjY2N3VlQ2UlVRNXdsQ2xMdjRodUh2NkN0c1NB?oc=5",
+   "published": "2026-11-30T21:55:00+00:00"
   },
   {
-   "title": "How Is AI Affecting Health Insurance Coverage? - Artificial Intelligence (AI) and Health Policy",
-   "source": "KFF",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYnZBb0YydDZYVHZFcnY3YjZZcXZxVkhrakIxMFBUWmxPeTc1R0FsSTY4SzJKdlZ5ZFFQTkdGWXVoTUsycUhxckdtYTJiTnJwbXhYLTRYVVg5UzhXMmRIZVNhcHNtazR2WVk3a0NGVVh1dHJNWWlaYm51YlJVSTh4bzNhWVJxZkY0ZVVFZlpfWHpKZEhSUWNWNA?oc=5",
-   "published": "2026-11-30T19:22:28+00:00"
+   "title": "Congressional committees examine Nvidia's ties to China",
+   "source": "Alaska's News Source",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcVp4MVJfUXh4RlFmQ0ZJdUFMRngtY21rOV9fWEFBOFVkZTBUX2xrMjJ4LWt5bi1pdEFlQkpPZ0JUYnZrOWduT1ZGdDNQN0Z0SWo2VmxiMWItUFRrTkhOdWlSV1FmYVducEpqNjRyT3dlSTd2TGRaYU9BNkJRMmVMOGp1WWVaa3BQWWg3U2JFVU5tMTdhUTU4bTRPckQxby1aUk9jcnln?oc=5",
+   "published": "2026-11-30T21:48:00+00:00"
   },
   {
-   "title": "Is Nvidia a Bargain Buy for Less Than $150? Here's My Honest Take.",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZTFXRExyQkk5aFlGcGlDbTgxcDlENVJyaWxCTndXcDVYZTEyWTZzdkppZ3BBeUZmcGROOEZaeXVjOFRGdU5lM1RQdTBCQjZkSnFJaFlaMll6M21NLV9MZzhuSzJxYUcyYTJETk5Fb2EyVGxBWTRrTHQ4a2pFbEI0Ui1hS0doWVR5M2dfYjNwdnhydDRXRktF?oc=5",
-   "published": "2026-11-30T19:20:02+00:00"
+   "title": "Sen. Kevin Cramer: Nvidia CEO Jensen Huang faces questions on China chip sales",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVENORzUtazNkYjFoUE1SUlp5T3BiU0tHNE5qU1FFSnpEb3JTa29zQ1FZY2pwX2ppcE0xVVFaX2NzaFBfdFVvckVWTlUtQjVLbE9WUm84V0FYY0FqNnFUemZzZmpoX0YwdjRvUlFWbWJhb2Fzd3ZlQWxDNGVqbnJrQXNZM1dzZFcyOUt1ZWViX0cxMkVLMExWcmxYZWo3ZDJJeDYyTkJVeWNfNWMyeFEtTFkyc1BtOFBURXFF?oc=5",
+   "published": "2026-11-30T21:47:36+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-11-30T20:10:26+00:00",
+  "run_at": "2026-11-30T22:22:51+00:00",
   "session": {
    "date": "2026-11-30",
-   "bar": "provisional"
+   "bar": "final"
   },
   "sources": {
    "calendar:CPI": {
@@ -1443,7 +1443,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-11-30T20:08:37+00:00"
+    "as_of": "2026-11-30T22:04:32+00:00"
    },
    "earnings:NVDA": {
     "ok": false,
@@ -1470,95 +1470,95 @@
    "fred:DGS3MO": {
     "ok": true,
     "core": true,
-    "as_of": "2026-11-25"
+    "as_of": "2026-11-27"
    },
    "news:GPIQ": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-11-30T20:04:51+00:00"
+    "as_of": "2026-11-30T22:19:53+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-11-30T20:03:00+00:00"
+    "as_of": "2026-11-30T22:11:37+00:00"
    },
    "news:NVDA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-11-30T19:37:13+00:00"
+    "as_of": "2026-11-30T22:11:17+00:00"
    },
    "news:SPCX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-11-30T20:00:07+00:00"
+    "as_of": "2026-11-30T22:00:00+00:00"
    },
    "news:TSLA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-11-30T20:00:07+00:00"
+    "as_of": "2026-11-30T21:09:00+00:00"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-11-30"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-11-30"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-11-30T19:30Z"
+    "as_of": "2026-11-30T22:11Z"
    },
    "yahoo:NVDA": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-11-30"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-11-30"
    },
    "yahoo:SPCX": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-11-30"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-11-30"
    },
    "yahoo:TSLA": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-11-30"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-11-30"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-11-30"
    },
    "yahoo:^VXN": {
