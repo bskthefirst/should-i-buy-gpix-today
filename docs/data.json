@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-27T21:25:15+00:00",
+ "generated_at": "2026-11-30T12:00:12+00:00",
  "rules_version": 4,
  "ticker": "GPIX",
  "verdict": {
-  "label": "Better-than-usual entry",
-  "summary": "Heavily-weighted rare conditions aligned today - the kind of setup that has historically rewarded buyers. If you have cash earmarked for GPIX, this is a sensible day to deploy it.",
-  "tone": "good",
-  "score": 5.0,
-  "score100": 81,
+  "label": "Mild tailwind - fine day to buy",
+  "summary": "A validated rare condition is in your favor today. Nothing dramatic, but no reason to wait either.",
+  "tone": "ok",
+  "score": 2.5,
+  "score100": 66,
   "weights_max": 8.0
  },
  "meter": {
@@ -17,13 +17,13 @@
  "signals": [
   {
    "name": "VIX vs its own past year",
-   "value": "26.8 (p95)",
-   "score": 1.5,
+   "value": "23.8 (p88)",
+   "score": 0.0,
    "weight": 1.5,
    "lean": "good",
-   "note": "S&P 500 volatility in the top decile of its past year - the one vol band two independent backtests found reliably positive (about +1pt over the next month, so it carries a 1.5 weight).",
+   "note": "S&P 500 volatility elevated vs the past year - option premiums are rich, so the call-selling engine is well paid. Only the top decile scores, but the read is good.",
    "viz": {
-    "pos": 95.3,
+    "pos": 87.7,
     "labels": [
      "calm year",
      "p90+ scores"
@@ -40,13 +40,13 @@
   },
   {
    "name": "VIX term structure (1mo/3mo)",
-   "value": "1.13",
-   "score": 1.0,
+   "value": "1.00",
+   "score": 0.0,
    "weight": 1.0,
    "lean": "good",
-   "note": "VIX curve inverted - genuine panic. The backtest evidence on this band is mixed, but it fires rarely and coincides with real panics, so it keeps a modest 1.0 weight.",
+   "note": "VIX curve flattening - near-term stress building toward the inversions that mark genuine panics. Reads good for a contrarian buyer; points only come at full inversion (1.00+).",
    "viz": {
-    "pos": 100.0,
+    "pos": 74.9,
     "labels": [
      "0.70 calm",
      "1.10 panic"
@@ -63,7 +63,7 @@
   },
   {
    "name": "Are call-sellers overpaid?",
-   "value": "-5.6 pts",
+   "value": "-8.6 pts",
    "score": 0,
    "weight": 0,
    "lean": "bad",
@@ -222,7 +222,7 @@
   },
   {
    "name": "Event calendar",
-   "value": "FOMC in 12d",
+   "value": "FOMC in 9d",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -1316,12 +1316,22 @@
    {
     "d": "2026-11-27",
     "c": 52.98,
-    "t": "good",
-    "s": 81
+    "t": "ok",
+    "s": 66
    }
   ]
  },
  "flips": [
+  {
+   "label": "VIX curve inversion",
+   "direction": 1,
+   "text": "VIX/VIX3M ratio at 1.00 (now 1.00) = inverted vol curve, genuine panic (+6 pts)"
+  },
+  {
+   "label": "Top-decile premiums",
+   "direction": 1,
+   "text": "VIX above 24.5 (now 23.8) = top decile of its past year (+9 pts)"
+  },
   {
    "label": "Extreme credit stress",
    "direction": 1,
@@ -1334,7 +1344,7 @@
   "end": "2026-11-27",
   "days_total": 774,
   "backfilled_days": 706,
-  "fg_coverage_start": "2025-11-28",
+  "fg_coverage_start": "2025-12-01",
   "baseline": {
    "n": 753,
    "avg_pct": 1.5,
@@ -1369,8 +1379,8 @@
   "tbill_3mo": 4.34
  },
  "fx": {
-  "usd_krw": 1333.63,
-  "as_of": "2026-11-27T21:25Z"
+  "usd_krw": 1327.93,
+  "as_of": "2026-11-30T12:00Z"
  },
  "distributions": {
   "history": [
@@ -1499,16 +1509,16 @@
  },
  "vol": {
   "index": "VIX",
-  "level": 26.8
+  "level": 23.81
  },
  "fomc": {
   "next": "2026-12-09",
-  "days_until": 12,
+  "days_until": 9,
   "imminent": false
  },
  "cpi": {
   "next": "2026-12-10",
-  "days_until": 13
+  "days_until": 10
  },
  "backtest": {
   "start": "2023-10-27",
@@ -1526,44 +1536,44 @@
  },
  "headlines": [
   {
-   "title": "Federal Reserve Beige Book Highlights Resilient U.S. Economic Growth And Sticky Inflation",
-   "source": "Crowdfund Insider",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSEx4Ql9xaWJtTkJsU1RfNGlvVnY4bjNid2M0MVBBRW9ERlhDYlFqamtNSGNSeHBTUVdSanRZbHZoa0l4V2ljWTRGYjFmbnZKUjlvTFpzclVMQ1Y2WWhLTE4wMm5qSU9kdEtxb3NRY0V5eVdUMDQ5cDA1MjlBaGJzWW5jMWZhdnI2YjZlSzRoUkdmTVVGTUhydkIxRHhJSHJRWHhFSVhwZEFlRWxmRmZrQ3NGODIzR2JyRzVPN2J6Qkk2Y1FYNHE5Tmh3R1VvX3BKb0F3?oc=5",
-   "published": "2026-11-27T21:03:47+00:00"
+   "title": "Inflation-Linked Bond Bets Sour as Returns Lag Most Since 2022",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOE5VT0o1V0FabXdjVmRUbFExYkYxbGI0bTBBeEZ0NUtab2gtXzhZblR0UjgwelJoYzE4bW1rVjBibGFIYkVWUkVfMFZhbEhqQVlFR3M5b2tnQWlQMHduaExrV0lpS1RuZkI4RWY4eFktSmd0ODJlNm5reGRtaks0N0RsdEg3Tm9BNUY3cGZsLTlXSEkwSm9ZalJxRWt5cmdOVFNWOVlRcGdvZVY1cnpua3I3WQ?oc=5",
+   "published": "2026-11-30T11:50:55+00:00"
   },
   {
-   "title": "US Regulators Raise 2027 Higher-Priced Mortgage Loan Appraisal Threshold to $35,500",
-   "source": "FF News",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNjIzd2V2dElqcTgtVVJrTUlUaUluY29La3Q5RFV2LXZ5TlZ3MzExYnd6WkpjQTVrbXljMGEzWVZoV2RsZ2diMmoxcEdHRkY5dkphU3JraW5YcDROWlYwYTRKVUtjNG93YzJwR0pSTEZJeDd5dXdQZEVNUDd0cjFsRzNtSTNxT2lrbnNHa2toZDVROWRqYjV4RXdOdmFPczBqU0hrWlYyUVZ1Rkk3N2ZQUGRKZw?oc=5",
-   "published": "2026-11-27T20:18:40+00:00"
+   "title": "Bill Ackman Predicts Stock Market Bull Run Through End Of 2026 Despite Recession Warning",
+   "source": "MENAFN.com",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRV9jLTBoUm5jTVdCRW8zS082empRWGtPT1Jxdm0xNkl0dF9GVHQtWFBlaEhFZmhPMjA1YjVHZm5pWUhicFd5VmE3TW9CU0YwLWluYWptRUtKMEQ5aVJuQ1BhbnlOWkF0d2FNd1hVSTVhMF8wakRKdHJrWFk3Q0k2bGNpMU1HTEN5VXlLMkJEcXlNYk5ob3ZHVlllckRWV2h5LWdvbzF3LXU2b2QwQ0p4ako1bFpwMWNDWFE?oc=5",
+   "published": "2026-11-30T11:30:13+00:00"
   },
   {
-   "title": "Federal Reserve and CFPB Set New $76,300 Consumer Protection Thresholds for 2027",
-   "source": "FF News",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORm5JSWNpUW1Eclg0ME9OUk9YQU41SEZ1b1pxSkV2VlhxZnNsWWlZMDFGRC1CWTNiOTBobEpBWU5ua2RhZkYwcjc4QnF1V2cwZzdMYmNzd0Izbk9hZFZpMGdkZW45RHJRXzdZTzl2Zk5HbFJjVmdIc1ZIMzFCVW1RUk9ycGduRlk3WjJzVXdOTE9pOXJkWlVsRDVIa25aYUQ2clozVjBRcFNsYWNlMDA3R2hMWQ?oc=5",
-   "published": "2026-11-27T19:58:40+00:00"
+   "title": "Stocks Rise as Nvidia's Huang Faces Congress",
+   "source": "Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxON2QwV2pVdTNsanpSbV9tTmEzU1NXUDN2VGlTRndTVFM3WEhKV2NTM195Q25MTThjNnJGbDNxaG9Ld1lVRjNtSzVVSzRWRm1jMFBoV1hzV3AwZlhmMGpBejYyZG5UYVh4TkhFX2NjQThRZ3BVNXRtX2lvT29OMlA5Z2U4aVlmdw?oc=5",
+   "published": "2026-11-30T11:29:15+00:00"
   },
   {
-   "title": "USD to EUR Forecast: Can the US Dollar Reach Parity With the Euro in 2027?",
-   "source": "CryptoRank",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc1ZWb18tWkhPYlVnQzA1N1FzazE2dHMwSlBjMGxORGI3VFJrQVBUR2tsQXZra3BUMmIyaVBhV1g2UGE3VEhfM21MMjFGOGZEU3N3S0tfVUkwdE5qRFJiMmZhdUFFZU5MZWlrbUEzOU5xWFFmMFFkZWNTSThIcXFFNlU2NHhQQ0lsZ0l2dDRhalFvMXExZ1NtUUhrM2ZFOGNibHZoSFZZTEM2MWtUVTBV?oc=5",
-   "published": "2026-11-27T19:46:30+00:00"
+   "title": "Wall St futures rise as AI trade steadies after volatile run",
+   "source": "WTVB",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEoyZThXOXdfV29nSy0tLXFoS29qRmh1ajhFQmNWbm81Qmc0cWRZNTNXQTJ6TkUyY1QxUWhfMFZRRmxBVTFNckc2WHpkOXprcFhkekdiUkIySlh4THZYZDZ0UlVLd3pzcXZqNWJvb3pWVVhxTlVwaWxOM3BxQ0Fmc2pqS0k3WVdEbGttcGs4RG1rTEE0V1E?oc=5",
+   "published": "2026-11-30T11:16:22+00:00"
   },
   {
-   "title": "Inflation is squeezing Americans so bad grocery bills are reason Black Friday shoppers cut back",
-   "source": "Fortune",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa3doN0lsQmtPZ2VxQlZGS3hlNTlHbnd1ZVN3V3ZfOXR6SEwtUEpfcmFXUEUzdVlPa2FvSWc2cEl3QktMRnJUZ0F2Vm1lTVV6eE1QSVlWUHhHcU12VndYSzRrU3J3NEFRd2M0ODFNcHA3OUN1eEhDT2oyMUROcV9lWEV3Y3dsT1FsbjZmYmU3dnhtY001M1czUENaNDRkVzN0Tl9oRTBKZmdOSDlueEFqemxRcy11QnF5SDJhSV9WYzZRZW9DMDhNZnFDZjU?oc=5",
-   "published": "2026-11-27T19:37:00+00:00"
+   "title": "Here\u2019s what JPMorgan says would make it more confident in a stock market rally",
+   "source": "StreetInsider",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcVFmUEhJQUZETnY5b3Itenh1d3d0OVYzX0w2LUwtLTVRejFyaEhTUks4OEJlMmNxYk1yclJnS1NuNkNHTUtidWtobnpONFE1bGJZSWxNS0J1UjNoR1M0czctNmM1UjVyV1o5M2RXMmlPeEVNMW1BeHE5eVhnb21vcWt0aE5zN2xjS1NFM0JCWG52LWZXUHJtNDR3SlQ2OTdVeFJ0dS1wTjlOMUp3Q2Rja1RfOU1GT0dNVG1rNXhUbEVXb3R6VDhyLTE1b19zcVBWUkdKTlNTWQ?oc=5",
+   "published": "2026-11-30T11:11:20+00:00"
   },
   {
-   "title": "Economic Rundown: Stronger Growth, a Brighter Consumer Outlook, and Stubborn Cost Pressures",
-   "source": "Small Business & Entrepreneurship Council",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzUFNwaWVpRm01alQyUTgtdWthTmFJZW05a3R5SVhSLW5TblFDaXZZSHlscG5Za250Q3Y0MFR0WlBrY3pKbGNUV3Z3Z093VmtSU3c?oc=5",
-   "published": "2026-11-27T18:54:24+00:00"
+   "title": "US Dollar Index (DXY) nears 20-month highs on AI recovery and Fed tightening bets",
+   "source": "www.tmgm.com",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTTU2SG84QnZIUV94R2p1WEYyb0NGMDNqYXZwdDgtLWlhMjUwWnhfS3V0ZXktd2lkenVlZzJnMkZza0tZMHh2MGlNMGtRRUdaZ1IwRHY4bTAzX041WVZQOXdBWGtEbXd0NkVYRkRGSTZvYTdrcjdGMm8tbzE2V0xnR05XZHpjT3piY3ZDbFBxZkYydVhCcGhBTEc3OGtxMFNBOEZnbGpVV1ZHa1BlUFMzbE9YU09OX2lxU21yUGlwb3lNYnJuNVh2aTZSNm1GSE1PRThTdjdTajdOdVJyR3pqakFB?oc=5",
+   "published": "2026-11-30T11:03:37+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-11-27T21:25:15+00:00",
+  "run_at": "2026-11-30T12:00:12+00:00",
   "session": {
    "date": "2026-11-27",
    "bar": "final"
@@ -1582,7 +1592,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-11-27T21:07:48+00:00"
+    "as_of": "2026-11-30T11:40:16+00:00"
    },
    "fred:BAMLH0A0HYM2": {
     "ok": true,
@@ -1598,7 +1608,7 @@
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-11-27T21:03:47+00:00"
+    "as_of": "2026-11-30T11:50:55+00:00"
    },
    "yahoo:GPIX": {
     "ok": true,
@@ -1609,7 +1619,7 @@
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-11-27T21:25Z"
+    "as_of": "2026-11-30T12:00Z"
    },
    "yahoo:SPY": {
     "ok": true,
@@ -1621,7 +1631,7 @@
     "ok": true,
     "core": true,
     "bar": "prior_close",
-    "as_of": "2026-11-26"
+    "as_of": "2026-11-27"
    },
    "yahoo:^VIX3M": {
     "ok": true,
