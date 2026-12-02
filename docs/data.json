@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T20:10:14+00:00",
+ "generated_at": "2026-12-02T12:00:10+00:00",
  "rules_version": 4,
  "ticker": "GPIX",
  "verdict": {
@@ -23,7 +23,7 @@
    "lean": "good",
    "note": "S&P 500 volatility elevated vs the past year - option premiums are rich, so the call-selling engine is well paid. Only the top decile scores, but the read is good.",
    "viz": {
-    "pos": 72.9,
+    "pos": 72.8,
     "labels": [
      "calm year",
      "p90+ scores"
@@ -46,7 +46,7 @@
    "lean": "neutral",
    "note": "Normal upward-sloping VIX curve. No unusual near-term fear.",
    "viz": {
-    "pos": 57.1,
+    "pos": 56.7,
     "labels": [
      "0.70 calm",
      "1.10 panic"
@@ -63,7 +63,7 @@
   },
   {
    "name": "Are call-sellers overpaid?",
-   "value": "-12.9 pts",
+   "value": "-13.0 pts",
    "score": 0,
    "weight": 0,
    "lean": "bad",
@@ -121,13 +121,13 @@
   },
   {
    "name": "GPIX vs 50-day average",
-   "value": "-2.6%",
+   "value": "-2.5%",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
    "note": "Below its 50-day average (distributions reinvested). Shown for the curious - the audits found no predictive value either way in this line, so the read is a firm neutral.",
    "viz": {
-    "pos": 28.3,
+    "pos": 29.2,
     "labels": [
      "\u22126%",
      "+6%"
@@ -173,7 +173,7 @@
    "lean": "neutral",
    "note": "GPIX yields comfortably more than cash - the normal state of affairs.",
    "viz": {
-    "pos": 42.9,
+    "pos": 43.1,
     "labels": [
      "no edge over cash",
      "+10 pts"
@@ -194,13 +194,13 @@
   },
   {
    "name": "Fear & Greed index",
-   "value": "35 (fear)",
+   "value": "31 (fear)",
    "score": 0.0,
    "weight": 1.0,
    "lean": "good",
    "note": "Fear is the dominant mood - a mild contrarian positive, though short of the <=25 extreme that scores.",
    "viz": {
-    "pos": 35.2,
+    "pos": 30.8,
     "labels": [
      "extreme fear",
      "extreme greed"
@@ -222,7 +222,7 @@
   },
   {
    "name": "Event calendar",
-   "value": "FOMC in 8d",
+   "value": "FOMC in 7d",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -230,10 +230,10 @@
   }
  ],
  "fund": {
-  "price": 53.2701,
+  "price": 53.28,
   "as_of": "2026-12-01",
-  "bar": "provisional",
-  "day_change_pct": 0.09,
+  "bar": "final",
+  "day_change_pct": 0.11,
   "sma50": 54.95,
   "sma200": 54.37,
   "high52w": 56.67,
@@ -1315,7 +1315,7 @@
    },
    {
     "d": "2026-12-01",
-    "c": 53.2701,
+    "c": 53.28,
     "t": "ok",
     "s": 59
    }
@@ -1323,14 +1323,14 @@
  },
  "flips": [
   {
+   "label": "Extreme fear",
+   "direction": 1,
+   "text": "Fear & Greed at 25 or below (now 31) = extreme fear, a contrarian buy zone (+6 pts)"
+  },
+  {
    "label": "VIX curve inversion",
    "direction": 1,
    "text": "VIX/VIX3M ratio at 1.00 (now 0.93) = inverted vol curve, genuine panic (+6 pts)"
-  },
-  {
-   "label": "Extreme fear",
-   "direction": 1,
-   "text": "Fear & Greed at 25 or below (now 35) = extreme fear, a contrarian buy zone (+6 pts)"
   },
   {
    "label": "Top-decile premiums",
@@ -1346,14 +1346,14 @@
  "report_card": {
   "horizon_days": 21,
   "start": "2023-10-27",
-  "end": "2026-11-30",
-  "days_total": 775,
+  "end": "2026-12-01",
+  "days_total": 776,
   "backfilled_days": 706,
-  "fg_coverage_start": "2025-12-01",
+  "fg_coverage_start": "2025-12-02",
   "baseline": {
-   "n": 754,
-   "avg_pct": 1.49,
-   "median_pct": 1.88
+   "n": 755,
+   "avg_pct": 1.48,
+   "median_pct": 1.87
   },
   "bands": [
    {
@@ -1373,19 +1373,19 @@
    {
     "tone": "neutral",
     "label": "No edge either way (score ~50)",
-    "n": 551,
+    "n": 552,
     "avg_pct": 1.09,
     "median_pct": 1.53
    }
   ]
  },
  "income": {
-  "ttm_yield_pct": 8.64,
-  "tbill_3mo": 4.35
+  "ttm_yield_pct": 8.63,
+  "tbill_3mo": 4.32
  },
  "fx": {
-  "usd_krw": 1326.66,
-  "as_of": "2026-12-01T20:10Z"
+  "usd_krw": 1328.3,
+  "as_of": "2026-12-02T10:06Z"
  },
  "distributions": {
   "history": [
@@ -1489,12 +1489,8 @@
   "ttm_sum": 4.6,
   "last_ex": "2026-11-02",
   "last_amount": 0.39,
-  "next_ex_estimate": "2026-12-01",
+  "next_ex_estimate": "2027-01-04",
   "upcoming": [
-   {
-    "ex": "2026-12-01",
-    "last_buy": "2026-11-30"
-   },
    {
     "ex": "2027-01-04",
     "last_buy": "2026-12-31"
@@ -1502,28 +1498,32 @@
    {
     "ex": "2027-02-01",
     "last_buy": "2027-01-29"
+   },
+   {
+    "ex": "2027-03-01",
+    "last_buy": "2027-02-26"
    }
   ],
   "is_estimate": true
  },
  "underlying": {
   "symbol": "SPY",
-  "price": 739.1599,
+  "price": 739.05,
   "sma200": 733.89,
   "above_200d": true
  },
  "vol": {
   "index": "VIX",
-  "level": 19.29
+  "level": 19.26
  },
  "fomc": {
   "next": "2026-12-09",
-  "days_until": 8,
+  "days_until": 7,
   "imminent": false
  },
  "cpi": {
   "next": "2026-12-10",
-  "days_until": 9
+  "days_until": 8
  },
  "backtest": {
   "start": "2023-10-27",
@@ -1531,57 +1531,57 @@
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 16300.0,
-  "dca_value": 20148.05,
-  "dca_return_pct": 23.61,
-  "dip_value": 20002.19,
-  "dip_return_pct": 22.71,
+  "dca_value": 20151.79,
+  "dca_return_pct": 23.63,
+  "dip_value": 20005.9,
+  "dip_return_pct": 22.74,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 36,
   "winner": "dca"
  },
  "headlines": [
   {
-   "title": "Morgan Stanley\u2019s Mike Wilson Says the Stock Market Correction Is Over",
+   "title": "Mike Wilson Says \u201cthe Market Has Done Much of the Fed\u2019s Work for It\u201d",
    "source": "24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNkF1UXlkbWp1WUlmZG02QnpOMlBCMWhjdlNmTUViQlVYWnNLbXFpdGtiYjJEOU9BcXFrelJJRTV1azA4SWxELWtybFhvd1FaOE44V1pwdEFqUzdMRTNySGwtTm9sZm0tbm9OT1duVjM2N2lJS0dZeC1iYVdaUkxhSmtRYUFPMTRmZWE4Y2c5RGlyTVBtem0zWXhTOGMxcWtHTHA3X0oxRFZsTnFxZUl3bkNB?oc=5",
-   "published": "2026-12-01T20:02:00+00:00"
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVozYzQtcGlJRUlQS2lPQlU4X1F5QkFia2VmZ1EyU0ZKS1NRZ2tLenQyX08tRERPRkhRY0JsNG5DZ1plOWVfbnRFVGRxM3FxVDJLM19PNGZXSnBPQkZxY2s4RGE1MXdZZHR6Yk16RXgzTHpPRC03VnFpRlVhTHBQaFE2bFJUYUVfTEtvZ1MzNjUyLVNJdDZxQk1kVFB2TWNBalViY2h2Y1R6LTV2dWc?oc=5",
+   "published": "2026-12-02T11:47:00+00:00"
   },
   {
-   "title": "\u2018The Fed Isn\u2019t Controlling Inflation, It\u2019s Creating It\u2019: Grant Cardone Takes Aim at Kevin Warsh\u2019s Central",
-   "source": "Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQaXdEMTBVd0RtUUtOY2drRFZmakFmTWdrNWt0bktsR3NMXy14VmlnZjZ3RUZDdWJkajVCZXlhNmtyQlBMNm5tc3NDS3ZCdWxnZkRPY1JRSDNtSEdDODY3MTdSX1QxT2pfd2RmblF5MVV6bGVRelNOcmd6T0xDSGd1ZU9DMTVBMndFMVVjVmZOU1RiTE83WkNfV1QzZXc3N1g5aE9QbEdWdmlkbVJBRXlSc3R0Sm14X2pwUWc1MERMRUVlbWJBQTVZLW9iVmJ3M3ZtNl9tU1VUUUxfakl4X05iak5XeThVNzJ2N1dNT1FEZjBvc2lQM04xT3NhbWVTZVlKdGVkMFl2UXE2ODdRcjVQaUNR?oc=5",
-   "published": "2026-12-01T20:00:07+00:00"
+   "title": "US Dollar Index Hits 21-Month High as Japanese Yen Breaks 161 and Taiwan Dollar Slips Below 33 in Intraday Trading",
+   "source": "finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FcGx3VE95aWJzU0YxU3ZyUE5UMzgzRERFbldfdDBNMVRHX0N1dTVvVHpfMzAya3lBeXFIUmlsZkpsZ2NZX2FoNjhtV045bXdianBuaXlfUWRPa1hwZkNxblhVZW52NGh4dmluaFJDeGk3SE8zS2c?oc=5",
+   "published": "2026-12-02T11:25:00+00:00"
   },
   {
-   "title": "Fed's Warsh is 'about to make a big mistake' straight out of Europe's 2011 playbook, Apollo's Sl\u00f8k warns",
-   "source": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RN1hFaXYtR3M1d21YYk1oNURVM0Q4ekdpbnpCZEVUUE9fbUNaTnh2OVZIejVIeXZqV3JjbjQtQWdyX3ZkZjJ1M244VFlDVUh1eFNJ?oc=5",
-   "published": "2026-12-01T19:54:56+00:00"
+   "title": "Federal Reserve finalises FedNow rule allowing intermediaries in payment chains",
+   "source": "London Daily News",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXpYVmRhSGdPbTlJSFBlaUUwb2ZCTG1uazg0S2ZtUmlMSE9ZWUNsblZyVjd5bWxxbHl5OXE4d2JGRnczbU9KWHpURVEzMTZwZTVGdTFrM3BjX1NCaDRlcHZJUDBBUncyTWNFaHIwWWRabXh0YWF3QnlnQzVQLWtpSVI1NmpIN1F1YnUwWWFRcTUya3JIWXBQMGZoNnp5by1kUEpRQl96T3N6UTg0bXc?oc=5",
+   "published": "2026-12-02T11:14:39+00:00"
   },
   {
-   "title": "Stock Market Update \u2013 December 1, 2026, at 2:30 PM ET",
-   "source": "www.stl.news",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aUW9XbEVVVjNUa2FjWDFVNnFUNkpwSGZxX1VoQnhfZ3VhRExCRG5hejZGTWZnTkdwczJTVkgxYWF3VTVHb3BjUDhCaGlfSHZhNG1oZlNEZVlzZGFlR0xRRi00eEREbVpqQ2dqbWtmRFMwTFQ2dXc?oc=5",
-   "published": "2026-12-01T19:33:21+00:00"
+   "title": "Sticky inflation, an El Ni\u00f1o food shock and a yield-curve inversion: What could catch investors by surprise in 2027",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUEI2TlJFbnFtQURKc1JFdVNBWGVLc2loSS1yWWljX1BySHdKNF83alptNnA2NmdLRU1MemtnOVluUWFYc2l4czltWEhDeFctLWNNS3Zhd2ZpOFJrUFhnNGtNd3lnR1JMR3VRNGVLc3cwYW1aZklkck1ibnkwRllrUHY5ZUVhOTVTNFFVTHVYcHpRU283Z1p5RWlYV1g3MGs0bnhXQVR1M1ppT21qRHo4b0FJUGo5ZkNlQ0JCTnlqaW1FbjVlVnFnN3RnY3h2a0Y5V3A4dFc5SGU4NGJsMFdoNkhSajBIeGFCNGtCaw?oc=5",
+   "published": "2026-12-02T11:05:00+00:00"
   },
   {
-   "title": "Apollo's Torsten Slok Warns Fed Against 2011-Style Rate Hike Before Decision - News and Statistics",
-   "source": "IndexBox",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSjRYRmcwOHRnMjlpMDB5dnpyMHdQZDdwODJfUFFlVnprUFU1WjRQcWU5dkF4MWlTcnBZSEZCNzhBWkxzeXdBLTJheXFfT3MySlVvalpsbWJ4UHZLSGhwclFiN1YxN0VwUHRkejllWEJMZ19GeHFDSDQyczQ0aDhNQXJ5SEUxU3VuVHQ1LTFzTWNXTHMyQVZOY0s0RUJjOTRlSXdPcEpWYUJzMk9udld6N1J0YlBINUs0QUJlTmthd2NnbmhaaE1obldCcGdsVUVXT0M2Ui0xbHJsdw?oc=5",
-   "published": "2026-12-01T19:10:48+00:00"
+   "title": "US Stocks Drop as Huang Draws Lawmaker Criticism: Markets Wrap",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk9nVkhPY25TZERJT1hiT3JwbENQbUVyS3JfMVVmTXIwdS0yekthVnZ2NGtSS3FFNFdBVm9vQ3MxU3o3VkxNTW9NLTlDeUFCN2MxS2h4aVE3RHJfMGRjY1hldDFJeEVsOTZ1ZjhfSjNOdmVydWJ3TXpNenAyWmRheTZUb1lyaFBqR0hqNmU3X1RsRXZq?oc=5",
+   "published": "2026-12-02T10:52:45+00:00"
   },
   {
-   "title": "Apollo's Sl\u00f8k Warns a December Fed Hike Would Repeat Europe's 2011 Error",
-   "source": "BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rTlMxaGc0RDZkdTVlNGNFbGlrb2FNWVBpdEFXc1VNQkxHNVFIT0xyZ1dRODRnMUU0UW5kN1ctY0hpNU8tOWVPSmZsLXNvZFZ3M2Zpdi14QnFld25RbmlDSUo4eEZBUWFuTjM5Ulk3aUpRZWVDcHc?oc=5",
-   "published": "2026-12-01T19:05:00+00:00"
+   "title": "Gold Lost Over Rs 12,000 In A Month. Should You Buy The Dip Or Wait For The Fed?",
+   "source": "NDTV Profit",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQzMteUMzNnBLM3M3aG05MHdfYk1HTUZLUXEtQzZPXzB5aE9kYS1RVXBsMGRjbVlDMWdmdmFRTFh6aHVIV0FwNDRWbUZrSUNBQUh2Zi1SN2tqdkZoR2V2UnFrdFlRX043VG9MVk0wTHY4RnBXU2thVFc0NGUtSzR4QkFveVFkRUJLNUNwVFBMS0NQMkVMcjhFV3h4bUZZS2hKdVhiTDZodnZ1UGdBVTBvT1lSZkZreGk4bDNnWC1oMNIBxwFBVV95cUxPaDBrNG1Oc05QUlZVYXBHZzROSlgyUmR0bmVxaGJfRENZQ2NKWS1JNmFBZVlBTGxmZW9QLVdyNWswcGhUT0RjQW5PTExwRTNnTnNyM0tpWUFObkdLMVZYYlBFRFhaR3ByMTVGZ3NRSXdCRFlxVnBRek50NC1MTEtvcWhHUXloWjVKRmVDcnJPd0RYWmNuZ1llY1BSTzlyYUZFRWhsbmxJUk02eERIT2pKaHVjcG8tcWtScUxMVlItWHVCaUlPZm5J?oc=5",
+   "published": "2026-12-02T10:34:20+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-01T20:10:15+00:00",
+  "run_at": "2026-12-02T12:00:10+00:00",
   "session": {
    "date": "2026-12-01",
-   "bar": "provisional"
+   "bar": "final"
   },
   "sources": {
    "calendar:CPI": {
@@ -1597,7 +1597,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-01T20:05:16+00:00"
+    "as_of": "2026-12-02T11:42:16+00:00"
    },
    "fred:BAMLH0A0HYM2": {
     "ok": true,
@@ -1607,41 +1607,41 @@
    "fred:DGS3MO": {
     "ok": true,
     "core": true,
-    "as_of": "2026-11-27"
+    "as_of": "2026-11-30"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-01T20:02:00+00:00"
+    "as_of": "2026-12-02T11:47:00+00:00"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-01"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-01T20:10Z"
+    "as_of": "2026-12-02T10:06Z"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-01"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "prior_close",
     "as_of": "2026-12-01"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-01"
    }
   },
