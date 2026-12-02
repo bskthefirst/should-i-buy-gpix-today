@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T12:00:20+00:00",
+ "generated_at": "2026-12-02T22:40:29+00:00",
  "rules_version": 4,
  "ticker": "NVDA",
  "asset": {
@@ -26,13 +26,13 @@
  "signals": [
   {
    "name": "Short-term pullback (reversal)",
-   "value": "-5.1% in 5 sessions",
+   "value": "no pullback",
    "score": 0.0,
    "weight": 2.0,
    "lean": "neutral",
    "note": "No qualifying pullback. Scores after 3 straight down closes (+1.0) or a 12%+ five-session drop (+2.0) \u2014 thresholds from the TSLA validation (high-vol single name), applied here provisionally. The index's milder \u22123% band is not used.",
    "viz": {
-    "pos": 66.2,
+    "pos": 84.3,
     "labels": [
      "\u221215% in 5d",
      "flat"
@@ -49,13 +49,13 @@
   },
   {
    "name": "Realized volatility vs its past year",
-   "value": "128% ann. (p100)",
+   "value": "128% ann. (p99)",
    "score": 1.5,
    "weight": 1.5,
    "lean": "good",
    "note": "NVDA's realized volatility is in the top decile of its own past year. The TSLA-validated framework scores this +1.5 (provisional on NVDA): elevated single-name chaos tended to mark better entries on the calibrated name.",
    "viz": {
-    "pos": 99.6,
+    "pos": 99.2,
     "labels": [
      "quiet year",
      "p90+ scores"
@@ -72,13 +72,13 @@
   },
   {
    "name": "Distance from 52-week high",
-   "value": "34.5%",
+   "value": "36.6%",
    "score": 0.0,
    "weight": 1.0,
-   "lean": "neutral",
-   "note": "A 20-35% drawdown - past the falling-knife band, short of deep value. 16 years of history show no reliable edge either way in this no-man's-land.",
+   "lean": "good",
+   "note": "A 35%+ drawdown - the deep-value zone. Validation showed +13pt over the next quarter on average, but the effect was era-fragile (t=1.1) and narrowly missed the scoring bar. Reads good; scores nothing.",
    "viz": {
-    "pos": 69.0,
+    "pos": 73.2,
     "labels": [
      "at the high",
      "\u221250%"
@@ -112,7 +112,7 @@
   },
   {
    "name": "Market backdrop (VIX & fear)",
-   "value": "VIX 19.3 (p73), F&G 31",
+   "value": "VIX 18.4 (p63), F&G 32",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -128,22 +128,16 @@
   }
  ],
  "fund": {
-  "price": 156.67,
-  "as_of": "2026-12-01",
+  "price": 151.72,
+  "as_of": "2026-12-02",
   "bar": "final",
-  "day_change_pct": 2.7,
-  "sma50": 199.47,
-  "sma200": 202.37,
+  "day_change_pct": -3.16,
+  "sma50": 197.93,
+  "sma200": 202.21,
   "high52w": 239.24,
   "high_label": "52-week high",
-  "drawdown_pct": 34.5,
+  "drawdown_pct": 36.6,
   "series": [
-   {
-    "d": "2026-03-17",
-    "c": 181.93,
-    "t": "caution",
-    "s": 41
-   },
    {
     "d": "2026-03-18",
     "c": 180.4,
@@ -1217,6 +1211,12 @@
     "c": 156.67,
     "t": "ok",
     "s": 59
+   },
+   {
+    "d": "2026-12-02",
+    "c": 151.72,
+    "t": "ok",
+    "s": 59
    }
   ]
  },
@@ -1224,14 +1224,14 @@
  "report_card": {
   "horizon_days": 21,
   "start": "2023-10-27",
-  "end": "2026-12-01",
-  "days_total": 776,
+  "end": "2026-12-02",
+  "days_total": 777,
   "backfilled_days": 711,
   "fg_coverage_start": "2025-12-02",
   "baseline": {
-   "n": 755,
-   "avg_pct": 4.44,
-   "median_pct": 3.0
+   "n": 756,
+   "avg_pct": 4.4,
+   "median_pct": 2.98
   },
   "bands": [
    {
@@ -1251,9 +1251,9 @@
    {
     "tone": "neutral",
     "label": "No edge either way (score ~50)",
-    "n": 403,
-    "avg_pct": 2.81,
-    "median_pct": 1.4
+    "n": 404,
+    "avg_pct": 2.75,
+    "median_pct": 1.37
    },
    {
     "tone": "caution",
@@ -1265,7 +1265,7 @@
   ]
  },
  "income": {
-  "ttm_yield_pct": 0.3319,
+  "ttm_yield_pct": 0.3427,
   "tbill_3mo": 4.32
  },
  "distributions": {
@@ -1345,13 +1345,13 @@
  },
  "underlying": {
   "symbol": "NVDA",
-  "price": 156.67,
-  "sma200": 202.37,
+  "price": 151.72,
+  "sma200": 202.21,
   "above_200d": false
  },
  "vol": {
   "index": "20d realized",
-  "level": 128.5
+  "level": 127.9
  },
  "fomc": {
   "next": "2026-12-09",
@@ -1368,61 +1368,61 @@
   "estimate": false
  },
  "backtest": {
-  "start": "2022-12-02",
-  "end": "2026-12-01",
+  "start": "2022-12-05",
+  "end": "2026-12-02",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
-  "invested": 21000.0,
-  "dca_value": 48044.76,
-  "dca_return_pct": 128.78,
-  "dip_value": 48070.09,
-  "dip_return_pct": 128.91,
+  "invested": 20900.0,
+  "dca_value": 45624.75,
+  "dca_return_pct": 118.3,
+  "dip_value": 45599.11,
+  "dip_return_pct": 118.18,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 182,
-  "winner": "dip"
+  "winner": "dca"
  },
  "headlines": [
   {
-   "title": "Nvidia CEO Jensen Huang gives unconvincing testimony to Congress behind closed doors",
-   "source": "Le Monde.fr",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTkoxRWt0cGVBU2dSMEppbUdrNFp3a25sa0szajZYVDZSdExJZDE1cFhybjhKTmJDQWxXZEM3NUFzR1YzeTFGd1pJNy1Rc25EWnIyYnJrcTBWampkUG1mQTlpSWZEcmZoMGtiX21PaTVKOVhQbVJRdGNrcVJMLWFYT0VteGR6dzNaVjZYMGtyanh5T0dBaW5haGJVVmVWVkdXczV2YTJaRmhGTk9HR1l1VGJWeTBTUGFQaDlicTNyMGx4Ty00YnB3Z0MxLVUxR1o3WlVPN2UyR0cteUprVWdiM2lUVVk0d1RZakxlajRfQQ?oc=5",
-   "published": "2026-12-02T11:52:54+00:00"
+   "title": "Nvidia's Huang meets with top Democrat on House Intelligence Committee, drawing GOP chair's ire",
+   "source": "CBS News",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdFBzcXlaZnZfMjduUWxtQV94LVZSQlNycGRPajhrQjZLZGRtUlRaZEZNSzUtVWNkLTN0SENtc3VmM0NsQmtwZHdGV1hlYVpkWkpQckZZMG5nSVJCMF90OTM3akxfSFo2bVY4NUhUMkNRR2p4UWVJaUFCcjlfRG9Ha1hFQVpRM2Y5TUhJ?oc=5",
+   "published": "2026-12-02T22:34:03+00:00"
   },
   {
-   "title": "Nvidia CEO Jensen Huang denies he suspected that Alice Huang was a Chinese spy in testimony on Capitol Hill",
-   "source": "KTNN",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZ0pWdTRocVdaM0xxYlFvanhyUFE4cFlONndxNHB0b0Q2eC1ndEdmLWtKbnpVOV9RWlNjQmFrQk5qdDJBeXF0LUxFbnBBX3FrdTVuWjUtTG9VZk14TGV3WkdtM0F4NVE1a29xdHdCb3JsckVYOTBSVFp3a1VrVWRwa0lacmpJVDFMREhYODc2THNhMlZ5bmRNemhZREE0NnVZbTEzVHBvS3BjR01nM042bGY5NXIzRGkwTHpTakhOMmFEd3VQWk1DSHk4RUM5VVd6dlByZkNkVEhpTjZkTUxZ?oc=5",
-   "published": "2026-12-02T11:45:24+00:00"
+   "title": "Nvidia\u2019s recently reinstated CEO Jensen Huang is scheduled to testify at a public Senate Banking Committee hearing tomorrow, following an 11-hour meeting with House lawmakers on Tuesday. Huang was questioned about his reported relationship with an a",
+   "source": "Instagram",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1VQ2ZYWU9GdzRTWlF3dkg3UklZZHRKMGFQSGxIV1RSNHRMNEM0aXYwcEFqQjN0clVtcEpvY0NhMHBRRDNVVDBoVnUyYW5YcG16Q1E?oc=5",
+   "published": "2026-12-02T22:30:10+00:00"
   },
   {
-   "title": "Nvidia CEO Jensen Huang testifies to Congress: 'I did not believe she was a Chinese intelligence asset'",
-   "source": "Mashable",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqaUZJRC1fejdXSkxybVlwNUZPdTk2N1NMUl9ZWXdlQkc2Y25SYUtVV2ZjNTRTSENtWnczQ1Frc0RscHU0X1AycFpMaHUtdEJFSlgxNFdDTUpoSDJCYV96U2pVTVdvOHNnanQtcTRzMnRZcHR5?oc=5",
-   "published": "2026-12-02T11:40:47+00:00"
+   "title": "The New York Times. . Jensen Huang, Nvidia\u2019s chief executive, made a surprise appearance at the company\u2019s conference in Washington on Wednesday. Midway through a panel about artificial intelligence agents, the audience gasped as he stepped on stage.\n\nIn this episode of \u201cThe Call,\u201d Natalie Kitroeff calls tech reporter Tripp Mickle at the Nvidia GTC conference. \u201cThe Call\u201d is a new video series that reaches on-the-ground New York Times reporters and newsmakers in the middle of the biggest stories of the day.",
+   "source": "Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYUNrcmo2X29paHZOQVZqZDAzSUpOOHJrSlJiV2lTYVRrSW9YTHBydXhzTGo0TmFEYUl6ZXdTVWhhNFlVWGRac0hWUmc2M3FHVE4wZTQ3c0lVZTdnRFo4VExDLVhsSmdNbnVrblpFVy1wWXdhRC05elcwNUxaaUJXSjZuQUEwYWdDLXpYdzR0QWtReFBOWlJXWEVtclpLUjlzckVnMk1VSURsQ1EyWUZtOTFjbV9ORDFMcDU0MWV6ekVFc1JOWE5pMlZGdFVYMHduQm5SNQ?oc=5",
+   "published": "2026-12-02T22:25:03+00:00"
   },
   {
-   "title": "SEC scrutiny could bring increased attention to Nvidia\u2019s corporate governance",
-   "source": "Fortune",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNC1DMjEyNUVjcTRTRmI3NlhLQmhnbDR3S2twYVBBRmI4RW9uUVVSODNvczV5NERCaFNNcmR0QlpXRkFMYlVfSld6bl9wZHh0SUNIR1F0Uk1Oem16ZWdKRzdmNkVPZ1hKcV9kVjBkREZsZ2ZXOWFJWFJDcVg2ZTdLekhsZmlTOE1Wd0tkYkt3Um5lbmFMNkxsUWM0QlpFV1c4VE9EZ3BtTERoYWFv?oc=5",
-   "published": "2026-12-02T11:18:00+00:00"
+   "title": "Sen. Elizabeth Warren speaks on Nvidia and Jensen Huang ahead of hearing",
+   "source": "NPR",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZkd3Z2pEd2V1dU5tc0RnXzZTZjRRX3o0Q2MzbktJUllTTVlfOHRUc3FDZmtGbVB3aXd5azNBQ0ViYTFJMEJaNkE5eWlCSXh5OTRMVS1LaTdjYTNfY3R5Y1EzNWxEZy13NEdhaW9oNFZTU0NxeXpMeU1OcTFYWktkc2FwckZfSGpOVHJxdlVRampKYS15VVJ6WTNSdDNJQnd1c1J5RHVhYVZVN3J1aGRJaXFyNzY1cHM?oc=5",
+   "published": "2026-12-02T22:19:02+00:00"
   },
   {
-   "title": "Nvidia CEO Jensen Huang grilled by US lawmakers over China links",
-   "source": "DW.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMEdKdTFSYlVjNW9JQXc2cEV0QXRveklmOTNvcTM2d2o3WC1JU2NxS0JXZEd4eHUxZFA0WUhoYVc2WllXXzVzQzN5OGFGZF84UXJ4MXNUclRTLWZfc21LYkhjNkxTaVNyNkJvRTdlRVdmMWZKdmJFNXF6R3hKb1pNNC1jeHl4a0E4UmxEaTRURDE2cThDbWRpaUtudF9nQdIBngFBVV95cUxPRWxoNU54YldyamJMbloyU3hwN2RObHpPcVJ2VFlEbU1TRVlhS1plNGo3WEZZeEMwR2k5bE0wZzgyelVkdW9iUGJKSEhFRi1CUjRXaWp1UWptV0M5M2RzV1lzUWFycGx3U3RYcGZleDY5VFpLVFhIZFhFWlNnQ2dxb1NMcm1OZ0NTR1IwTjBaV01UQTFKeXlJWG5MZWd6dw?oc=5",
-   "published": "2026-12-02T11:05:46+00:00"
+   "title": "Nvidia Falls As Jensen Huang Makes Surprise Appearance At Event",
+   "source": "Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMkxaemZ0dnBTRHNMN25fbTJXZGFPSy1ONHVvTG95T2h1ZDAwd1BoLWx2UmQ3djZ0bUpkNHlNZU1obG1sRWo1ZWxvOVNtVUxwYmE4QVphQnpXNld4ZTdZb2FSaHVGQ0xRdXpBTGF5RkxnQVVSY1N3T1cxdm1iVjEzSGVhQVpLZkxuOVlrbG9nM2g4MmhPOFNoSUZqMDhQSFVoQWc?oc=5",
+   "published": "2026-12-02T22:09:00+00:00"
   },
   {
-   "title": "Nvidia plans to double its workforce in Israel, executive says",
-   "source": "www.calcalistech.com",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53M1hYd3pZYnYwX0FCSm9wZ2FBUVVWMUgzZlhEaXN6SjVhSzBVTjZJSmlyVVZNUHA4Mkp2OVE2ZHRxYldJYk1lRmpxR1hPYUNXMEJTelQ1ZEk1MXY2c0NYcG9LZnRyLTN3?oc=5",
-   "published": "2026-12-02T10:59:00+00:00"
+   "title": "Video: Jensen Huang Makes Surprise Appearance at Nvidia Conference",
+   "source": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMGpTT0VpM1ZFN0F1cnRXSGRxd3VJb1pYUnZ1YjVvVFNDQTh0TkNkdW84Tjg0WHl0YU16ZGpJeDNkcERCMVdaQnVfRUptZWZISksyYTlPNWR0eXRsZXVJN1hwRGpSeVNDWndjbndwT0haTXE3UEdvcDJLNlkwbVVsblgwVDdMR1k3aFg1QnFjNWFFLUxDU3FIS2xMT0VyY2UwcWdlLUIwNW1LZE1McXlnRTRXVUxwc0p2RUdHdXdsejN5SndUNXZraQ?oc=5",
+   "published": "2026-12-02T22:02:58+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-02T12:00:21+00:00",
+  "run_at": "2026-12-02T22:40:30+00:00",
   "session": {
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "bar": "final"
   },
   "sources": {
@@ -1439,7 +1439,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-02T11:42:16+00:00"
+    "as_of": "2026-12-02T22:23:03+00:00"
    },
    "earnings:NVDA": {
     "ok": false,
@@ -1461,101 +1461,101 @@
    "fred:BAMLH0A0HYM2": {
     "ok": true,
     "core": true,
-    "as_of": "2026-11-30"
+    "as_of": "2026-12-01"
    },
    "fred:DGS3MO": {
     "ok": true,
     "core": true,
-    "as_of": "2026-11-30"
+    "as_of": "2026-12-01"
    },
    "news:GPIQ": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-02T11:56:50+00:00"
+    "as_of": "2026-12-02T22:26:54+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-02T11:47:00+00:00"
+    "as_of": "2026-12-02T22:36:31+00:00"
    },
    "news:NVDA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-02T11:52:54+00:00"
+    "as_of": "2026-12-02T22:34:03+00:00"
    },
    "news:SPCX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-02T11:51:50+00:00"
+    "as_of": "2026-12-02T22:37:04+00:00"
    },
    "news:TSLA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-02T11:51:50+00:00"
+    "as_of": "2026-12-02T22:12:57+00:00"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-02T10:06Z"
+    "as_of": "2026-12-02T22:39Z"
    },
    "yahoo:NVDA": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    },
    "yahoo:SPCX": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    },
    "yahoo:TSLA": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "prior_close",
-    "as_of": "2026-12-01"
+    "bar": "final",
+    "as_of": "2026-12-02"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    },
    "yahoo:^VXN": {
     "ok": true,

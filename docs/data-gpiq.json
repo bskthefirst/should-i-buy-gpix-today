@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T12:00:11+00:00",
+ "generated_at": "2026-12-02T22:40:20+00:00",
  "rules_version": 4,
  "ticker": "GPIQ",
  "verdict": {
@@ -23,7 +23,7 @@
    "lean": "good",
    "note": "Nasdaq-100 volatility elevated vs the past year - option premiums are rich, so the call-selling engine is well paid. Only the top decile scores, but the read is good.",
    "viz": {
-    "pos": 73.3,
+    "pos": 73.2,
     "labels": [
      "calm year",
      "p90+ scores"
@@ -40,13 +40,13 @@
   },
   {
    "name": "VIX term structure (1mo/3mo)",
-   "value": "0.93",
+   "value": "0.91",
    "score": 0.0,
    "weight": 1.0,
    "lean": "neutral",
    "note": "Normal upward-sloping VIX curve. No unusual near-term fear.",
    "viz": {
-    "pos": 56.7,
+    "pos": 51.9,
     "labels": [
      "0.70 calm",
      "1.10 panic"
@@ -69,7 +69,7 @@
    "lean": "bad",
    "note": "Tech options pricier than usual relative to the broad market. Intuition says that's a contrarian buy signal - the audits found the opposite: rich tech fear premiums preceded weaker returns. So this reads bad, not good.",
    "viz": {
-    "pos": 67.3,
+    "pos": 67.2,
     "labels": [
      "cheap tech vol",
      "rich tech vol"
@@ -90,7 +90,7 @@
   },
   {
    "name": "Are call-sellers overpaid?",
-   "value": "-21.1 pts",
+   "value": "-21.0 pts",
    "score": 0,
    "weight": 0,
    "lean": "bad",
@@ -117,7 +117,7 @@
   },
   {
    "name": "Discount from 52-week high",
-   "value": "10.8%",
+   "value": "11.2%",
    "score": 1.5,
    "weight": 1.5,
    "lean": "good",
@@ -148,13 +148,13 @@
   },
   {
    "name": "GPIQ vs 50-day average",
-   "value": "-4.9%",
+   "value": "-5.1%",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
    "note": "Below its 50-day average (distributions reinvested). Shown for the curious - the audits found no predictive value either way in this line, so the read is a firm neutral.",
    "viz": {
-    "pos": 9.2,
+    "pos": 7.5,
     "labels": [
      "\u22126%",
      "+6%"
@@ -171,13 +171,13 @@
   },
   {
    "name": "Credit stress (junk-bond spreads)",
-   "value": "3.60% (+0.16 1mo)",
+   "value": "3.51% (+0.08 1mo)",
    "score": 0.0,
    "weight": 1.0,
    "lean": "neutral",
    "note": "Credit spreads moderately elevated but well short of the 5% panic band.",
    "viz": {
-    "pos": 40.0,
+    "pos": 37.7,
     "labels": [
      "2% calm",
      "6% crisis"
@@ -194,13 +194,13 @@
   },
   {
    "name": "Payout vs safe cash",
-   "value": "11.1% vs 4.3% cash",
+   "value": "11.2% vs 4.3% cash",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
    "note": "GPIQ yields comfortably more than cash - the normal state of affairs.",
    "viz": {
-    "pos": 67.9,
+    "pos": 68.4,
     "labels": [
      "no edge over cash",
      "+10 pts"
@@ -221,13 +221,13 @@
   },
   {
    "name": "Fear & Greed index",
-   "value": "31 (fear)",
+   "value": "32 (fear)",
    "score": 0.0,
    "weight": 1.0,
    "lean": "good",
    "note": "Fear is the dominant mood - a mild contrarian positive, though short of the <=25 extreme that scores.",
    "viz": {
-    "pos": 30.8,
+    "pos": 32.4,
     "labels": [
      "extreme fear",
      "extreme greed"
@@ -257,21 +257,15 @@
   }
  ],
  "fund": {
-  "price": 51.87,
-  "as_of": "2026-12-01",
+  "price": 51.65,
+  "as_of": "2026-12-02",
   "bar": "final",
-  "day_change_pct": 0.72,
-  "sma50": 54.88,
+  "day_change_pct": -0.42,
+  "sma50": 54.74,
   "sma200": 55.17,
   "high52w": 59.52,
-  "drawdown_pct": 12.9,
+  "drawdown_pct": 13.2,
   "series": [
-   {
-    "d": "2026-03-17",
-    "c": 51.41,
-    "t": "ok",
-    "s": 66
-   },
    {
     "d": "2026-03-18",
     "c": 50.77,
@@ -1345,6 +1339,12 @@
     "c": 51.87,
     "t": "ok",
     "s": 59
+   },
+   {
+    "d": "2026-12-02",
+    "c": 51.65,
+    "t": "ok",
+    "s": 59
    }
   ]
  },
@@ -1352,43 +1352,43 @@
   {
    "label": "Extreme fear",
    "direction": 1,
-   "text": "Fear & Greed at 25 or below (now 31) = extreme fear, a contrarian buy zone (+6 pts)"
+   "text": "Fear & Greed at 25 or below (now 32) = extreme fear, a contrarian buy zone (+6 pts)"
   },
   {
    "label": "VIX curve inversion",
    "direction": 1,
-   "text": "VIX/VIX3M ratio at 1.00 (now 0.93) = inverted vol curve, genuine panic (+6 pts)"
+   "text": "VIX/VIX3M ratio at 1.00 (now 0.91) = inverted vol curve, genuine panic (+6 pts)"
   },
   {
    "label": "Top-decile premiums",
    "direction": 1,
-   "text": "VXN above 29.9 (now 27.3) = top decile of its past year (+9 pts)"
+   "text": "VXN above 30.2 (now 27.3) = top decile of its past year (+9 pts)"
   },
   {
    "label": "Extreme credit stress",
    "direction": 1,
-   "text": "Junk-bond spreads at 5.00% (now 3.60%) = extreme credit stress (+6 pts)"
+   "text": "Junk-bond spreads at 5.00% (now 3.51%) = extreme credit stress (+6 pts)"
   }
  ],
  "report_card": {
   "horizon_days": 21,
   "start": "2023-10-27",
-  "end": "2026-12-01",
-  "days_total": 776,
+  "end": "2026-12-02",
+  "days_total": 777,
   "backfilled_days": 706,
   "fg_coverage_start": "2025-12-02",
   "baseline": {
-   "n": 755,
-   "avg_pct": 1.6,
-   "median_pct": 1.94
+   "n": 756,
+   "avg_pct": 1.59,
+   "median_pct": 1.93
   },
   "bands": [
    {
     "tone": "good",
     "label": "Better-than-usual entry (score \u2265 69)",
-    "n": 114,
-    "avg_pct": 3.17,
-    "median_pct": 3.16
+    "n": 115,
+    "avg_pct": 3.12,
+    "median_pct": 3.06
    },
    {
     "tone": "ok",
@@ -1407,12 +1407,12 @@
   ]
  },
  "income": {
-  "ttm_yield_pct": 11.11,
+  "ttm_yield_pct": 11.16,
   "tbill_3mo": 4.32
  },
  "fx": {
-  "usd_krw": 1328.3,
-  "as_of": "2026-12-02T10:06Z"
+  "usd_krw": 1326.15,
+  "as_of": "2026-12-02T22:39Z"
  },
  "distributions": {
   "history": [
@@ -1535,8 +1535,8 @@
  },
  "underlying": {
   "symbol": "QQQ",
-  "price": 670.01,
-  "sma200": 684.32,
+  "price": 666.26,
+  "sma200": 684.64,
   "above_200d": false
  },
  "vol": {
@@ -1554,60 +1554,60 @@
  },
  "backtest": {
   "start": "2023-10-27",
-  "end": "2026-12-01",
+  "end": "2026-12-02",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 16300.0,
-  "dca_value": 20360.36,
-  "dca_return_pct": 24.91,
-  "dip_value": 20150.05,
-  "dip_return_pct": 23.62,
+  "dca_value": 20274.01,
+  "dca_return_pct": 24.38,
+  "dip_value": 20064.59,
+  "dip_return_pct": 23.1,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 69,
   "winner": "dca"
  },
  "headlines": [
   {
-   "title": "Meet the Congolese coders using AI to save school records from war",
+   "title": "An AI-Powered Experiment Is Challenging Traditional Education",
+   "source": "Governing",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa0FvZGJOc0hZN0w3TWcyY2FWMF9GZGNvV2dvTTdoTVU1V0pXeTdSRkRWSG1xSHRRSUxWcWcyTG1HZjFXSUZ0MEVLVHVkU0hHYWhjZTRzZ2lNSV9GSkxhekVpSE44MVEtcHI5Z0czaWVlYUJGZVhUclBES0FtVWJBaFJ5TjZOeDlFNzBFZUpjMXo4MURMeGxiTVBiX3diMmNTZjhRQlBCYzhXT281emhfSQ?oc=5",
+   "published": "2026-12-02T22:26:54+00:00"
+  },
+  {
+   "title": "Character.ai to sell app and ongoing business for $24.7 million cash",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NQmU5SFFiSDBnT1BjZFZqNl9IajNDOHlQb3gzamEtSDdTNmxqTk9VdjlLOFk3bGp6ajZaZ0hHZjFxMHdEWjlnWWVqM3I1Q3BKdkc4cHkyZlAtS2szdFpHZm9BdDRzMlk?oc=5",
-   "published": "2026-12-02T11:56:50+00:00"
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN1V1aWlOSWE3SjMzbXJsRUotZElKaVo3QjdRMlNJN1RCcjdCaXN3Zm11ZVlDLVVkLVVfRkVpcFBQemdmWU1QNzBNdVdna1VPTU1BanlBMl9jUjJENERYVS1adFBObXlSRUtZRUs5YXNPZHFoMGtha0hYbzlXVmo1eHo1QmZYM001ejVDWmhfVGRMTDRRZmI4RGt5XzZRUWZRMkg2Q21oUU02ZV9xdkY4?oc=5",
+   "published": "2026-12-02T22:25:43+00:00"
   },
   {
-   "title": "EU AI Act Dec 2 Deadline: Art 50 Marking & Bans",
-   "source": "CASRAI",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWUhUUlBqYTdJNnZWUTRxS2NfYklrU0ZNa3dnS29GRUZ5bGZBanp2eTNUVnc4em1JZWVRaC15aTV6RjZKRnBjY09TWjZNb0k5eDFXbEs1S1FqeE1UeEZlX3loakJwaDNad0JsVWhLdV9VTFBqWHdCTmFNenRSd210bUs5Vmtvc3dZajg1VXY0S1NLRmkzUEpwM2FDbw?oc=5",
-   "published": "2026-12-02T11:55:09+00:00"
+   "title": "Business data for AI agents: Inside Dell's AI Data Platform",
+   "source": "SiliconANGLE",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYUdTOTdBMW5GNzhqWmRsRnpkUW1vaVVfdTV3R3ozcHAwSHFmV2ljcUxUZ2xNM3dLcXpFNFNRUmx3MHFkM3U3dTI1TlNLakdUcEpFWXBCbGZNbW10TkJJSzFhV3hueEozNlRvcGtEX3hLcXEzMWtwWG9FZGxXaGZvNnRfczBvVWN1bm9LX3g0TGVlSDhDUzRua2MzbHpGVVZyZldZd29R?oc=5",
+   "published": "2026-12-02T22:14:00+00:00"
   },
   {
-   "title": "Shield AI looking to expand to Israel- exclusive",
-   "source": "The Jerusalem Post",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82S0RXLUxiY3pNNjNKaTFqV3pEQVg3TmROMG1pRVRGUk5hZFJtbVItSFFXTHJuRmhxSEdZUlVtQS0xNWNkZV9NZHlrbUJGcjlrSk0xYnlEbnNTbnBteVpjTHIwNA?oc=5",
-   "published": "2026-12-02T11:51:41+00:00"
+   "title": "Navigating AI and Digital Sovereignty Through Open Governance: Perspectives on the 2026 State of Open Source in Europe Report",
+   "source": "Linux Foundation",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUGFnZTA1LWF3bXJGSXozalY0YTYwUGR6Wk93RUh1eUwtWTEwYnBmeE9JUDM1SHU5b09yOUpnTkN6RTVfMGNlQWhheG5jTENUR3RaTW5UWlRjMzVNUTZ3cXlYbGZZS1ZlLUR1X3RkYXRyS0hZUzNZakJaSW9vNXJFYUJHaUFVUUJ0U0kzTHJfRVg3ZHlxbWVuOXVkVkNoYl84ZUdPbFJGVWVWTlFuR0M5WUs1bzltQUI3SzZGN1dXc0pXSjRYTmRGSXNEWDh5NG9JaW8wVlJjeU8wcXBLT1QzcF8xQUhqbG5EUnlORHoySUNSdDTSAYMCQVVfeXFMT0NjeFhvdTFnZFNKV2dOZmpHaFg3dkt1MDhJTUNJQm1iMEdwTTBvNFdRVDVxMVVTUXprTEhwaGY0Q1F1VmRmeDIzSjBNcTdQNHpuQXBuakJId2ZiVWYzWW83bGY0OThHTUgzZzd1bVRzTG9qSlV1VEdZa01YbThEOWJQR0FxcXhRSXEwdkZOWU5qRGRINGp6NkhwWEtrQXo5ekU4YXVnTGNfNlVlWjRiNDIyTTgxZEh3UUpUZElvRjN6c0hBMW1lSDVWcXBrS0ZhSjQ4R01KUk1yeDg5cHJPZVJrcWZoRmJiSXZ0TV90aExWLVhxWHN4bml4QmlPYWUxU3c4WQ?oc=5",
+   "published": "2026-12-02T22:12:38+00:00"
   },
   {
-   "title": "AI Can Analyze Belly Fat To Predict Heart And Kidney Disease Risk",
-   "source": "U.S. News & World Report",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSVBZVE5tbHpzaDdsZmNtbVBYVWFMNmFVbDRMZG9fVnp4N09Jb0ZMeVBWZ2lxRzNaRXd5bU5jbGFXbU5iWVYtMkpMMUl5Y3FTWFEwcUtsQmhqa2dLNkphUGZFT09RN19jTmIwaTdBYi1LejRTd2ZLMEwyZ0RGTEsyN3ZqOWxuMnhmVmVQVUNhTnJ5bGNmNXdxWjYzSHJzclk2bFVyVTR5T01Ed0p3Y3AyMGZYc3ZOTlNjTjlBRDFhTDA0VTg?oc=5",
-   "published": "2026-12-02T11:48:21+00:00"
+   "title": "NSA calls for quicker encryption upgrades as AI breakthrough raises security concerns",
+   "source": "Anadolu Ajans\u0131",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdXpWQUk5aHRiMVZ0NF9weUN3akhvUktHNFBzeWt5eFBNVUdvUE5kWlYyRHpqdlh1LUNfWWM0X1BzTmtYQzZiVHFkRDcwTTVRMzhsSVpNZlU3Z1ZjOVdsRHBkSnpoLU9ueC1ieDlDczRKYzZydTcxbF9JQ2RyWERIV2VFdnFzWF9MNF91Z1VueVBkT2dCcVdRY1pWSUhxLUVkZllNUjhaem1mTkR0RDV4SnF3cWNJamt5UURfUEsxSWwyUQ?oc=5",
+   "published": "2026-12-02T22:07:46+00:00"
   },
   {
-   "title": "Wall Street extends gains as AI stocks continue recovery",
-   "source": "\u0633\u0627\u0646\u0627",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTSDcxT3FHaEFnUDdVOVZQQnVUaHREaElTN2YyZEpQUEpQTEdDenBSbm5iVGJjeVRMSWcwMzZ1QTVrTzIzbnhpQ2VlYV8?oc=5",
-   "published": "2026-12-02T11:47:55+00:00"
-  },
-  {
-   "title": "Apple Looks to AI Chatbots to Help Sell Its Devices",
-   "source": "PYMNTS.com",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS1VXVG9XNklYdTh6SWhIdUloSlRvWTVVbnhNNFhZakFiT0plZS1uYWRlVjY2TXd4LXZyWWxhUVFfeGp4UmYwSTdvTVdCX01HcUphVGxLanVWRFExQWgzc29qeDRtTXl6NVd3eklTaHVTTWpMWnZubXdzM25uekxjOFEzZUcwNURMTXBqbUFzRk05TVpURlYtazlLRWlTRnMtUXRZbGdZeUlBT281S1E?oc=5",
-   "published": "2026-12-02T11:47:26+00:00"
+   "title": "COMMENTARY: TRADING DAY AI nerves, dollar's verve",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcS1OVkI2RS1YU1lEQWJlUWZhajRXUUxwVXYtZ3NtenhDV1h6a2MyODloajZiOW85ZFhubVhycks1TnJCUnNGYkNxNUtFTTJLblVYLV9lbDRmbDdRaVhIUHpqNkdFbGkxOWI2OHNVSmdlZF9vRk8wREtKTkZ5SDNsTWl6cTl6YW5TSEpBMUVuZXBZNUd2QVVTOVJjLURhODVTY3NQaC1n?oc=5",
+   "published": "2026-12-02T22:07:27+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-02T12:00:11+00:00",
+  "run_at": "2026-12-02T22:40:20+00:00",
   "session": {
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "bar": "final"
   },
   "sources": {
@@ -1624,70 +1624,70 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-02T11:42:16+00:00"
+    "as_of": "2026-12-02T22:23:03+00:00"
    },
    "fred:BAMLH0A0HYM2": {
     "ok": true,
     "core": true,
-    "as_of": "2026-11-30"
+    "as_of": "2026-12-01"
    },
    "fred:DGS3MO": {
     "ok": true,
     "core": true,
-    "as_of": "2026-11-30"
+    "as_of": "2026-12-01"
    },
    "news:GPIQ": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-02T11:56:50+00:00"
+    "as_of": "2026-12-02T22:26:54+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-02T11:47:00+00:00"
+    "as_of": "2026-12-02T22:36:31+00:00"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-02T10:06Z"
+    "as_of": "2026-12-02T22:39Z"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "prior_close",
-    "as_of": "2026-12-01"
+    "bar": "final",
+    "as_of": "2026-12-02"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    },
    "yahoo:^VXN": {
     "ok": true,
