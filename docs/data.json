@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:40:18+00:00",
+ "generated_at": "2026-12-03T12:00:18+00:00",
  "rules_version": 4,
  "ticker": "GPIX",
  "verdict": {
@@ -23,7 +23,7 @@
    "lean": "neutral",
    "note": "S&P 500 volatility mid-range for the past year. Premiums ordinary.",
    "viz": {
-    "pos": 62.7,
+    "pos": 62.6,
     "labels": [
      "calm year",
      "p90+ scores"
@@ -194,13 +194,13 @@
   },
   {
    "name": "Fear & Greed index",
-   "value": "32 (fear)",
+   "value": "37 (fear)",
    "score": 0.0,
    "weight": 1.0,
    "lean": "good",
    "note": "Fear is the dominant mood - a mild contrarian positive, though short of the <=25 extreme that scores.",
    "viz": {
-    "pos": 32.4,
+    "pos": 36.6,
     "labels": [
      "extreme fear",
      "extreme greed"
@@ -222,7 +222,7 @@
   },
   {
    "name": "Event calendar",
-   "value": "FOMC in 7d",
+   "value": "FOMC in 6d",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -1323,14 +1323,14 @@
  },
  "flips": [
   {
-   "label": "Extreme fear",
-   "direction": 1,
-   "text": "Fear & Greed at 25 or below (now 32) = extreme fear, a contrarian buy zone (+6 pts)"
-  },
-  {
    "label": "VIX curve inversion",
    "direction": 1,
    "text": "VIX/VIX3M ratio at 1.00 (now 0.91) = inverted vol curve, genuine panic (+6 pts)"
+  },
+  {
+   "label": "Extreme fear",
+   "direction": 1,
+   "text": "Fear & Greed at 25 or below (now 37) = extreme fear, a contrarian buy zone (+6 pts)"
   },
   {
    "label": "Top-decile premiums",
@@ -1349,7 +1349,7 @@
   "end": "2026-12-02",
   "days_total": 777,
   "backfilled_days": 706,
-  "fg_coverage_start": "2025-12-02",
+  "fg_coverage_start": "2025-12-03",
   "baseline": {
    "n": 756,
    "avg_pct": 1.48,
@@ -1384,8 +1384,8 @@
   "tbill_3mo": 4.32
  },
  "fx": {
-  "usd_krw": 1326.15,
-  "as_of": "2026-12-02T22:39Z"
+  "usd_krw": 1322.08,
+  "as_of": "2026-12-03T12:00Z"
  },
  "distributions": {
   "history": [
@@ -1518,12 +1518,12 @@
  },
  "fomc": {
   "next": "2026-12-09",
-  "days_until": 7,
+  "days_until": 6,
   "imminent": false
  },
  "cpi": {
   "next": "2026-12-10",
-  "days_until": 8
+  "days_until": 7
  },
  "backtest": {
   "start": "2023-10-27",
@@ -1541,44 +1541,44 @@
  },
  "headlines": [
   {
-   "title": "U.S. Stock Market Close: Major Indices Show Mixed Performance; Dow Jones Industrial Average Records Seventh Consecutive Daily Gain; NVIDIA Falls 3%",
-   "source": "\u5bcc\u9014\u725b\u725b",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPY2YwR2I1VXl6elNsVi1SR0xub1JhaXI5UHlRTURNcGxWdkRySDRZRGtBb0w2OWhwZHRiaDhfQ2NTcS1aMGtnR2xITmNaRzRwdGxKOTJHVmlYamJFaEF2TzJrMHBMYXBDVG5LQnlxbk13ZzB0QVlrbDE5eURqRkxKRkZKVnk5RVQwdUJDM29PSlQ2Zk5QcW9mR3NhMERRMUNXdy1RSkhCUU0?oc=5",
-   "published": "2026-12-02T22:36:31+00:00"
-  },
-  {
-   "title": "Bitcoin may stay in $60K\u2013$90K range until inflation eases: CoinShares",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUWQ4R1NIRGZsSU9YbDZNb3RiSlpXdnBtYzdpbEtfb1RXY1YtWklKcWNBYk9GenpWa0NLeVBrbUJOQk5xZUNHMHVvTGF1VEVfV29ncHBFWnZ3OWVseUE2SHVRa1cwVjJlcGpGaDN1SHo4OW5FUnRwRXM2NzFkVVVsTnNBQnNHcTd3QWc3cElmeDBLNko5NmNvWlREVXlibTE3cWFRQmVTNVFWaW1lTlBPTmlvWmU3ZFdBZm9mb21iSFk2SFlXZC02VWJ3?oc=5",
-   "published": "2026-12-02T22:04:48+00:00"
-  },
-  {
-   "title": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check",
-   "source": "Greater Milwaukee Today",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObGVPWWptM0txQW5pMmxXOV9Cbzl3d0NJNHZXem9aT19xVkMtZVdjNldWdHh5TEh3Ymt1MHQtTVBYa3dmbVNReHhoNzFaMng1VV9KakJ1V0xJaGthUldJaHNHUWs4R25BLU14dFlDS3hFTndwdlc2NUFaRVF2eTdoOGFoQkJ0OHUybEVjYVg3ZHA5Wjc0MllRa2VuUm5xV1Mxa1M3b25yTHYzVy14NVUwa2k4eHZrVkJzVjJvTnkzczE2LXBMbDFFRFZrQ3Z1N05YNWNqQTI1Tk1OQXBQSXpWdmlHa054cHJyZ2UtNk9BWEJmQ0xvUDJsOVNNUFE5NmpyMllsdHBSbE0?oc=5",
-   "published": "2026-12-02T21:49:00+00:00"
-  },
-  {
-   "title": "Wall Street ends mixed; Nvidia weighs on Nasdaq",
+   "title": "Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUXpNTTJfampTMUo4bi1WM1lVMGt1MTNxdnMwM3NWNjBQTVo3N0l6anotX3FFd1JOLTAwX3VuSE9hVHpJMHd5XzU0enN3MVBJMktXNTVHeHRzYm56WnVVRXNZXzZ2dnZZMUpIcVJQZTN0SmNXV3ZjRklvV2lMdGM0a0lxWmFQY0FKSkRsSFZNTV8yOGctM2ZDOW8wUQ?oc=5",
-   "published": "2026-12-02T21:18:30+00:00"
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM0VXZl9XQjJUQnZQbjdacTg3bUoxdTFfMGZSYVVqZXRIbUhzSUo2XzhaaXVCenVoRjF2ajFMTXpRSERWQ2FYcFI0VmlDWUZYU3BRRDJxU1JnNTM0MnRYWWROSkxGRGVBWEFpOGwyY1VoanNxLVprb3ZPaVVNUFBSNW5ha2VzYUpyUGM0Ynlaczk5dzZKRFhucThlOEwwS2c?oc=5",
+   "published": "2026-12-03T11:46:18+00:00"
   },
   {
-   "title": "Gold Holds Drop as Strong US Jobs Data Keeps Rate-Hike Bets High",
+   "title": "US Stocks Mixed Before Huang\u2019s Return to Congress: Markets Wrap",
    "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeE9KbVRoOThXYkJuMW13bDdfOWJ0TFAtNDNld2Y2bnFLSzJya3lWaVVmSHNaTWdDUVhkUG9HMzZDT243a25sN1ExU1dMT2ZmVUh6Q0RuaWZWV3ZtWlMtOUI5T2pnXzltLWs1MlhQVE1sS2RPMk51bl9YajVKS2hZUGQ5TThEOHZIcnlGOVJiM2JiVy16RXliUE1FcEVWdTVHMmRnX0RRYV9WM1BYemFrendXdFBqZw?oc=5",
-   "published": "2026-12-02T21:15:38+00:00"
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGVtZDNhX2dKb01pcmpEOGhoalg5aUoyNGZBZDZDQUlFb3ZxdDhHS3lKc1RRNERtbS1qTjNvdEI0TnlwRFhmdHlHZUZXcGtBWDdtQ3dWbldQSHJUMVV5bWc5bnNWWkxDNmp4MXNYa1d6Q1VBNFdtNzVhREtGNW9zUXViWHNTb090eWRqWmN2MTJJRnFkQXc?oc=5",
+   "published": "2026-12-03T11:14:57+00:00"
   },
   {
-   "title": "Much of Wall Street rises, but Nvidia\u2019s drop keeps the US stock market in check",
-   "source": "Boston Herald",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mNGtTRkZlT1JhdmFsazBUZzgyRWV1cTNmQk04Z0JiSkRHcHViYzNuUENzQzQzcmdoNHpIZkxSTHh3bVF0cGxJM1AtMGZkM3dnRDctQWpHRDRoWEFXbGhVX1BtVE12QU1nbFpXaG9QMmtKcFJxNnI4bWZR?oc=5",
-   "published": "2026-12-02T21:14:19+00:00"
+   "title": "Why Has the US Stock Market Gotten so Volatile?",
+   "source": "Morningstar",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0FWS2VBa1owdUhqMDJmTjc3YlhMTHdTbU9Dd0VLX0lLSjRHMGlOZkEyMGsxZnUxcmpiQmJIdVcxdm01ZFJsR3pPVmpROEt5R3M2bElFTDU5WDRpamMzT21Xam8tWHFXVEZnTjljNjVqY195RWhLbnEzeHB3VmRPREk0WE42Z0xQQlpfOA?oc=5",
+   "published": "2026-12-03T11:12:52+00:00"
+  },
+  {
+   "title": "Kevin Warsh's Fed Is About to Do Something It's Done Only 14 Times Since 2000. History Says It's Clear What Comes Next.",
+   "source": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZW5EOEROcFNPdXhtdWlVcDZaSW1kQ1N3NmMySnVWdm9nQzJPeUh4a3NDb0tiX0ZBNU03LW8zbEpmY0pzX0M3azM2VFRNa1o4NUU0VjU5TWlJNW9QQnNKRUpDUDN1MnNPWTdtRVlORmJmcWV4c1I4eDRaZm9NSkNzRXIwNGY2ZUk5c1ZMaVNkUlVhbzhQb3gwSGMwN29RY1YxTEhiemdDbkJjbG5fMGdNOENPb3ppaDhTUXY1VDZHc2J2OTA?oc=5",
+   "published": "2026-12-03T11:00:02+00:00"
+  },
+  {
+   "title": "Wall Street's fear gauge is plummeting, signaling a calmer stock market ahead",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRHBDTk8zWS1ZZVUydUxBRUR3MVNDSTY0ZWkteGRXbGE3TWpnQjhiX0NzdVAyVDZxTWo2enhLTmNhNjF4aEpKR29WOWFGbWhhcTI0bmUyUlRKdmktelY0c1FzWEFadHVYYUpiY195V1NYeGs2a2cwN3pqdnRXSEpLS3oyWTBUR1hEMjZ4eGxfUlI0X1hncTRTZl9kRDk0a3E0dkFxcGIwYTAyVUVGOWtpWE1Najk4Z09PLUNHTHJhQ2o2YVlVQ0NJSzdGazM?oc=5",
+   "published": "2026-12-03T11:00:00+00:00"
+  },
+  {
+   "title": "Gold Retreats Ahead of US Jobs Report as Silver and Platinum Extend Gains",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSzU1VWI0QzJJUkJ4RmxPaXRkZkt4dFFLWllzb05IOU9Yak1tTVlsUnp0WHN5UGlmcE5JbmI2X0NIV3pFeFJpYU9oNGV4WUFYbThoOFZuUWY5RE80OGptTlVlR0ZVdDZzUnNGQkdyX2dXNEdNMnhUeTIzc2hGYTFEQTZn?oc=5",
+   "published": "2026-12-03T10:30:27+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-02T22:40:19+00:00",
+  "run_at": "2026-12-03T12:00:18+00:00",
   "session": {
    "date": "2026-12-02",
    "bar": "final"
@@ -1597,7 +1597,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-02T22:23:03+00:00"
+    "as_of": "2026-12-03T11:39:46+00:00"
    },
    "fred:BAMLH0A0HYM2": {
     "ok": true,
@@ -1613,7 +1613,7 @@
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-02T22:36:31+00:00"
+    "as_of": "2026-12-03T11:46:18+00:00"
    },
    "yahoo:GPIX": {
     "ok": true,
@@ -1624,7 +1624,7 @@
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-02T22:39Z"
+    "as_of": "2026-12-03T12:00Z"
    },
    "yahoo:SPY": {
     "ok": true,
@@ -1635,7 +1635,7 @@
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "final",
+    "bar": "prior_close",
     "as_of": "2026-12-02"
    },
    "yahoo:^VIX3M": {
