@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T12:00:18+00:00",
+ "generated_at": "2026-12-03T20:10:16+00:00",
  "rules_version": 4,
  "ticker": "GPIX",
  "verdict": {
@@ -17,13 +17,13 @@
  "signals": [
   {
    "name": "VIX vs its own past year",
-   "value": "18.4 (p63)",
+   "value": "19.0 (p71)",
    "score": 0.0,
    "weight": 1.5,
-   "lean": "neutral",
-   "note": "S&P 500 volatility mid-range for the past year. Premiums ordinary.",
+   "lean": "good",
+   "note": "S&P 500 volatility elevated vs the past year - option premiums are rich, so the call-selling engine is well paid. Only the top decile scores, but the read is good.",
    "viz": {
-    "pos": 62.6,
+    "pos": 71.0,
     "labels": [
      "calm year",
      "p90+ scores"
@@ -40,13 +40,13 @@
   },
   {
    "name": "VIX term structure (1mo/3mo)",
-   "value": "0.91",
+   "value": "0.92",
    "score": 0.0,
    "weight": 1.0,
    "lean": "neutral",
    "note": "Normal upward-sloping VIX curve. No unusual near-term fear.",
    "viz": {
-    "pos": 51.9,
+    "pos": 54.5,
     "labels": [
      "0.70 calm",
      "1.10 panic"
@@ -63,7 +63,7 @@
   },
   {
    "name": "Are call-sellers overpaid?",
-   "value": "-13.8 pts",
+   "value": "-12.6 pts",
    "score": 0,
    "weight": 0,
    "lean": "bad",
@@ -90,13 +90,13 @@
   },
   {
    "name": "Discount from 52-week high",
-   "value": "4.9%",
+   "value": "5.0%",
    "score": 1.5,
    "weight": 1.5,
    "lean": "good",
    "note": "A real 3%+ discount from the 52-week high - measured with distributions reinvested, so payouts don't masquerade as discounts. The one discount band that held up in both audits (+0.7-0.9pt over the next month, hence its 1.5 weight).",
    "viz": {
-    "pos": 49.0,
+    "pos": 50.0,
     "labels": [
      "at the high",
      "\u221210%"
@@ -121,13 +121,13 @@
   },
   {
    "name": "GPIX vs 50-day average",
-   "value": "-2.5%",
+   "value": "-2.4%",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
    "note": "Below its 50-day average (distributions reinvested). Shown for the curious - the audits found no predictive value either way in this line, so the read is a firm neutral.",
    "viz": {
-    "pos": 29.2,
+    "pos": 30.0,
     "labels": [
      "\u22126%",
      "+6%"
@@ -144,13 +144,13 @@
   },
   {
    "name": "Credit stress (junk-bond spreads)",
-   "value": "3.51% (+0.08 1mo)",
+   "value": "3.48% (+0.08 1mo)",
    "score": 0.0,
    "weight": 1.0,
    "lean": "neutral",
-   "note": "Credit spreads moderately elevated but well short of the 5% panic band.",
+   "note": "Credit markets calm - no stress.",
    "viz": {
-    "pos": 37.7,
+    "pos": 37.0,
     "labels": [
      "2% calm",
      "6% crisis"
@@ -194,13 +194,13 @@
   },
   {
    "name": "Fear & Greed index",
-   "value": "37 (fear)",
+   "value": "47 (neutral)",
    "score": 0.0,
    "weight": 1.0,
-   "lean": "good",
-   "note": "Fear is the dominant mood - a mild contrarian positive, though short of the <=25 extreme that scores.",
+   "lean": "neutral",
+   "note": "Sentiment in the normal range - no contrarian edge either way.",
    "viz": {
-    "pos": 36.6,
+    "pos": 47.0,
     "labels": [
      "extreme fear",
      "extreme greed"
@@ -230,21 +230,15 @@
   }
  ],
  "fund": {
-  "price": 53.27,
-  "as_of": "2026-12-02",
-  "bar": "final",
-  "day_change_pct": -0.02,
-  "sma50": 54.89,
+  "price": 53.25,
+  "as_of": "2026-12-03",
+  "bar": "provisional",
+  "day_change_pct": -0.04,
+  "sma50": 54.83,
   "sma200": 54.38,
   "high52w": 56.67,
   "drawdown_pct": 6.0,
   "series": [
-   {
-    "d": "2026-03-18",
-    "c": 50.69,
-    "t": "good",
-    "s": 75
-   },
    {
     "d": "2026-03-19",
     "c": 50.57,
@@ -1318,29 +1312,40 @@
     "c": 53.27,
     "t": "ok",
     "s": 59
+   },
+   {
+    "d": "2026-12-03",
+    "c": 53.25,
+    "t": "ok",
+    "s": 59
    }
   ]
  },
  "flips": [
   {
+   "label": "Short-term pullback",
+   "direction": 1,
+   "text": "SPY has fallen 2 straight sessions - one more down close = short-term reversal (+12 pts)"
+  },
+  {
    "label": "VIX curve inversion",
    "direction": 1,
-   "text": "VIX/VIX3M ratio at 1.00 (now 0.91) = inverted vol curve, genuine panic (+6 pts)"
+   "text": "VIX/VIX3M ratio at 1.00 (now 0.92) = inverted vol curve, genuine panic (+6 pts)"
   },
   {
    "label": "Extreme fear",
    "direction": 1,
-   "text": "Fear & Greed at 25 or below (now 37) = extreme fear, a contrarian buy zone (+6 pts)"
+   "text": "Fear & Greed at 25 or below (now 47) = extreme fear, a contrarian buy zone (+6 pts)"
   },
   {
    "label": "Top-decile premiums",
    "direction": 1,
-   "text": "VIX above 24.5 (now 18.4) = top decile of its past year (+9 pts)"
+   "text": "VIX above 24.5 (now 19.0) = top decile of its past year (+9 pts)"
   },
   {
    "label": "Extreme credit stress",
    "direction": 1,
-   "text": "Junk-bond spreads at 5.00% (now 3.51%) = extreme credit stress (+6 pts)"
+   "text": "Junk-bond spreads at 5.00% (now 3.48%) = extreme credit stress (+6 pts)"
   }
  ],
  "report_card": {
@@ -1384,8 +1389,8 @@
   "tbill_3mo": 4.32
  },
  "fx": {
-  "usd_krw": 1322.08,
-  "as_of": "2026-12-03T12:00Z"
+  "usd_krw": 1319.11,
+  "as_of": "2026-12-03T20:10Z"
  },
  "distributions": {
   "history": [
@@ -1508,13 +1513,13 @@
  },
  "underlying": {
   "symbol": "SPY",
-  "price": 738.86,
-  "sma200": 734.17,
+  "price": 738.5,
+  "sma200": 734.43,
   "above_200d": true
  },
  "vol": {
   "index": "VIX",
-  "level": 18.38
+  "level": 18.99
  },
  "fomc": {
   "next": "2026-12-09",
@@ -1527,61 +1532,61 @@
  },
  "backtest": {
   "start": "2023-10-27",
-  "end": "2026-12-02",
+  "end": "2026-12-03",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 16300.0,
-  "dca_value": 20148.01,
-  "dca_return_pct": 23.61,
-  "dip_value": 20002.15,
-  "dip_return_pct": 22.71,
+  "dca_value": 20140.45,
+  "dca_return_pct": 23.56,
+  "dip_value": 19994.64,
+  "dip_return_pct": 22.67,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 36,
   "winner": "dca"
  },
  "headlines": [
   {
-   "title": "Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM0VXZl9XQjJUQnZQbjdacTg3bUoxdTFfMGZSYVVqZXRIbUhzSUo2XzhaaXVCenVoRjF2ajFMTXpRSERWQ2FYcFI0VmlDWUZYU3BRRDJxU1JnNTM0MnRYWWROSkxGRGVBWEFpOGwyY1VoanNxLVprb3ZPaVVNUFBSNW5ha2VzYUpyUGM0Ynlaczk5dzZKRFhucThlOEwwS2c?oc=5",
-   "published": "2026-12-03T11:46:18+00:00"
+   "title": "Bank of America bets on three straight Fed rate hikes, but Charlotte analyst sees a likelier stall",
+   "source": "The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOV9Ud0JSS2psVGhyLXE4dVlxQmJ0aTViOHYwTnBRUVB2QmhkS21FNlFWbkhfc2J2SWo2a1NCVkN5bWhHb21wRkp0ck9yOHJvZEFNUFl5MnV2SzRwS3FaRVFNVzRsdnRucEx2ZERRNERuNXl5S01kaVhzZTlkM3JqZzhhTTl6YTBEcHFja3VwTTdUcUQ3SDlEQ3doOUxqdlA0cG41aVRMem9JX0k?oc=5",
+   "published": "2026-12-03T20:00:00+00:00"
   },
   {
-   "title": "US Stocks Mixed Before Huang\u2019s Return to Congress: Markets Wrap",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGVtZDNhX2dKb01pcmpEOGhoalg5aUoyNGZBZDZDQUlFb3ZxdDhHS3lKc1RRNERtbS1qTjNvdEI0TnlwRFhmdHlHZUZXcGtBWDdtQ3dWbldQSHJUMVV5bWc5bnNWWkxDNmp4MXNYa1d6Q1VBNFdtNzVhREtGNW9zUXViWHNTb090eWRqWmN2MTJJRnFkQXc?oc=5",
-   "published": "2026-12-03T11:14:57+00:00"
+   "title": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFBXQlJUeDhRUnViVjZPbUVENnhJZHljNmR6SnI0Z0VsTkg5TE4tQWU1dzhmUDFyREpob2pVblBnQnQtdFVFRWxkUGpQdlFIdG94eDhuTkVSOXhBZ2czTUFmRU51RGVydWsxX1dTNVRfZHFvQlVjZ09jZjZjbVJpSU04emU5LTYzOFJUenh3?oc=5",
+   "published": "2026-12-03T19:15:00+00:00"
   },
   {
-   "title": "Why Has the US Stock Market Gotten so Volatile?",
-   "source": "Morningstar",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0FWS2VBa1owdUhqMDJmTjc3YlhMTHdTbU9Dd0VLX0lLSjRHMGlOZkEyMGsxZnUxcmpiQmJIdVcxdm01ZFJsR3pPVmpROEt5R3M2bElFTDU5WDRpamMzT21Xam8tWHFXVEZnTjljNjVqY195RWhLbnEzeHB3VmRPREk0WE42Z0xQQlpfOA?oc=5",
-   "published": "2026-12-03T11:12:52+00:00"
+   "title": "The average U.S. 30-year mortgage rate holds steady at 7.21%",
+   "source": "TribLIVE.com",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ibHEyamZFalFEMjBLcW9XQkZzUk5ENFo1ODl4cEhkYXlLenphMFRBWXFaMi1fbi1uY1pxdDhsUzlEUVZSV2w1aDNnU3hpQWhzWmxlYm9B?oc=5",
+   "published": "2026-12-03T18:42:41+00:00"
   },
   {
-   "title": "Kevin Warsh's Fed Is About to Do Something It's Done Only 14 Times Since 2000. History Says It's Clear What Comes Next.",
+   "title": "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors.",
    "source": "The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZW5EOEROcFNPdXhtdWlVcDZaSW1kQ1N3NmMySnVWdm9nQzJPeUh4a3NDb0tiX0ZBNU03LW8zbEpmY0pzX0M3azM2VFRNa1o4NUU0VjU5TWlJNW9QQnNKRUpDUDN1MnNPWTdtRVlORmJmcWV4c1I4eDRaZm9NSkNzRXIwNGY2ZUk5c1ZMaVNkUlVhbzhQb3gwSGMwN29RY1YxTEhiemdDbkJjbG5fMGdNOENPb3ppaDhTUXY1VDZHc2J2OTA?oc=5",
-   "published": "2026-12-03T11:00:02+00:00"
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTDlfX0owZ3Q5TnJnMnFHMU9acGNvZjhwNGZlVFZCbS1YV014X25nbTAyeUJYb3NJbE1va0dSZDJWVHpSaUJNR2R5Q2lJdUY5akZKMGpPQnNONTg1VTVXclVGSnY0V2wzUGpDMnl4TEZZSlQ2MlJnSGdVSWNXWnFvbUZzNUVxUFBLbHc2MVAxSFZXWkxmNHI1YWNNcnBucDdvOEZtT3JFcDAwb3hZOHpod0VxMnVYUUV3SVhWZ0NuR01OalVuM0lVSnp1dlBOZw?oc=5",
+   "published": "2026-12-03T17:47:02+00:00"
   },
   {
-   "title": "Wall Street's fear gauge is plummeting, signaling a calmer stock market ahead",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRHBDTk8zWS1ZZVUydUxBRUR3MVNDSTY0ZWkteGRXbGE3TWpnQjhiX0NzdVAyVDZxTWo2enhLTmNhNjF4aEpKR29WOWFGbWhhcTI0bmUyUlRKdmktelY0c1FzWEFadHVYYUpiY195V1NYeGs2a2cwN3pqdnRXSEpLS3oyWTBUR1hEMjZ4eGxfUlI0X1hncTRTZl9kRDk0a3E0dkFxcGIwYTAyVUVGOWtpWE1Najk4Z09PLUNHTHJhQ2o2YVlVQ0NJSzdGazM?oc=5",
-   "published": "2026-12-03T11:00:00+00:00"
+   "title": "Why Is the US Stock Market Falling Today? Dow Drops 420 Points as Salesforce and Nvidia Slide",
+   "source": "Stocks Down Under",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xU3BrQVpRZWV1WHI0RVNRejFJMF9YekhoRnVEUE9HRzNRNW9ORHhCNFdqM1hhaWFPOXpOWkZuR0UyS1BiMjZCbGRhMFBjQVlJSlpnUnRGelZNM015N09TUUs4TjB4LTFNM2hJV3N3MEVGVjhCSW9SNWlsZ21sUQ?oc=5",
+   "published": "2026-12-03T17:38:34+00:00"
   },
   {
-   "title": "Gold Retreats Ahead of US Jobs Report as Silver and Platinum Extend Gains",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSzU1VWI0QzJJUkJ4RmxPaXRkZkt4dFFLWllzb05IOU9Yak1tTVlsUnp0WHN5UGlmcE5JbmI2X0NIV3pFeFJpYU9oNGV4WUFYbThoOFZuUWY5RE80OGptTlVlR0ZVdDZzUnNGQkdyX2dXNEdNMnhUeTIzc2hGYTFEQTZn?oc=5",
-   "published": "2026-12-03T10:30:27+00:00"
+   "title": "Mortgage rates hold at 7.21% as Fed decision looms next week",
+   "source": "Mortgage Professional America",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWkZfajNGRHgtSXFxUG50TFBQckwwNXh6NDBSSHh1WWxGSDFQcWctNDJ3OHpGR3A0WGtHQlpOVzk1RmgxeHc5eVNLTUNxU1JiMXJmd1pTRmloSHAyU2RUMFBub3ItSEhBZUpodEx4cUpjbnpnRGJSdmJ1cTJNMmdfU0tMUG51LUpKRmQ0N3d5eHp5MEhYbm9LTkRfOXhCelRXemYybm10STA4Skk1RkJMTGsxZWt0UnRVeFhrczlhVEd2Zw?oc=5",
+   "published": "2026-12-03T17:31:59+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-03T12:00:18+00:00",
+  "run_at": "2026-12-03T20:10:17+00:00",
   "session": {
-   "date": "2026-12-02",
-   "bar": "final"
+   "date": "2026-12-03",
+   "bar": "provisional"
   },
   "sources": {
    "calendar:CPI": {
@@ -1597,12 +1602,12 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-03T11:39:46+00:00"
+    "as_of": "2026-12-03T20:05:17+00:00"
    },
    "fred:BAMLH0A0HYM2": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-01"
+    "as_of": "2026-12-02"
    },
    "fred:DGS3MO": {
     "ok": true,
@@ -1613,36 +1618,36 @@
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-03T11:46:18+00:00"
+    "as_of": "2026-12-03T20:00:00+00:00"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-02"
+    "bar": "provisional",
+    "as_of": "2026-12-03"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-03T12:00Z"
+    "as_of": "2026-12-03T20:10Z"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-02"
+    "bar": "provisional",
+    "as_of": "2026-12-03"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "prior_close",
-    "as_of": "2026-12-02"
+    "bar": "provisional",
+    "as_of": "2026-12-03"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-02"
+    "bar": "provisional",
+    "as_of": "2026-12-03"
    }
   },
   "degraded": [
