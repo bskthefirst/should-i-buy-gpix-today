@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-03T21:25:22+00:00",
+ "generated_at": "2026-12-04T20:10:21+00:00",
  "rules_version": 4,
  "ticker": "NVDA",
  "asset": {
   "kind": "stock",
   "name": "Nvidia",
   "ipo": null,
-  "sessions": 1003,
+  "sessions": 1004,
   "too_young": false,
   "validated": true,
   "evidence": "tsla_framework"
@@ -15,8 +15,8 @@
   "label": "Mild tailwind - fine day to buy",
   "summary": "A validated single-stock condition is in your favor on NVDA today. Nothing dramatic - and single-stock risk still dwarfs entry timing. Weights come from the TSLA-validated single-stock framework, applied provisionally to NVDA.",
   "tone": "ok",
-  "score": 1.5,
-  "score100": 59,
+  "score": 2.5,
+  "score100": 66,
   "weights_max": 4.5
  },
  "meter": {
@@ -26,13 +26,13 @@
  "signals": [
   {
    "name": "Short-term pullback (reversal)",
-   "value": "no pullback",
-   "score": 0.0,
+   "value": "3 down days",
+   "score": 1.0,
    "weight": 2.0,
-   "lean": "neutral",
-   "note": "No qualifying pullback. Scores after 3 straight down closes (+1.0) or a 12%+ five-session drop (+2.0) \u2014 thresholds from the TSLA validation (high-vol single name), applied here provisionally. The index's milder \u22123% band is not used.",
+   "lean": "good",
+   "note": "NVDA has closed down 3 straight sessions. Under the TSLA single-stock framework this earns +1.0 (provisional on NVDA): three down closes tended to bounce the next day on the calibrated name.",
    "viz": {
-    "pos": 100.0,
+    "pos": 45.1,
     "labels": [
      "\u221215% in 5d",
      "flat"
@@ -49,13 +49,13 @@
   },
   {
    "name": "Realized volatility vs its past year",
-   "value": "128% ann. (p99)",
+   "value": "127% ann. (p97)",
    "score": 1.5,
    "weight": 1.5,
    "lean": "good",
    "note": "NVDA's realized volatility is in the top decile of its own past year. The TSLA-validated framework scores this +1.5 (provisional on NVDA): elevated single-name chaos tended to mark better entries on the calibrated name.",
    "viz": {
-    "pos": 98.8,
+    "pos": 97.2,
     "labels": [
      "quiet year",
      "p90+ scores"
@@ -72,13 +72,13 @@
   },
   {
    "name": "Distance from 52-week high",
-   "value": "37.0%",
+   "value": "42.3%",
    "score": 0.0,
    "weight": 1.0,
    "lean": "good",
    "note": "A 35%+ drawdown - the deep-value zone. Validation showed +13pt over the next quarter on average, but the effect was era-fragile (t=1.1) and narrowly missed the scoring bar. Reads good; scores nothing.",
    "viz": {
-    "pos": 74.0,
+    "pos": 84.6,
     "labels": [
      "at the high",
      "\u221250%"
@@ -112,7 +112,7 @@
   },
   {
    "name": "Market backdrop (VIX & fear)",
-   "value": "VIX 18.4 (p63), F&G 47",
+   "value": "VIX 20.4 (p80), F&G 40",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -120,7 +120,7 @@
   },
   {
    "name": "Event calendar",
-   "value": "FOMC in 6d",
+   "value": "FOMC in 5d",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -128,22 +128,16 @@
   }
  ],
  "fund": {
-  "price": 150.57,
-  "as_of": "2026-12-03",
-  "bar": "final",
-  "day_change_pct": -0.76,
-  "sma50": 196.43,
-  "sma200": 202.02,
+  "price": 137.885,
+  "as_of": "2026-12-04",
+  "bar": "provisional",
+  "day_change_pct": -8.42,
+  "sma50": 194.69,
+  "sma200": 201.77,
   "high52w": 239.24,
   "high_label": "52-week high",
-  "drawdown_pct": 37.1,
+  "drawdown_pct": 42.4,
   "series": [
-   {
-    "d": "2026-03-19",
-    "c": 178.56,
-    "t": "neutral",
-    "s": 47
-   },
    {
     "d": "2026-03-20",
     "c": 172.7,
@@ -1217,14 +1211,20 @@
     "c": 150.57,
     "t": "ok",
     "s": 59
+   },
+   {
+    "d": "2026-12-04",
+    "c": 137.885,
+    "t": "ok",
+    "s": 66
    }
   ]
  },
  "flips": [
   {
-   "label": "Short-term pullback",
+   "label": "Crash band",
    "direction": 1,
-   "text": "NVDA has fallen 2 straight sessions - one more down close = pullback signal (+6 pts)"
+   "text": "NVDA 5-session return -8.2% - another -3.8% reaches the validated crash band (+6 pts)"
   }
  ],
  "report_card": {
@@ -1233,7 +1233,7 @@
   "end": "2026-12-03",
   "days_total": 778,
   "backfilled_days": 711,
-  "fg_coverage_start": "2025-12-03",
+  "fg_coverage_start": "2025-12-04",
   "baseline": {
    "n": 757,
    "avg_pct": 4.36,
@@ -1271,7 +1271,7 @@
   ]
  },
  "income": {
-  "ttm_yield_pct": 0.5114,
+  "ttm_yield_pct": 0.5584,
   "tbill_3mo": 4.33
  },
  "distributions": {
@@ -1355,22 +1355,22 @@
  },
  "underlying": {
   "symbol": "NVDA",
-  "price": 150.57,
-  "sma200": 202.02,
+  "price": 137.885,
+  "sma200": 201.77,
   "above_200d": false
  },
  "vol": {
   "index": "20d realized",
-  "level": 127.8
+  "level": 127.0
  },
  "fomc": {
   "next": "2026-12-09",
-  "days_until": 6,
+  "days_until": 5,
   "imminent": false
  },
  "cpi": {
   "next": "2026-12-10",
-  "days_until": 7
+  "days_until": 6
  },
  "earnings": {
   "next": null,
@@ -1379,61 +1379,61 @@
  },
  "backtest": {
   "start": "2022-12-05",
-  "end": "2026-12-03",
+  "end": "2026-12-04",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 20900.0,
-  "dca_value": 45351.29,
-  "dca_return_pct": 116.99,
-  "dip_value": 45325.8,
-  "dip_return_pct": 116.87,
+  "dca_value": 41530.6,
+  "dca_return_pct": 98.71,
+  "dip_value": 41507.25,
+  "dip_return_pct": 98.6,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 182,
   "winner": "dca"
  },
  "headlines": [
   {
-   "title": "Analysis | Five takeaways from Jensen Huang\u2019s tense hearing with lawmakers",
-   "source": "The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb1pVSGYxc0hDSi1PWnc5bUZtYWtKM0RQUDJmMGN6Q2UxWnVlQ2llZTdULU5XYzVtbEtPejlJMTJHbG55dlAxdUQ2OFdmbEJWckFQN2JVbTk0Sm9yRG5wakZwd0pzckw4anN3VWpjNEQycWkzUXpOczJBeFpacXVUcDlpcklJR1dSdWJSYmYzTzdpOFBjY2xkbjNZX3hVTndrM016V3gtSC1kVkFVZVBWUGd3?oc=5",
-   "published": "2026-12-03T21:16:37+00:00"
-  },
-  {
-   "title": "Embattled Nvidia CEO Jensen Huang tells Senate committee it\u2019s hard to track where AI chips end up",
-   "source": "The Mercury News",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb21VMzZxTjBUT2VQNktDckZ0WElja0RXTG1IYlBpVEdubmRpdWo1Z0pDZGYybEY4alZVSTEtbDQwa3NTV29PeUd3Qk9WYTBRc1djeVNHWnEydUlyR0JkbzBuN2NCdjJuaG50UWZHMkV4NkNoSjZndEhKN0FBYUt4dTBxVi0xdENKX1ZZ?oc=5",
-   "published": "2026-12-03T21:15:15+00:00"
-  },
-  {
-   "title": "Wall Street ends mixed after US senators grill Nvidia CEO",
+   "title": "Trump backs Nvidia's Jensen Huang despite bipartisan grilling",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
-   "published": "2026-12-03T21:14:37+00:00"
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3VzTkgwMHBnLUxQUWFjc1MtczRKTFZEZlRVVWhFcnQ4VzBmVnFBYkpOSDJadURIekFNbHczRkpmTm9rd2ZGdWdtYVo1c0ZPejYxaFlDc05pdjR1cWFsMUxILWNrTVAtanFId1BRX1ZwQTYxN1dJWTM1dGxveC1KRnd0SlhmX2lZeC1mYWwwOVN0Z3JQcGVyMTJoaDRLMTdaM2tWcU0talRocTFiZXc?oc=5",
+   "published": "2026-12-04T20:01:50+00:00"
   },
   {
-   "title": "US senators take shots at Nvidia CEO Huang",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdXc0aTZyRndNRDJzeklFS3dlbktGcFBOaGJJYVlJM1BrZVd4d2VhTHZnb2NZTWJqS0lndk1vU0REemdMRHIybEJqSkR2YkxhOW9JWmdNQ1FrMUJheUNKWlhON01kX2VpQm9BcWlSLU5JZlBieTJtaXFNMlFoeTJaQ2VDZE03cHVVRnNqN3pzOWhoUnJjT1o0?oc=5",
-   "published": "2026-12-03T21:11:11+00:00"
+   "title": "Nvidia Shares Lead Renewed Slide in Tech Shares",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGJEbzFfaXMxQ0czQ1FKUjFMYkdOVVNjUEVEeTZLaW03WVBTZTBscUQ5cVFPVGxOTnBKLVE0OEdqSnZOUXhzUENpTlVwU2F6bUZXeWpXR1VuWDZuMkFteGk0ZWo1WGhBSUhhNHl3V29RLUhSVXV0djdpdWZaUDUxa2VCQ0E3VmhaR2FnZFF3WnR1d1hFNmMyUFB1bmFmVEZ3S0RPN2J2blpwdUdQMjhnXzhJZw?oc=5",
+   "published": "2026-12-04T19:41:00+00:00"
   },
   {
-   "title": "Jensen Huang Divorce Speculation As He Confirms Affairs: Why Wife Lori Huang Could Walk Away With Half",
-   "source": "Forbes",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNOF9kODNFSkFnUEpkcUxMbVdhcGZBRW1FUUxMb3FmXzdfb1F4S3ZuREw0R0Z4bzh4V3d3S2ZuOFB1eTRmRGwxSXZWMVBPc3pvZHJFa0RLcXVET2dZYnI5QmtJV0hGZjdFU1RWWXNuSXkxTHd0T1ctRnZDd2xHZS1mbDU2Y0xxNFl4Tk56TVN3X0FkV1g3Ylpmb3Ntd1N3cTc3c3lvVEpFOXFDVTEySkJ6SUUtZ2kzTTI2S3c2Qks3b2RWSjhHV0Z2Nm8zQm5FS05ndHQtSnFuWFdwanFjNEtXZVc4bUQ1MmNwaXgxZzRRanJ3ZnVzQmtRQndPbXdLdjBK?oc=5",
-   "published": "2026-12-03T21:04:11+00:00"
+   "title": "Nvidia\u2019s stock slides as report says the company may miss its 10-Q filing deadline",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObHhUVGM5TExmaWp6VWJGSG8zdDdpc0FkS0xHaDRVSUgyWE02bVNfLXJtVkhhb094T3BmYzV1Q0FidFJ4R1JQSW9iNHp1LTRGNURpT0NaOThTczU0MHBFMlJKNC1ZZ3NwYmEzdzR6TG5uOHVFUGszbjBQR3gtTW5aNkhOUDBib2JRSXliRFZySndBeFpmcTBtYmVvWXozODdfbVZzRW9SZ3prSmUxOVNLQThWSVVLa2F4QjBSUFI2d0x4UQ?oc=5",
+   "published": "2026-12-04T19:30:00+00:00"
   },
   {
-   "title": "What to know about Nvidia, its chips and US export policy - ABC News",
-   "source": "Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRld5ZkdfSWdxMk9GRjVxY3VDa19mNklraXMwdVNXakUycGRyZVk1RTJadUlIVm1ya2ZyYUpyaUhkcGx6R2NONjJzYWdzTE1NS09nTF96amFqeGVmZnN2ZWhzRnFjdV9TbHRzMWxhWUkzOGliajdTbE9ValkyQTd1R1VHTdIBiAFBVV95cUxObzVGYjJKeVRIUEZBd0FRMEhOLUpnU0FiOGdqdkU2V3RuLUNBRERBQ0IxdG9Vd0RCV1lPNDNpeExNRXR1dUp4QWRJeXBPTDdPNnNsb2pTVmItdVp5dDJkSEJpRDlSUUwxSDVNTWJ5YzEzelE0NXRnTEwyeVI3QlNZdVRyVHdGWmxE?oc=5",
-   "published": "2026-12-03T20:58:25+00:00"
+   "title": "Nvidia Is Reportedly Set To Miss Today's Deadline for a Key Financial Filing. Here's What That Means After Jensen Huang's Congressional Grilling",
+   "source": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQanFIQldnNEE1WVZ4TGYzX19OQWJEQVA0cjlPNnZwR2dqa2pBX002NTk2MFJiMkNZNkhHalBBN29QWFVxRERCV2c2NkxQYTh2ajRyRnlseWZCNERDVm1BaDljQkxDeDg4SGFjcFY2MnN6SXJEc3lfdGpkSXBOY0w4cGQzSnh5RDRhOW9sQ0ZMNWFxT2tHXzZuR2R1ZkdGbldjc3VzTjJDeTVrM3hyUTJJLXhucTVvYjVuSzV5aWplWnNzNGVVOVpQU1BGeDdHY0FxaDFwcDZFX0ZMVGFKd3V3Vk9lUnhYTmRqN2xXU3lOUDVBS05qVTR0V3VHOHFtMGhXUlk1MWlKSUFZY2dvcnhnOVN0cko?oc=5",
+   "published": "2026-12-04T19:22:02+00:00"
+  },
+  {
+   "title": "Warnock, Trump trade words over Nvidia CEO Jensen Huang's Senate committee hearing",
+   "source": "CBS News",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYzJfMzFFOXRiUUhrUTNSVGZCY2V3NUlnX0FpRENTeUpMN1FRZWhLeFI3WUVFcjBPLXMtZnFWLWNDOFZDZVdpSmJBUWVRWWJLbm43WjNhSS00RG5JT05jT216OVBGamdIWkVSc1NCX3ROYlFGalZpUlAwZktZbEM0UnNwSU9zYVZUSWw5b01YcW1SQkluaks5S0JfVXl2bnAzSGJQVWFTMXJyYnJmMVlJZ05vclZYUFBvTHc?oc=5",
+   "published": "2026-12-04T19:17:47+00:00"
+  },
+  {
+   "title": "6 takeaways from the Senate\u2019s fiery hearing with Nvidia CEO Jensen Huang",
+   "source": "NBC News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa3JfR2FFLVN4ZXk4ZkdSNTZ5ZmNHdlhKSENsOHlWY2xSNV9SNkEzN3pZSnFFTW95NDAwMUJuTUc2eUZINjUyem04cEtGX2kzT0Z5b19xeC1OVzlrWjhQaDJyMExnTDNDcTNaNURFYTB1Z2R1SVlWVGZmaHRWOXIzUVdzWkQ2emF3QWlSOUs1TWZRTkhVaVNUeExnbw?oc=5",
+   "published": "2026-12-04T19:15:00+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-03T21:25:22+00:00",
+  "run_at": "2026-12-04T20:10:21+00:00",
   "session": {
-   "date": "2026-12-03",
-   "bar": "final"
+   "date": "2026-12-04",
+   "bar": "provisional"
   },
   "sources": {
    "calendar:CPI": {
@@ -1449,7 +1449,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-03T21:11:04+00:00"
+    "as_of": "2026-12-04T20:04:50+00:00"
    },
    "earnings:NVDA": {
     "ok": false,
@@ -1473,7 +1473,7 @@
    "fred:BAMLH0A0HYM2": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-02"
+    "as_of": "2026-12-03"
    },
    "fred:DGS3MO": {
     "ok": true,
@@ -1484,96 +1484,96 @@
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-03T21:04:00+00:00"
+    "as_of": "2026-12-04T19:57:00+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-03T21:13:16+00:00"
+    "as_of": "2026-12-04T19:58:31+00:00"
    },
    "news:NVDA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-03T21:16:37+00:00"
+    "as_of": "2026-12-04T20:01:50+00:00"
    },
    "news:SPCX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-03T21:20:00+00:00"
+    "as_of": "2026-12-04T20:00:06+00:00"
    },
    "news:TSLA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-03T21:12:00+00:00"
+    "as_of": "2026-12-04T20:00:06+00:00"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-03"
+    "bar": "provisional",
+    "as_of": "2026-12-04"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-03"
+    "bar": "provisional",
+    "as_of": "2026-12-04"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-03T21:25Z"
+    "as_of": "2026-12-04T20:10Z"
    },
    "yahoo:NVDA": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-03"
+    "bar": "provisional",
+    "as_of": "2026-12-04"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-03"
+    "bar": "provisional",
+    "as_of": "2026-12-04"
    },
    "yahoo:SPCX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-03"
+    "bar": "provisional",
+    "as_of": "2026-12-04"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-03"
+    "bar": "provisional",
+    "as_of": "2026-12-04"
    },
    "yahoo:TSLA": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-03"
+    "bar": "provisional",
+    "as_of": "2026-12-04"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "prior_close",
-    "as_of": "2026-12-02"
+    "bar": "provisional",
+    "as_of": "2026-12-04"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-03"
+    "bar": "provisional",
+    "as_of": "2026-12-04"
    },
    "yahoo:^VXN": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-02"
+    "as_of": "2026-12-03"
    }
   },
   "degraded": [
