@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-07T12:00:25+00:00",
+ "generated_at": "2026-12-07T20:10:22+00:00",
  "rules_version": 4,
  "ticker": "GOOG",
  "asset": {
   "kind": "stock",
   "name": "Alphabet",
   "ipo": null,
-  "sessions": 1004,
+  "sessions": 1003,
   "too_young": false,
   "validated": true,
   "evidence": "tsla_framework"
  },
  "verdict": {
-  "label": "Mild tailwind - fine day to buy",
-  "summary": "A validated single-stock condition is in your favor on GOOG today. Nothing dramatic - and single-stock risk still dwarfs entry timing. Weights come from the TSLA-validated single-stock framework, applied provisionally to GOOG.",
-  "tone": "ok",
-  "score": 1.0,
-  "score100": 56,
+  "label": "No edge either way",
+  "summary": "None of the scored GOOG conditions are present. Unlike the index funds, this page can't add \"any day is fine\": that logic was proven on diversified indexes, not single companies. Weights come from the TSLA-validated single-stock framework, applied provisionally to GOOG.",
+  "tone": "neutral",
+  "score": 0.0,
+  "score100": 50,
   "weights_max": 4.5
  },
  "meter": {
@@ -26,13 +26,13 @@
  "signals": [
   {
    "name": "Short-term pullback (reversal)",
-   "value": "3 down days",
-   "score": 1.0,
+   "value": "no pullback",
+   "score": 0.0,
    "weight": 2.0,
-   "lean": "good",
-   "note": "GOOG has closed down 3 straight sessions. Under the TSLA single-stock framework this earns +1.0 (provisional on GOOG): three down closes tended to bounce the next day on the calibrated name.",
+   "lean": "neutral",
+   "note": "No qualifying pullback. Scores after 3 straight down closes (+1.0) or a 12%+ five-session drop (+2.0) \u2014 thresholds from the TSLA validation (high-vol single name), applied here provisionally. The index's milder \u22123% band is not used.",
    "viz": {
-    "pos": 100.0,
+    "pos": 83.8,
     "labels": [
      "\u221215% in 5d",
      "flat"
@@ -72,13 +72,13 @@
   },
   {
    "name": "Distance from 52-week high",
-   "value": "29.3%",
+   "value": "28.6%",
    "score": 0.0,
    "weight": 1.0,
    "lean": "neutral",
    "note": "A 20-35% drawdown - past the falling-knife band, short of deep value. 16 years of history show no reliable edge either way in this no-man's-land.",
    "viz": {
-    "pos": 58.6,
+    "pos": 57.2,
     "labels": [
      "at the high",
      "\u221250%"
@@ -112,7 +112,7 @@
   },
   {
    "name": "Market backdrop (VIX & fear)",
-   "value": "VIX 21.7 (p84), F&G 40",
+   "value": "VIX 23.9 (p88), F&G 32",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -128,22 +128,16 @@
   }
  ],
  "fund": {
-  "price": 281.75,
-  "as_of": "2026-12-04",
-  "bar": "final",
-  "day_change_pct": -2.08,
-  "sma50": 308.45,
-  "sma200": 333.55,
+  "price": 284.67,
+  "as_of": "2026-12-07",
+  "bar": "provisional",
+  "day_change_pct": 1.04,
+  "sma50": 307.33,
+  "sma200": 333.4,
   "high52w": 399.04,
   "high_label": "52-week high",
-  "drawdown_pct": 29.4,
+  "drawdown_pct": 28.7,
   "series": [
-   {
-    "d": "2026-03-20",
-    "c": 298.79,
-    "t": "neutral",
-    "s": 47
-   },
    {
     "d": "2026-03-23",
     "c": 299.02,
@@ -1217,6 +1211,12 @@
     "c": 281.75,
     "t": "ok",
     "s": 56
+   },
+   {
+    "d": "2026-12-07",
+    "c": 284.67,
+    "t": "neutral",
+    "s": 50
    }
   ]
  },
@@ -1271,7 +1271,7 @@
   ]
  },
  "income": {
-  "ttm_yield_pct": 0.3052,
+  "ttm_yield_pct": 0.3021,
   "tbill_3mo": 4.34
  },
  "distributions": {
@@ -1331,13 +1331,13 @@
  },
  "underlying": {
   "symbol": "GOOG",
-  "price": 281.75,
-  "sma200": 333.55,
+  "price": 284.67,
+  "sma200": 333.4,
   "above_200d": false
  },
  "vol": {
   "index": "20d realized",
-  "level": 43.4
+  "level": 43.5
  },
  "fomc": {
   "next": "2026-12-09",
@@ -1354,62 +1354,62 @@
   "estimate": false
  },
  "backtest": {
-  "start": "2022-12-05",
-  "end": "2026-12-04",
+  "start": "2022-12-07",
+  "end": "2026-12-07",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
-  "invested": 20900.0,
-  "dca_value": 34497.49,
-  "dca_return_pct": 65.06,
-  "dip_value": 34563.08,
-  "dip_return_pct": 65.37,
+  "invested": 21000.0,
+  "dca_value": 34969.29,
+  "dca_return_pct": 66.52,
+  "dip_value": 35042.31,
+  "dip_return_pct": 66.87,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 164,
   "winner": "dip"
  },
  "headlines": [
   {
-   "title": "Google surpasses 50 billion visual searches per month: images and cameras are gaining ground on the search engine",
-   "source": "Revista Merca2.0",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNckVSXzJGOTdIYkI4cFZuTi1tQmVqeVRWeWhVbFRfdFBaeHZtbUpERFlGR3dnTnlQSEVVdEJxSVNxalBRMHpseDBCNlY2Nm1Jdk5sSWxKTzJXZ3N0V2pJZU04MFR2STNrUW9hSERPeGc1Wl8xSlZBWlRJaWs3UWc2c0ZmQkxwU2ljdDhVamoteVAwbkhybUxIVlhRU0MzLW9CUVFYYzgtdC1xVUNVUUxQUFNnVlZiOVBVcFJaMnl3d1dFUHZzZHZoZngtR2d1TlV6MG9n?oc=5",
-   "published": "2026-12-07T11:46:53+00:00"
+   "title": "Google Shares A Notification Over Blocking Googlebot With HTTP 403",
+   "source": "Search Engine Roundtable",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbE0zN1dJSW1ycXp4MU15cUNhell4SDZhckFsYXphR0hvU3ZrZDAySk1ZRDhZMWM4UVN0emhoSEpieFFBTW5hMzAwc2s4VWZBbkc5WF9nZ0k1Ym5md0JRMUFQM1NvZEwwN01GMjAwOG5kdWxNWHVVaTZaQnU3QjBGZWVKS1FrRGVhVWpKRWxIWVo?oc=5",
+   "published": "2026-12-07T20:05:00+00:00"
   },
   {
-   "title": "Here's what happens to your Google account when you die",
-   "source": "Android Authority",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hUExhS1N5UmtybE41VTU2OWI3cmw0RGplYmdzYzQ2YUxLdkVUdlh0UWNWb0I0ZkNWNGFIMDN0RjFveXBwMXpsVFFwcnMtYzcydV9ZTkdPYTYtVHVWNmo3VDBMalp0dVV0YllBamx6cTBFU1hJbVJv?oc=5",
-   "published": "2026-12-07T11:46:00+00:00"
+   "title": "Google pays $75K bounty for executing code in feedback forms",
+   "source": "The Register",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOazhsdjNUV09YQ3RQc0wtM1c1NmxRXzc0RDA5eEsxWEFpdWZKMzhDUnExOG9tdWYyZmdWOHNaUXozWDB1clhZclBCRGt6SmVCaXdKSkRITm9vY2lVN3U0cEZTVWFKMTFPaFVTX2VVTUNoTEc2UzZHcVhuQWpaUjJtRUwxNVZsb0tGaUJSY1ZnS1B1UjdyeGE3TnRSNzh6cjJMbDlCWkxHTHNVSkRWdFFaRHlNMXJJdw?oc=5",
+   "published": "2026-12-07T20:03:00+00:00"
   },
   {
-   "title": "Banijay Kids & Family Launches Totally Spies! Season 8 on YouTube in the US",
-   "source": "todotvnews.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTGM5YTcxZzQ4MC0yb2pDNUItaHNPWkZaZTQ4NXFOcmFmMDBHQTRKZ0o3SnlfZ2dMVTFuRmxIZFdyQkVLV3ZGWjMyU3dQVmNfZ0Fnc0kxb0dpLXY4MWR6b29mTi02MkR0TmpTWURMemFBNXhNMG42SmlkYV9xeHRfX19QV3RTenRmZHZIN3BmWmRnWjJqclpYVTdWZmo0a3JpNEl0dzRn?oc=5",
-   "published": "2026-12-07T11:44:41+00:00"
+   "title": "Suno CEO Agrees With YouTube Cutting Pay for Fully AI-Generated Songs",
+   "source": "Billboard",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb1JhTUZwTEdUakF5Wk5XbTg2VmxRa1VHV0VMVzNHeXZscE1OQ0tSSmpKTVUzUmRnTE5GcWZlXzZ5Zno4YW9OLUk0NTF2YkV1dzMtUEJiT3pveE01NzhxZ01uWE5ydjhpcENXeFlNWjA0VnBqd2VScXRKdDFSa2V3WUp4cXRMWVhtMDZVYlBuYmZwbncy?oc=5",
+   "published": "2026-12-07T20:00:20+00:00"
   },
   {
-   "title": "Google\u2019s Android 18 Beta Is Already Here, And It Could Be The Perfect Antidote To The Ongoing RAMageddon",
-   "source": "Wccftech",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd0JFTDVMcXBPQTlzRDBpVFlkOHljaVIxcW1QWmRVUWQ2c2lLUWRuWVVsV1JSdjBVanU1YjhScWp1RGVObjkwcS1acnBTcENld1BXYjItN3RzQUpTazlDWWhOQ2Y0RFNLRGVjTXRRMW9fUU5xLXBQZXMzaGtlSGZ1X2VSckZUQWpjbnQ5UE5pZnpWeDRtMWRvNlpKMXlvY2EwVldhdTUxdWZ6dzAzeTgtRlB4WmtGZ0RxNUliT1Yyd3hhUdIBxwFBVV95cUxPZFdQVzN6amloTXJuNDJ1TUFwMXlvYnR5ZGpWQXRQcmhDZWlWM01VWXZpU0o4Uk4xdkx6aUhoRTJncElJVkRzMldmVGN5OXdjaWVOX2kxdzA0RDdfWHkwSjdLMHBkWmtRaFlaMXM3M0V4Ti1BSGc3anRMcDJGcnl0S01yTWJITHF5ZnE3NE5GNG1fWmdBc2lLeS1JMFp5SHIzQXBLdlJZTnk1UW1iR0ZsaEQzeFJRUEI3SlcxWWlHRjI1aElfSlI0?oc=5",
-   "published": "2026-12-07T11:32:59+00:00"
+   "title": "Suno Endorses YouTube's Move to Demonetize Fully AI-Generated Songs",
+   "source": "Variety",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcDlGdXZ1Z2dZMTJFSXU5TUV0akc0LThLYUtYS1dUQ0U2NlRSbHdBRFZ6SFN3MlFNU3dyenhiWVUzUW9QVVN2OU9vU0ZJcmNsZmFxYUNidUQ2eVBKbEVUQWIzdUMxWHdMLWtXODlad2s5UlFzbjNkR2lGQ2Rnd2Jqa3JB?oc=5",
+   "published": "2026-12-07T20:00:00+00:00"
   },
   {
-   "title": "Alphabet Holds Support as Ad Headlines Steer Trading",
-   "source": "TradingPedia",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTBmcFBrVHZHNTJKMzZ1X2FDRFU0YXJMMzB2MDVOOHEyejJiaDliVFJaM2taT01YeV9Sc3BEc0FMMXB4ZUhHZEM1b3paRFlVT080UXNBYXlBMmlJZnkyWWlWTllLdXh4S3o4ZnFDcFRJLWtJN2JnbUY5QzVOeDk3QlpTX0x4QlZXTEhQZ2ZqVy1NeElOSEZYMw?oc=5",
-   "published": "2026-12-07T11:24:14+00:00"
+   "title": "Roto-Rooter president on AI, the \u2018Google tax,\u2019 and 2027",
+   "source": "Homepros",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TMldXRExoWFBYWnllb3dZWVBUaFgwRDdhc0hfS3ZRYlhDeXhJdGp1V1Axc1VibG0yV1REYURTSS1qMEVVV1BrZW5vTmJwMlBKeGExZWxsTElfM0NYRWEyckVyWk8weXU2OVYxMG9XUzJVdktpMmpWS3R1WkxHZE0?oc=5",
+   "published": "2026-12-07T19:41:40+00:00"
   },
   {
-   "title": "A former Google executive invested $25,000 in Twitter when it was still called Twttr; he later built one",
-   "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxPUVNpbV9vYVk4SEdtZ0ZXLXh2UERVZ3BUVGEzOXdvRHhhTGJxRkx6bURmZ2pLN05wUmFCeWNPMEdueFdSYjJPSXN6ZEJLMm44NzlHUXBRZ1J5Qy1xWnVJRkJ4bEFWRFZqVl9JeFZuQVFBaVFvVklLT0J2UjEySGtBZ1VtZ0daSzB6TXZ4ODNzX1RPaE5la1NNVWRWek1zS2xxRU9nTFMtTzR5bjhMdGFtU0hFZlYwNlJaLXU3cXdMOWdkV1pWbVY1YW4wSWZ5SUJYZExiSmZHVTZBUUx5eWRKUTJBWGZoVkFPOXJiX2VNRzRPWHFsRWFqMkp2MFJHM0NTakNFTjRrNE1pcWhZUTQ5N1VMSnJWN3BiNFlpcDVGQ3ZLc1NKQUh5Qm1xd2VPZ1hXSkprZ0tCRC0weERTdDVkRldMc21SVjJTYVRwa0RXamw0Zmt0eHp5azlFT2JYX1ZzZjVmOVZZMFY2N0FSYkHSAfMCQVVfeXFMTmVmejY0VFpXUVhJYzZBQmNvMnZYTVVrS1E0QVUwTXU4Qy1EbmltRXE2YXZRQ01sUDlxY1I0Q0MtMzE3RVRDN1FQd3B3N0Rha180R2tjSTkzSkhDejA2Qkx5d0RfVzF3OGlOYm1ueVV6YUlUVnJJTi1oZTlEXzAyWG01VThGVGEySnhxUGpkOEhOelRwOTk1ZVVPQ3paX0VCZThCUXRqYVdDam5aVVhPaU5HSXduUHJsdlNfWU01cHNaRmktTGc4dS01M2MxZU81b2FaemV3WXNVYXFURWtYNFB6c1Y4VmVST21mTTEzamg5azNacjNtNTljdzJZNzdSMHVOb1JqRWNVMDFzd0VfSktBNVJCaWx4MHNYanlrcDlPX0UzQzBwZlEwTGxvU0FjN0dCSFczSmRIRkVUNWNDRkhJVGd6WnVZMTRjVFpiM0FJVjMwc3BqT0NaWDJBUTBHOHNReWdwN3hLVlJ4TFFQRGdlYUE?oc=5",
-   "published": "2026-12-07T11:18:00+00:00"
+   "title": "Google announces data center site exploration in Delaware County",
+   "source": "Ball State Daily News",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQm1reGlWOWRWc2xlVl94REtTWGlpYUxkNUpWblJic2wyVnlTQjVURDZoVHMwaF9ZTFZoRTZFQXd5Z0c1SEFrSjFsTm1ua3FkTFYzOVdCdGFpaWN5SU1USEtUUE5uU1BRLVg0Zk9UVVlOMHVsZWxhR2I4WlpLMml0YkludzVtUktlNThSUWFlVncwQS1VWjBEQVNrX1VDc1E1blpnZ3dudmhFLUpoeVlSZ1pZVUJKSDg?oc=5",
+   "published": "2026-12-07T19:36:29+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-07T12:00:26+00:00",
+  "run_at": "2026-12-07T20:10:22+00:00",
   "session": {
-   "date": "2026-12-04",
-   "bar": "final"
+   "date": "2026-12-07",
+   "bar": "provisional"
   },
   "sources": {
    "calendar:CPI": {
@@ -1425,7 +1425,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-07T11:43:46+00:00"
+    "as_of": "2026-12-07T20:03:26+00:00"
    },
    "earnings:GOOG": {
     "ok": false,
@@ -1454,7 +1454,7 @@
    "fred:BAMLH0A0HYM2": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-03"
+    "as_of": "2026-12-04"
    },
    "fred:DGS3MO": {
     "ok": true,
@@ -1465,102 +1465,102 @@
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-07T11:46:53+00:00"
+    "as_of": "2026-12-07T20:05:00+00:00"
    },
    "news:GPIQ": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-07T11:34:00+00:00"
+    "as_of": "2026-12-07T19:58:12+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-07T11:33:33+00:00"
+    "as_of": "2026-12-07T19:59:23+00:00"
    },
    "news:NVDA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-07T11:54:00+00:00"
+    "as_of": "2026-12-07T20:04:00+00:00"
    },
    "news:SPCX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-07T11:58:45+00:00"
+    "as_of": "2026-12-07T20:02:55+00:00"
    },
    "news:TSLA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-07T11:55:35+00:00"
+    "as_of": "2026-12-07T20:02:55+00:00"
    },
    "yahoo:GOOG": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-04"
+    "bar": "provisional",
+    "as_of": "2026-12-07"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-04"
+    "bar": "provisional",
+    "as_of": "2026-12-07"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-04"
+    "bar": "provisional",
+    "as_of": "2026-12-07"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-07T12:00Z"
+    "as_of": "2026-12-07T20:10Z"
    },
    "yahoo:NVDA": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-04"
+    "bar": "provisional",
+    "as_of": "2026-12-07"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-04"
+    "bar": "provisional",
+    "as_of": "2026-12-07"
    },
    "yahoo:SPCX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-04"
+    "bar": "provisional",
+    "as_of": "2026-12-07"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-04"
+    "bar": "provisional",
+    "as_of": "2026-12-07"
    },
    "yahoo:TSLA": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-04"
+    "bar": "provisional",
+    "as_of": "2026-12-07"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "prior_close",
-    "as_of": "2026-12-04"
+    "bar": "provisional",
+    "as_of": "2026-12-07"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-04"
+    "bar": "provisional",
+    "as_of": "2026-12-07"
    },
    "yahoo:^VXN": {
     "ok": true,
