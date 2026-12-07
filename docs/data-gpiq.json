@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-04T22:13:04+00:00",
+ "generated_at": "2026-12-07T12:00:12+00:00",
  "rules_version": 4,
  "ticker": "GPIQ",
  "verdict": {
-  "label": "Mild tailwind - fine day to buy",
-  "summary": "A validated rare condition is in your favor today. Nothing dramatic, but no reason to wait either.",
-  "tone": "ok",
-  "score": 1.5,
-  "score100": 59,
+  "label": "Better-than-usual entry",
+  "summary": "Heavily-weighted rare conditions aligned today - the kind of setup that has historically rewarded buyers. If you have cash earmarked for GPIQ, this is a sensible day to deploy it.",
+  "tone": "good",
+  "score": 3.0,
+  "score100": 69,
   "weights_max": 8.0
  },
  "meter": {
@@ -17,13 +17,13 @@
  "signals": [
   {
    "name": "VXN vs its own past year",
-   "value": "26.5 (p67)",
-   "score": 0.0,
+   "value": "30.3 (p90)",
+   "score": 1.5,
    "weight": 1.5,
-   "lean": "neutral",
-   "note": "Nasdaq-100 volatility mid-range for the past year. Premiums ordinary.",
+   "lean": "good",
+   "note": "Nasdaq-100 volatility in the top decile of its past year - the one vol band two independent backtests found reliably positive (about +1pt over the next month, so it carries a 1.5 weight).",
    "viz": {
-    "pos": 67.2,
+    "pos": 90.0,
     "labels": [
      "calm year",
      "p90+ scores"
@@ -63,13 +63,13 @@
   },
   {
    "name": "Tech fear premium (VXN/VIX)",
-   "value": "1.43x (p70)",
+   "value": "1.40x (p63)",
    "score": 0,
    "weight": 0,
-   "lean": "bad",
-   "note": "Tech options pricier than usual relative to the broad market. Intuition says that's a contrarian buy signal - the audits found the opposite: rich tech fear premiums preceded weaker returns. So this reads bad, not good.",
+   "lean": "neutral",
+   "note": "Tech vol priced normally relative to the broad market. The audits found rich tech premiums preceded weaker returns, so this only turns interesting at the extremes.",
    "viz": {
-    "pos": 69.6,
+    "pos": 62.8,
     "labels": [
      "cheap tech vol",
      "rich tech vol"
@@ -90,7 +90,7 @@
   },
   {
    "name": "Are call-sellers overpaid?",
-   "value": "-16.3 pts",
+   "value": "-12.5 pts",
    "score": 0,
    "weight": 0,
    "lean": "bad",
@@ -249,11 +249,11 @@
   },
   {
    "name": "Event calendar",
-   "value": "FOMC in 5d",
+   "value": "FOMC in 2d",
    "score": 0,
    "weight": 0,
-   "lean": "neutral",
-   "note": "No event risk in the next few days (next CPI 2026-12-10, next FOMC 2026-12-09)."
+   "lean": "bad",
+   "note": "Rate decision within 2 days - a volatility event ahead. Not a reason to skip a scheduled buy, but expect a swing either way."
   }
  ],
  "fund": {
@@ -1343,8 +1343,8 @@
    {
     "d": "2026-12-04",
     "c": 50.89,
-    "t": "ok",
-    "s": 59
+    "t": "good",
+    "s": 69
    }
   ]
  },
@@ -1353,11 +1353,6 @@
    "label": "VIX curve inversion",
    "direction": 1,
    "text": "VIX/VIX3M ratio at 1.00 (now 0.96) = inverted vol curve, genuine panic (+6 pts)"
-  },
-  {
-   "label": "Top-decile premiums",
-   "direction": 1,
-   "text": "VXN above 30.2 (now 26.5) = top decile of its past year (+9 pts)"
   },
   {
    "label": "Extreme fear",
@@ -1376,7 +1371,7 @@
   "end": "2026-12-04",
   "days_total": 779,
   "backfilled_days": 706,
-  "fg_coverage_start": "2025-12-04",
+  "fg_coverage_start": "2025-12-08",
   "baseline": {
    "n": 758,
    "avg_pct": 1.58,
@@ -1411,8 +1406,8 @@
   "tbill_3mo": 4.34
  },
  "fx": {
-  "usd_krw": 1318.08,
-  "as_of": "2026-12-04T22:00Z"
+  "usd_krw": 1312.44,
+  "as_of": "2026-12-07T12:00Z"
  },
  "distributions": {
   "history": [
@@ -1541,16 +1536,16 @@
  },
  "vol": {
   "index": "VXN",
-  "level": 26.46
+  "level": 30.33
  },
  "fomc": {
   "next": "2026-12-09",
-  "days_until": 5,
-  "imminent": false
+  "days_until": 2,
+  "imminent": true
  },
  "cpi": {
   "next": "2026-12-10",
-  "days_until": 6
+  "days_until": 3
  },
  "backtest": {
   "start": "2023-10-27",
@@ -1560,7 +1555,7 @@
   "invested": 16300.0,
   "dca_value": 19975.69,
   "dca_return_pct": 22.55,
-  "dip_value": 19769.35,
+  "dip_value": 19769.34,
   "dip_return_pct": 21.28,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 69,
@@ -1568,44 +1563,44 @@
  },
  "headlines": [
   {
-   "title": "Risk-Off Sentiment and Global Glut Fears Pressure Crude Oil Prices",
+   "title": "Gen Z's AI Dilemma: Get on the Train or Get Run Over",
+   "source": "Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekgycVc1V0doQmFPVFNfU0VKYXM2MHk3TjNkbUxRdVN4TURHRFVuTVgwQy1xdUpqTlJVbmRnRXViOTFFMU1hTFM4eXhzWjlwcGxMM1ZBWWFXLWpfa0JqQkR4T3RkRW5sYXVGOW1CUlVuYnU4MmxPZ244a1l3QjJjcXh4V1JmQ1pWVi0zdEZXYmRXeXV1VFE?oc=5",
+   "published": "2026-12-07T11:34:00+00:00"
+  },
+  {
+   "title": "1 Stock-Split Candidate to Buy Before 2027",
    "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPS2JkVFhKN2RRUlAzWHVpNks4ZWw4UVg1anpEOUhUMjFNTFpmQ0dSWUFrLWdwY3pHRzJJeUtmM3dqOUtqU1Noa1VmOUl1OUVnN05KZzZtcEhjUkN0ZXNncU1JRzZwSWRGMmR1dzRmSTBFczVlcXk2VmxTSnhJUk0yRFBxVjBNQ3JrdVU4eGNvd29MNHlKMU5HZ3Nn?oc=5",
-   "published": "2026-12-04T22:04:00+00:00"
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9La3g3NEVGNlY5NGlBWlpXMXU3WFRpcUJMTWhRbUtkZGRub21hY1pwZWJCSlNTWnRQOGFVeW80MVAzZnp1M1NLUmM1TEdydWxyTGpWcUVJdmdXN1FoY0RLalpKbVROZ09salZyeUlVSHhGdw?oc=5",
+   "published": "2026-12-07T11:33:00+00:00"
   },
   {
-   "title": "GATX: 3 Key Takeaways for Long-Term Investors",
+   "title": "Anthropic\u2019s Amodei Sees Global Slowdown in AI Development Coming",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRlJrajZDVFNQckxueUQ1VjVZT1FZRS1FTVJ6VmZVT2d0T05aQTROeHpkczNQakx1U1hOZnZKTHNYYUcyV3FKV21HMlM4V2xtdFdkdkVCOHRVeWlES0k3aHA0bzRmUTVQQTFRWExuOElvMmZOWnk4RWRrWDlzMXRfZHFvN0oyQlc3eHVMWjZIU0FEVXpPZ1A5a0pzZkl5TzBzU3JWc0pXZlNqNGdxdE9MRFpYODhPV05xRXc?oc=5",
+   "published": "2026-12-07T11:31:50+00:00"
+  },
+  {
+   "title": "Anthropic CEO says US should only pause AI development if China does too",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ3hoMEpJd3FKQy1qTjBjU0ExaFd2VEdXU01rcy1Mb1JIekh5WGQxSE5leGRrblh4RTAwU0k0UU5tenRnM2lvV1ZSVGZMcW4wUmN4N3VMbGZYbnZaRmhKeGlQQXV0OVBZRXFDRlpBYk1JeHZrUDNwUHRXX3J6YlJTbzFSUnZMaUxTYnhlbU5oSmQydk9RX2MtYl9ZV0VFVUZXREZaZ0FhNWJVZlhjY3Axd3h6RTJ4YV9nUUowdA?oc=5",
+   "published": "2026-12-07T11:29:12+00:00"
+  },
+  {
+   "title": "Stratum Holdings Corp. Announces Estimated Stockholders\u2019 Equity and Regained Compliance with Nasdaq Listing Rule 5550(b)(1)",
    "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13c1NSdEJNZEJ2NWE4S2JsMXdLMkZVTlZhX2x4TVhlUGYyd0UwY0pjeVhoa0Jabk9tajFMQlNTeWExcXRtempRdmN1UlhQc2ExV0VRYm9sT0hrbVhmRTBZZzU2MnMzb2dndW5FaW1QcGdmT2UwSnduVzdBTW8?oc=5",
-   "published": "2026-12-04T22:01:00+00:00"
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcXpzOUxBbmdiNzB3LUxqRGJPNEN6azNZaVVJYWFhbGp4NnpGZmZOUE9NVWxackVuWFEtS19INTd4cGJwRlJiU0Y1VUFsZWQ3UFNUcEgxUTRwRzRsU21oZ0hqTHNSZGJNNld1LXBlZTJkaE9hQ3Bfel9RcDgyY2RrR3N4eGRNWEwwZG1Dd3A4XzNuWUxiRnN2Slg3YVB4NW5pNlhocjRVYUlJdXdVcE5qQ0V4Mkw0NjIx?oc=5",
+   "published": "2026-12-07T11:29:00+00:00"
   },
   {
-   "title": "California expands AI access statewide through new agreement with OpenAI",
-   "source": "StateScoop",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVGU5OVBIQndmbnZ4Tm1EeDAzN05LSTZsZDh1QnZnQllWZm5OSEFOSDlyaE11VmF0WFI2Tm1Vb2s5V0cxalhEYmtKekpVODFGVjFfbVNMaG1wRExJbWFHNGhQdHc3WS1tQW5XUGJ6YkN2ekZuOEk3VHhSZVBEbXYxSU91NEVJTUQyeHk0NjlsNjc5ZkE4TTN4eEZWMm8?oc=5",
-   "published": "2026-12-04T21:59:45+00:00"
-  },
-  {
-   "title": "Oragenics, Inc. Announces 1-for-6.5 Reverse Stock Split",
+   "title": "Hawaiian Electric Industries, Inc. Furnishes Investor Presentation",
    "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSGkwRWdSaXZLOTRhZXVxcVZTYzE2bEN0Zy1pNFZUM1dGckUxamZMMWx4VlE4Yk9yZWxYSzRicE4xcWxFb200czRWRnZnSHdzTExJYnp5LUdoX3hkYnlPZThTdFVOOGZTX0o5dUZkQXBTNGJpR3EycERtbUJZQ3hzSkRMOEN3ckU?oc=5",
-   "published": "2026-12-04T21:59:00+00:00"
-  },
-  {
-   "title": "How we're protecting and rewarding artists as AI changes music",
-   "source": "blog.youtube",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85aVFwUXhvTjVfNUxnZEQ3VF9nT1RfNXlaUHBuY19NcktJT1NBemFiaFlqaUxlQ2Z0dWdOT0pUV0kzd2U1UjRxcXBENTBvMlM4LU5oM2x3a3VlNERnNlVhYlUtd090YjVUaFdsSnhFOEp2SjhONDVSLUJseVBVQQ?oc=5",
-   "published": "2026-12-04T21:57:37+00:00"
-  },
-  {
-   "title": "5 lessons from Fusion customers using AI agents",
-   "source": "Oracle Blogs",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOcGZERVJxRmZCUzRCRFQ1RzRVdzdZODFyUVVVd0tjMXA4bm90cUhJWFdZNnFqM3JwOUNtSVI2YkYtLWN2Q1FoNFBhdWY5akJfYURRcWZmd1Bjdnk2bEYwVHNUZ3NHZ2Q0SXg1bkIwZ1Frb2xVQmxTQzFqR1ZRN21zQm1IYkk3THRkbWE0c2tTYw?oc=5",
-   "published": "2026-12-04T21:56:30+00:00"
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORnJWZ0diUGVpZ0tZVGVMT0JCTEJKalNCUlpOWGJybzdHSWRXYU9lZkxkQlU1aDNkelRFV0ZZYnlCTmx1RTZtZExEWFpIVFVUdC1uM21aNUd2RkkxNXJjSmpFSWx1Q1A0VVo0d0VIVlZwbENwSGFiUEloTWJ6UTJlVUMzdWZvcW94ZzdhcEJfZlBfakxnYnVOd2pmd3A?oc=5",
+   "published": "2026-12-07T11:18:00+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-04T22:13:04+00:00",
+  "run_at": "2026-12-07T12:00:12+00:00",
   "session": {
    "date": "2026-12-04",
    "bar": "final"
@@ -1624,7 +1619,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-04T21:55:19+00:00"
+    "as_of": "2026-12-07T11:43:46+00:00"
    },
    "fred:BAMLH0A0HYM2": {
     "ok": true,
@@ -1640,13 +1635,13 @@
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-04T22:04:00+00:00"
+    "as_of": "2026-12-07T11:34:00+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-04T21:36:00+00:00"
+    "as_of": "2026-12-07T11:33:33+00:00"
    },
    "yahoo:GPIQ": {
     "ok": true,
@@ -1663,7 +1658,7 @@
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-04T22:00Z"
+    "as_of": "2026-12-07T12:00Z"
    },
    "yahoo:QQQ": {
     "ok": true,
@@ -1680,7 +1675,7 @@
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "final",
+    "bar": "prior_close",
     "as_of": "2026-12-04"
    },
    "yahoo:^VIX3M": {
@@ -1693,7 +1688,7 @@
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-03"
+    "as_of": "2026-12-04"
    }
   },
   "degraded": [
