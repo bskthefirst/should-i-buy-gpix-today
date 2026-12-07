@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-07T20:10:11+00:00",
+ "generated_at": "2026-12-07T22:44:37+00:00",
  "rules_version": 4,
  "ticker": "TSLA",
  "asset": {
   "kind": "stock",
   "name": "Tesla",
   "ipo": null,
-  "sessions": 1003,
+  "sessions": 1002,
   "too_young": false,
   "validated": true,
   "evidence": "own"
@@ -26,13 +26,13 @@
  "signals": [
   {
    "name": "Short-term pullback (reversal)",
-   "value": "-10.8% in 5 sessions",
+   "value": "-11.0% in 5 sessions",
    "score": 0.0,
    "weight": 2.0,
    "lean": "neutral",
    "note": "No qualifying pullback. This check pays after 3 straight down closes (+1.0) or a 12%+ five-session drop (+2.0). The thresholds are TSLA-specific: at roughly 3x index volatility, the index's -3% band would fire a third of all days and tested as noise here.",
    "viz": {
-    "pos": 27.9,
+    "pos": 26.5,
     "labels": [
      "\u221215% in 5d",
      "flat"
@@ -72,13 +72,13 @@
   },
   {
    "name": "Distance from 52-week high",
-   "value": "24.7%",
+   "value": "24.9%",
    "score": 0.0,
    "weight": 1.0,
    "lean": "neutral",
    "note": "A 20-35% drawdown - past the falling-knife band, short of deep value. 16 years of history show no reliable edge either way in this no-man's-land.",
    "viz": {
-    "pos": 49.4,
+    "pos": 49.8,
     "labels": [
      "at the high",
      "\u221250%"
@@ -112,7 +112,7 @@
   },
   {
    "name": "Market backdrop (VIX & fear)",
-   "value": "VIX 23.9 (p88), F&G 32",
+   "value": "VIX 23.3 (p86), F&G 32",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -128,15 +128,15 @@
   }
  ],
  "fund": {
-  "price": 368.98,
+  "price": 368.12,
   "as_of": "2026-12-07",
-  "bar": "provisional",
-  "day_change_pct": -10.15,
-  "sma50": 382.22,
+  "bar": "final",
+  "day_change_pct": -10.36,
+  "sma50": 382.2,
   "sma200": 380.94,
   "high52w": 489.88,
   "high_label": "52-week high",
-  "drawdown_pct": 24.7,
+  "drawdown_pct": 24.9,
   "series": [
    {
     "d": "2026-03-23",
@@ -1214,7 +1214,7 @@
    },
    {
     "d": "2026-12-07",
-    "c": 368.98,
+    "c": 368.12,
     "t": "ok",
     "s": 59
    }
@@ -1229,20 +1229,20 @@
   {
    "label": "Crash band",
    "direction": 1,
-   "text": "TSLA 5-session return -10.8% - another -1.2% reaches the validated crash band (+12 pts)"
+   "text": "TSLA 5-session return -11.0% - another -1.0% reaches the validated crash band (+12 pts)"
   }
  ],
  "report_card": {
   "horizon_days": 21,
   "start": "2023-10-27",
-  "end": "2026-12-04",
-  "days_total": 779,
+  "end": "2026-12-07",
+  "days_total": 780,
   "backfilled_days": 707,
   "fg_coverage_start": "2025-12-08",
   "baseline": {
-   "n": 758,
-   "avg_pct": 2.77,
-   "median_pct": 1.02
+   "n": 759,
+   "avg_pct": 2.78,
+   "median_pct": 1.04
   },
   "bands": [
    {
@@ -1255,9 +1255,9 @@
    {
     "tone": "ok",
     "label": "Mild tailwind (score 56\u201368)",
-    "n": 180,
-    "avg_pct": 9.02,
-    "median_pct": 5.49
+    "n": 181,
+    "avg_pct": 9.01,
+    "median_pct": 5.53
    },
    {
     "tone": "neutral",
@@ -1282,13 +1282,13 @@
  "distributions": null,
  "underlying": {
   "symbol": "TSLA",
-  "price": 368.98,
+  "price": 368.12,
   "sma200": 380.94,
   "above_200d": false
  },
  "vol": {
   "index": "20d realized",
-  "level": 73.7
+  "level": 74.2
  },
  "fomc": {
   "next": "2026-12-09",
@@ -1305,62 +1305,62 @@
   "estimate": true
  },
  "backtest": {
-  "start": "2022-12-07",
+  "start": "2022-12-08",
   "end": "2026-12-07",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 21000.0,
-  "dca_value": 29623.2,
-  "dca_return_pct": 41.06,
-  "dip_value": 29613.34,
-  "dip_return_pct": 41.02,
+  "dca_value": 29555.12,
+  "dca_return_pct": 40.74,
+  "dip_value": 29544.55,
+  "dip_return_pct": 40.69,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 203,
   "winner": "dca"
  },
  "headlines": [
   {
-   "title": "Tesla and SpaceX scrap merger talks over valuation: TSLA down, SPCX flat",
-   "source": "Beinsure",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNkhwUV84SVJkV0dQelZPSXFxN3Z4RFhiaHV5c3lhS0hJRzNDb20zb3N6SkdCUXVqLVVWOHp3LUFOSm5FWkUwWVZ2eTdfVWwzNEp5Y2xsb3pGMVZxNzdCVF9ocXBQVzVSSVQ4Vk5uYTFxMFNOX2ZpQl9faDJONV82RWl5Ml9SUU9SVlpBbWpuRjZvRHJXakpESDJ0NzJuUQ?oc=5",
-   "published": "2026-12-07T20:02:55+00:00"
+   "title": "SpaceX and Tesla Back Away From $3 Trillion Merger Talks. Here's What a $10,000 Investment Across Both Stocks Could Be Worth by 2030 Anyway.",
+   "source": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOanB4bk1oa0YyLW5KTGl0ZHhKYlAzRmFrX0dKbU9yQzFsMnFDU0xSZ0ZEVnVpT2ZQVEgwMFJKampDTUVUVGd0cmlpMU1KOUVEMHdzTW1IVkNTU2lIRVE3TDdkMHdla3RmMTNRbU15d3ZKOWdlUXBvRDRiUzVXZ19tU0RBSC1SNkYxODFqbkNMUVlGSE9ndEZNR0pMdEExd2FzWXdmRUtVYzFSb0VEeHVfS1RGbVVUQVZGZkEtaWdXdkxHSXNQMmlTQ1YzbzVMaTE2WlNxSl9hUnhEYjBDWnJreDFhRDhNNnhWY1B3R0Q1RVpPQ3R1bmNEWFA3bFJueXN5Z19rTzlNOTlRZ3VoVGlwTk9lTQ?oc=5",
+   "published": "2026-12-07T22:22:02+00:00"
   },
   {
-   "title": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price",
-   "source": "AP News",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTdyV29hZkd4dllIMVR5bEJ0XzNrNjFDNUVUTWJ4U21fb0txbk1DSF9qMW83ZnFKREtaZzZDd0dYSThUR1BpdWxURlRjb0huY1l2TDlia3M2ZjNJMXJxWjYzWndoMDlSLV9IaG1QVDdEOEFSaFI3OE14em9VdGd5T1dmQTByMjY5dVRmWGloUVNJLXYtb0Fn?oc=5",
-   "published": "2026-12-07T19:46:00+00:00"
+   "title": "Tesla shares drop more than 8% as SpaceX merger talks end over price and Musk's control",
+   "source": "The Cool Down",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaEhYRFNpWGhTeG1zeU1rLWNBSXdWbGFsRmVZemhpYzFnVTdITFFLZTh4WGlaVC1KS3hZNTdsXzdBVGZFM1FhX1MtSFhnUlBYVXVraTZEUTFORVEzcmZfdFhLUFVvUmVGVFd3UWlrNm5EUEZPZ1p3OWhzTkpqRTk3UG03bDE0TzBraFV3WTlNYw?oc=5",
+   "published": "2026-12-07T22:11:00+00:00"
   },
   {
-   "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
-   "published": "2026-12-07T19:38:48+00:00"
+   "title": "Tesla Lost $170 Billion in Value as SpaceX Deal Collapsed, and Analysts Cut Price Targets by Up to 21%. Should You Sell?",
+   "source": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVHBfWm92ekstdkFDbEVpRGgwak0tdEZNbUtweFdDRkRPbVh2bEw1NjFzc001SU1URnB4SmZZV3Q1V2lZNVFMUGtzVzlOQ1JvclA1VmxzcnlUVWpsUXpVNWh0bkRyUk90dHlmejVNWGhaci1IcTUwYjJ6OWx3Z1gycEd5X1oyWFhyc0pFcjJQaWtxX2FBR0VRNkFvUGJiMnB6UzJQejhRTVo5T3JQWU5aLUJIZl9ZQ3VOMWVib0R1YkZsTHdiMTJRVlFXTjBtQUUwQjYyV2hGbXNVSGhUNEhNdXdKdlZPcjBoNXZUTmF1Tk8zLU0?oc=5",
+   "published": "2026-12-07T22:08:27+00:00"
   },
   {
-   "title": "Tesla and SpaceX end merger talks after failing to agree on valuation terms",
-   "source": "The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNXBJTFpaTmNNbFVESDNLVWl2eURhdkdtVG83UEdmTko4TkJ0VGVLUFhxSzAzUl8zcHBBTzZ6RkVMYzFSa282dlFESGVMNGxhMGtDR25lTEg5d3E2TDNqdzZ4WmpNeHJZYkdEWF9pZmhLYmZMRklOUXYtd04wTk9uWlJOSFB1Qm9BUEllRmNwUHNwVnpSVXRJU1IxOU13RjBqRGNNYmRBNE1YVDNuNGpHbUJzUV9lR1p3?oc=5",
-   "published": "2026-12-07T19:36:46+00:00"
+   "title": "Banks hook bumper fees but SpaceX and Tesla is one that got away",
+   "source": "The Times",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUnlSSFpFZDdwaFZ0ZVFBOVgyc2VXbDVrNG04dFhkOFlSeUlZWlFBWE1zYVRyRWZVSW01UlVFR2VVU2RxSWJrV2RFLWFvcVZxeTZaOHpackZHd2tPd1I2WWpWVTBhcXFmcko0cTNfVEs3LUVkYWhuYWpwQmI5Ri1CZlpQR0FnYkhJQ1ZhekRVYlB1aEdCUl93Wk5qclN0SWR0VFZzdjVZd2pqRTdVTmc?oc=5",
+   "published": "2026-12-07T21:55:12+00:00"
   },
   {
-   "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmZpWjFUdmN1RWdVeHhkdFpJVFVhZVdUQVZIaXNPUjRDNEhkZGM1MUJuVWtqYnlrcHpndzNsbTROWGhxclpIblVPcGdNczNVNXRXOHZCRExoYnh5SHlHSGFNeG1USlA3aktxT0Zydzc2R1h5VlpOUlJQU1MyYzV0RzVINkRienVYLXM2b09WUEZzQXlPSzh2VzZFQ1h0dnByREZJVFY1Zktxdw?oc=5",
-   "published": "2026-12-07T19:35:00+00:00"
+   "title": "Tesla and SpaceX End Merger Talks After Reaching Impasse",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlhBMHh5ZXN4aTI5SEZMVTNLTnUtSENJSkVURHJPQmZoaTUySFdoT3BkMjRIWGFaNi1jMDhvNFJMOWk0dWNqdEMwN29UOVQtRmo5b1JOUlRpWWd2UEY4ZndPSFdxcXZ3UDkxd3dYdmFpQ0RQVU04NjFsZE5wcE8yeE9YUFhhcEgxdTF1NDFvMVVuNVd4RDVBN25wX2lMenRodnB4eC1uWUVSWjlQaWJSNF9R?oc=5",
+   "published": "2026-12-07T21:53:08+00:00"
   },
   {
-   "title": "This Tesla Spread Trade Pays Off If EV Stock Keeps Sliding After Collapsed SpaceX Merger Talks",
-   "source": "Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSi1aNXlXLWdjMDNuS2FUbWVILWxCVGEyUjRwb2pCN3VLWTVld0p1bzlKTkxjQmo3bXdGVzltWW5FUzJ0dk84dHVuUWdFMWpRN3h2SEpEM0FxNW1XM1NpZU43NlpSYndteno3QTV5QzhTVFVqSHBqLWIyUUhuVWppMUJrcmdITnhmc2h4T3YxSHVWUG53SFROTi1BTlRqOTlWUGduR05GSWpTVHM2dTBNSDJCd0FYd2s?oc=5",
-   "published": "2026-12-07T19:23:00+00:00"
+   "title": "Stock Market Today, Dec. 7: Tesla and SpaceX Call Off Historic Merger, Sending Tesla Stock Tumbling 10%",
+   "source": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPTWtNajVGeGFEcndYMEtxVDYzUzdDYjZ1b1ZMUElnU1h1T2RtQWpoTkxkaVZpcFBfbkkxNmFvMERVdGIyYzhnS0wxclBOempBSUpFbzVHR3NwT3BhOFNqbUhEMFBMNW5iRG52SUgteGlEa2ROaWstNHhycUZQNUo4RXBubVhFall3dHFMOEVIOHZpU1c4YUxRdEtUOFZaaFhMUjBHbkpTTndJaW1Tcm0tSFJRajNxT3hvU29WOXhVU2xZMHlUOW1xQ0Y4bnliaHZTOUtHOXJCUkQ4WlFmdjExYTRGbFF4eWhpQlZUbklXOGY?oc=5",
+   "published": "2026-12-07T21:53:00+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-07T20:10:11+00:00",
+  "run_at": "2026-12-07T22:44:38+00:00",
   "session": {
    "date": "2026-12-07",
-   "bar": "provisional"
+   "bar": "final"
   },
   "sources": {
    "calendar:CPI": {
@@ -1376,7 +1376,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-07T20:03:26+00:00"
+    "as_of": "2026-12-07T22:24:59+00:00"
    },
    "earnings:TSLA": {
     "ok": true,
@@ -1393,71 +1393,71 @@
    "fred:DGS3MO": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-03"
+    "as_of": "2026-12-04"
    },
    "news:GPIQ": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-07T19:58:12+00:00"
+    "as_of": "2026-12-07T22:23:00+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-07T19:59:23+00:00"
+    "as_of": "2026-12-07T22:25:00+00:00"
    },
    "news:TSLA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-07T20:02:55+00:00"
+    "as_of": "2026-12-07T22:22:02+00:00"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-07"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-07"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-07T20:10Z"
+    "as_of": "2026-12-07T22:44Z"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-07"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-07"
    },
    "yahoo:TSLA": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-07"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-07"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-07"
    },
    "yahoo:^VXN": {
