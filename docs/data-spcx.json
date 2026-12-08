@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-08T12:00:18+00:00",
+ "generated_at": "2026-12-08T20:10:17+00:00",
  "rules_version": 4,
  "ticker": "SPCX",
  "asset": {
   "kind": "stock",
   "name": "SpaceX",
   "ipo": "2026-06-12",
-  "sessions": 123,
+  "sessions": 124,
   "too_young": true,
   "validated": false,
   "evidence": null
  },
  "verdict": {
   "label": "Too young to score - context only",
-  "summary": "SpaceX has ~123 sessions of trading history. Nothing can be validated on that, so nothing scores and the buy score pins at 50. This page is context, not signal, until enough history accumulates to test (percentile signals arrive mid-2027). For a single company, position sizing matters far more than timing anyway.",
+  "summary": "SpaceX has ~124 sessions of trading history. Nothing can be validated on that, so nothing scores and the buy score pins at 50. This page is context, not signal, until enough history accumulates to test (percentile signals arrive mid-2027). For a single company, position sizing matters far more than timing anyway.",
   "tone": "neutral",
   "score": 0.0,
   "score100": 50,
@@ -26,13 +26,13 @@
  "signals": [
   {
    "name": "Short-term pullback (reversal)",
-   "value": "3 down days",
+   "value": "no pullback",
    "score": 0.0,
    "weight": 0,
    "lean": "neutral",
-   "note": "SPCX has traded for 123 sessions - far too few to validate anything. On TSLA (16 years of history) sharp pullbacks reliably bounced, but single names differ and nothing may be assumed to transfer. Context only until enough history exists to test.",
+   "note": "SPCX has traded for 124 sessions - far too few to validate anything. On TSLA (16 years of history) sharp pullbacks reliably bounced, but single names differ and nothing may be assumed to transfer. Context only until enough history exists to test.",
    "viz": {
-    "pos": 53.0,
+    "pos": 89.6,
     "labels": [
      "\u221215% in 5d",
      "flat"
@@ -41,7 +41,7 @@
   },
   {
    "name": "Realized volatility vs its past year",
-   "value": "58% ann.",
+   "value": "57% ann.",
    "score": 0.0,
    "weight": 0,
    "lean": "neutral",
@@ -49,13 +49,13 @@
   },
   {
    "name": "Distance from high since IPO",
-   "value": "39.4%",
+   "value": "36.0%",
    "score": 0.0,
    "weight": 0,
    "lean": "neutral",
-   "note": "SPCX is 39.4% below its high since the June 2026 IPO. A real 52-week high won't exist until June 2027, and no drawdown band has been validated on this stock. Context only.",
+   "note": "SPCX is 36.0% below its high since the June 2026 IPO. A real 52-week high won't exist until June 2027, and no drawdown band has been validated on this stock. Context only.",
    "viz": {
-    "pos": 78.8,
+    "pos": 72.0,
     "labels": [
      "at the high",
      "\u221250%"
@@ -64,15 +64,15 @@
   },
   {
    "name": "Trading history",
-   "value": "123 sessions",
+   "value": "124 sessions",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
-   "note": "SpaceX has traded 123 sessions since its 2026-06-12 IPO. What unlocks as history accumulates: 200-day average arrives ~March 2027; 1-year signals (52-week high, vol percentile) arrive June 2027. Until then this page is context, not signal."
+   "note": "SpaceX has traded 124 sessions since its 2026-06-12 IPO. What unlocks as history accumulates: 200-day average arrives ~March 2027; 1-year signals (52-week high, vol percentile) arrive June 2027. Until then this page is context, not signal."
   },
   {
    "name": "Market backdrop (VIX & fear)",
-   "value": "VIX 23.3 (p86), F&G 32",
+   "value": "VIX 21.7 (p84), F&G 30",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -88,15 +88,15 @@
   }
  ],
  "fund": {
-  "price": 128.2,
-  "as_of": "2026-12-07",
-  "bar": "final",
-  "day_change_pct": -2.89,
-  "sma50": 144.37,
+  "price": 135.36,
+  "as_of": "2026-12-08",
+  "bar": "provisional",
+  "day_change_pct": 5.59,
+  "sma50": 144.17,
   "sma200": null,
   "high52w": 211.39,
   "high_label": "high since IPO",
-  "drawdown_pct": 39.4,
+  "drawdown_pct": 36.0,
   "series": [
    {
     "d": "2026-06-12",
@@ -835,6 +835,12 @@
     "c": 128.2,
     "t": "neutral",
     "s": 50
+   },
+   {
+    "d": "2026-12-08",
+    "c": 135.36,
+    "t": "neutral",
+    "s": 50
    }
   ]
  },
@@ -882,13 +888,13 @@
  "distributions": null,
  "underlying": {
   "symbol": "SPCX",
-  "price": 128.2,
+  "price": 135.36,
   "sma200": null,
   "above_200d": false
  },
  "vol": {
   "index": "20d realized",
-  "level": 57.6
+  "level": 57.3
  },
  "fomc": {
   "next": "2026-12-09",
@@ -906,61 +912,61 @@
  },
  "backtest": {
   "start": "2026-06-12",
-  "end": "2026-12-07",
+  "end": "2026-12-08",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 2700.0,
-  "dca_value": 2412.0,
-  "dca_return_pct": -10.67,
-  "dip_value": 2399.42,
-  "dip_return_pct": -11.13,
+  "dca_value": 2546.71,
+  "dca_return_pct": -5.68,
+  "dip_value": 2533.43,
+  "dip_return_pct": -6.17,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 26,
   "winner": "dca"
  },
  "headlines": [
   {
-   "title": "The merger between Tesla and SpaceX has been called off",
-   "source": "NPR",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa3VISXFsNVpNclRSdHZPNDN2LUFRLVNfRV9xM1lyTnQxTTJSQmZsWlFYVUVzUGh6bkRqZ25qTWlLN0RpeTlEWXJwRHJQWUxQT2RGQVlXUTJyNEN4dEVGb1ZDQ2FEX1FQRHZPWHpEOWFwaUNwVEM2NjJwaUoweTdFMUNjdVJNTjU3cUkwMkNkVjZhVkkwbVROaF94UWladTktb3c?oc=5",
-   "published": "2026-12-08T11:52:28+00:00"
+   "title": "N.Y. Times sues AI unit at Musk\u2019s SpaceX over alleged copyright violations",
+   "source": "The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZFFVYkZYZmJDazBYNGVpdkI2X1FyWXREV09sanRDSHVyZ2V4MEowRDJFMmQ4Q01saXF1RDlWVmdDWjJaVzlMZjQwMmpvX2R2bXVoS25rREhtNWtHNnozWGRnZTQ3VW92WFl0aVRfUlZHZGxXM1RhY2s5WDF0RWpXck80SHZ4aGZ2ZlIyMVZNTXlqREVVVmstTjc4bWg5QjZZci1vSTFHaEtlZzhkbjBsVlVtaXhZLXg0S2JCTA?oc=5",
+   "published": "2026-12-08T20:09:20+00:00"
   },
   {
-   "title": "EXCLUSIVE: Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSWZxR3RkdlpkS1hITkMwRjN3WGtELS1VdllkbTlGRFZzaDBqOWp1dlBjMEJ2MHplYktZTktoOWNzWEhCeTlGbmhPTU5UWGJDSHdkalRUTFM4WWJFNk83NVp5WHdNb0V2a3oybHZCLW5nazhRTjVfT2lOUVlCbUt2dm1qaU1QQXNJVWdWTk5jb1hzS0RfZDAwSnFBQ0E1bmtVSjQxb0c3dFpDR1dPclNaMGJsSTYwNFJFcEczNzlFWVVUNThIamVzamJraE9qUQ?oc=5",
-   "published": "2026-12-08T11:38:08+00:00"
+   "title": "Elon Musk's SpaceX Will Launch Rocket Lab's Satellites for the Space Force. Rocket Lab Just Rose 4%. Here's What It Means for a 65-Year-Old With $100,000 in Rocket Lab",
+   "source": "24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQeDlfTzNzRzc0Tk1BYzRPYzJWWTd2alJ3SFVobVQ0VENsbkFmdGFoalJERlg2UVhjTmo0OWJsM3hNbGhkNWVhWkJkX1FUREdoMDJ1bHhYbzA1QWNRSjNVby03a2xOWDEyU3p3c21xSHRmdTJadmZQa0RtNzBCZ0FHVFUzZjJENU51UG91RnV6bkxxYUxUOFBUSlFPcXpaSWRDbjFGLVhnak1iMDhJRFhpMmd1eWpVYmF0eTA5U2lZa2VXbkpmZUNvTkh5SnZQZmVXN3ZlUk0wdWMzWjBmdU5SQWZHaWxzUkw0MVVFT0Z1dk9mN2Qybk1ZQzFpSTRfb2VzU3dub0RGWlBfSFdPZEc1Q0xxWE83STZtNU1zcFF2T3pnVHltVUk1Zi1ndw?oc=5",
+   "published": "2026-12-08T20:08:00+00:00"
   },
   {
-   "title": "New York Times sues Elon Musk\u2019s SpaceX over Grok copyright infringement",
-   "source": "The Verge",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcUgteVZtSGFHLVE4MndQVG5sU1hscFRxdzUxejltRFNmLV92cUpYdnVMcVNBZUdqd3JDZzdqU1BXUUt4c0NxTXhUb3JJakZDQWczUTBpYXF5bFplQkZPRkEwQkJhVHpTY0U4ekVCR1R1elhJV0xIU3ZsX3NSa21Ua1Rna3B5SHdxZFRBS2Z4elRHc3NEdk5EOVh6X2tNVmlrakVr?oc=5",
-   "published": "2026-12-08T11:35:34+00:00"
+   "title": "Tesla and SpaceX Each Target 100GW/Year Solar Manufacturing Capacity",
+   "source": "BASENOR",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM2RkdU1mQkxxNjFIemN0ay1CbUMzNzdpd2VGbjNEUDVJYms2b0Z5cDNlSWNGSXl5UldBMi1hdTlfdFpsZ0tJOG11d1h4a1ZDaXQ5c1VTQ2V2d2J1NnBLUklwNmpjMzhFdHhsb01ja0EteGRyUS1WYVgwMzhuUXVfV1FCd0JkOHlnWXpROXZUdGFwb2ZRZy04dXZ4emZkVU8xODdRbVBn?oc=5",
+   "published": "2026-12-08T20:06:01+00:00"
   },
   {
-   "title": "Elon Musk Says 10% Wealth Tax Would Hurt SpaceX Shares, Predicts Robots and Superintelligence Will Make M",
-   "source": "Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNMUFlM3hzaEZMNktuZHN2TWF3TFdSaEpiNW9XV0ZWUi1VYUhoYWFndHdPZTJLa0FTUWdXemFGZlBNTGJaR3g5bzZCTVJWVUZ0TEttWV9GMVpaVlNvSzZ5NnI2TUtUenVVc2lsSkd2dzUyWVo2d0xJenhQdmo2eVRhUUhEQlZ4amluOFhxOFYtd0JRUmR1X2NPdTZ2Ums3a1h3U0JSeWF5M1FrLWZhNUZidndmbVh0MElNYzMyb21TTWhKaklPSjZmT1RIaW5URjA5R0VZWDhHT3hYdWdpb0Q5NjFBc0tlUGFmY0hVVXZrNHhOZ3FTYWs4clh1ei01WUZlTXlqZmVvNG5lWkpGOThQN1RudjNZazJCbkFR?oc=5",
-   "published": "2026-12-08T11:33:49+00:00"
+   "title": "'Baffled' retail investors react to the sudden collapse of Tesla-SpaceX merger talks",
+   "source": "Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb0RtWTRjZlVkRDBJUDdGVDhwYWFLWTJZNW5QU0pMOFVlOWp4VWs4Z2FFNks1VE44Q3NaRUhva2E4S0pDbTYtTzlyYjY5UFNhSzRneXVlVWpDaHAxZTJqUXhtUmE0RjJIWnlXSHBnUmNUSnZNcF9xUmdRSUdDYk9CNk9CRjBPZXZHZmJrb0Z2ZDgwWmZNblZ5RVNRdFRvem9r?oc=5",
+   "published": "2026-12-08T19:59:00+00:00"
   },
   {
-   "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5",
-   "published": "2026-12-08T11:19:47+00:00"
+   "title": "Why Tesla was so hard to value in the SpaceX merger talks",
+   "source": "Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUEZnRzktd1BkXzkxS05WcUcwT01JV0xYMlRnQmhMTmNKanNJakgtbDJjV01DOVNKdFpBdzUwbUY1TFZ5dlJTdWtKektBQlZsVzZzdWp0WC0xb0pXZjZkRnk3MS0yNWYyYmZQa3JTbnRvdzJHU3Qxb0E5Q1JUV3JTMzJUaHdoN1l4YmI5aEVoWjQ3cVVHWk1fcC1RdGVtZXVpLTdxWXREUS1Cdw?oc=5",
+   "published": "2026-12-08T19:58:19+00:00"
   },
   {
-   "title": "Tesla\u2013SpaceX Merger Would Have Created Fifth-Largest Public Bitcoin Treasury",
-   "source": "CCN.com",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTkI4Mlowc1RpSGl1UXJUYnVSV2pKdGZGZklidThtdTlTSmd5SlRvdm0zemxvbFplWUxDRGU1SDJZcC0ta3Y3T0lJOFZWb2xvdHJOZldhak9iZ2J6OEhWdUVXWGlNcTBxQkpFcDVmUDZ1ZThOOWZyd0VSNlAzRlJVaExBd2wzSlY3d0VwajY2ZGlzeTdKMUE?oc=5",
-   "published": "2026-12-08T11:19:32+00:00"
+   "title": "Elon Musk Has a Favorite Financial Trick. It Just Failed Him in Spectacular Fashion.",
+   "source": "Slate",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vVjVZOTJYX0FjSWo0cTBBbFZrMklOUEZ0Zk95Z01vUW9mMkVLcWRCNk8zVnJGeWlPUG5YZmpEa3RrRllZOGo2QnMwMnJPbG80TWloRmdTU09LSjdJRUtRcGkyVjZQZzhyMkgwQm1FdW9vSTVLY1k4N0pFMA?oc=5",
+   "published": "2026-12-08T19:48:00+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-08T12:00:18+00:00",
+  "run_at": "2026-12-08T20:10:17+00:00",
   "session": {
-   "date": "2026-12-07",
-   "bar": "final"
+   "date": "2026-12-08",
+   "bar": "provisional"
   },
   "sources": {
    "calendar:CPI": {
@@ -976,7 +982,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-08T11:41:31+00:00"
+    "as_of": "2026-12-08T20:07:01+00:00"
    },
    "earnings:SPCX": {
     "ok": true,
@@ -995,7 +1001,7 @@
    "fred:BAMLH0A0HYM2": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-04"
+    "as_of": "2026-12-07"
    },
    "fred:DGS3MO": {
     "ok": true,
@@ -1006,78 +1012,78 @@
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-08T11:56:34+00:00"
+    "as_of": "2026-12-08T20:09:20+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-08T11:39:44+00:00"
+    "as_of": "2026-12-08T20:05:00+00:00"
    },
    "news:SPCX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-08T11:52:28+00:00"
+    "as_of": "2026-12-08T20:09:20+00:00"
    },
    "news:TSLA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-08T11:52:18+00:00"
+    "as_of": "2026-12-08T19:58:19+00:00"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-07"
+    "bar": "provisional",
+    "as_of": "2026-12-08"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-07"
+    "bar": "provisional",
+    "as_of": "2026-12-08"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-08T12:00Z"
+    "as_of": "2026-12-08T20:10Z"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-07"
+    "bar": "provisional",
+    "as_of": "2026-12-08"
    },
    "yahoo:SPCX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-07"
+    "bar": "provisional",
+    "as_of": "2026-12-08"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-07"
+    "bar": "provisional",
+    "as_of": "2026-12-08"
    },
    "yahoo:TSLA": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-07"
+    "bar": "provisional",
+    "as_of": "2026-12-08"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "prior_close",
-    "as_of": "2026-12-07"
+    "bar": "provisional",
+    "as_of": "2026-12-08"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-07"
+    "bar": "provisional",
+    "as_of": "2026-12-08"
    },
    "yahoo:^VXN": {
     "ok": true,
