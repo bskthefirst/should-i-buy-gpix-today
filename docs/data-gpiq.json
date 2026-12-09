@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-08T21:25:11+00:00",
+ "generated_at": "2026-12-09T12:40:22+00:00",
  "rules_version": 4,
  "ticker": "GPIQ",
  "verdict": {
   "label": "Better-than-usual entry",
   "summary": "Heavily-weighted rare conditions aligned today - the kind of setup that has historically rewarded buyers. If you have cash earmarked for GPIQ, this is a sensible day to deploy it.",
   "tone": "good",
-  "score": 6.0,
-  "score100": 88,
+  "score": 5.0,
+  "score100": 81,
   "weights_max": 8.0
  },
  "meter": {
@@ -17,13 +17,13 @@
  "signals": [
   {
    "name": "VXN vs its own past year",
-   "value": "32.4 (p94)",
+   "value": "30.5 (p91)",
    "score": 1.5,
    "weight": 1.5,
    "lean": "good",
    "note": "Nasdaq-100 volatility in the top decile of its past year - the one vol band two independent backtests found reliably positive (about +1pt over the next month, so it carries a 1.5 weight).",
    "viz": {
-    "pos": 94.0,
+    "pos": 90.8,
     "labels": [
      "calm year",
      "p90+ scores"
@@ -40,13 +40,13 @@
   },
   {
    "name": "VIX term structure (1mo/3mo)",
-   "value": "1.02",
-   "score": 1.0,
+   "value": "0.96",
+   "score": 0.0,
    "weight": 1.0,
    "lean": "good",
-   "note": "VIX curve inverted - genuine panic. The backtest evidence on this band is mixed, but it fires rarely and coincides with real panics, so it keeps a modest 1.0 weight.",
+   "note": "VIX curve flattening - near-term stress building toward the inversions that mark genuine panics. Reads good for a contrarian buyer; points only come at full inversion (1.00+).",
    "viz": {
-    "pos": 80.4,
+    "pos": 64.2,
     "labels": [
      "0.70 calm",
      "1.10 panic"
@@ -63,13 +63,13 @@
   },
   {
    "name": "Tech fear premium (VXN/VIX)",
-   "value": "1.39x (p61)",
+   "value": "1.40x (p62)",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
    "note": "Tech vol priced normally relative to the broad market. The audits found rich tech premiums preceded weaker returns, so this only turns interesting at the extremes.",
    "viz": {
-    "pos": 60.8,
+    "pos": 62.2,
     "labels": [
      "cheap tech vol",
      "rich tech vol"
@@ -90,7 +90,7 @@
   },
   {
    "name": "Are call-sellers overpaid?",
-   "value": "-8.5 pts",
+   "value": "-10.4 pts",
    "score": 0,
    "weight": 0,
    "lean": "bad",
@@ -227,7 +227,7 @@
    "lean": "good",
    "note": "Fear is the dominant mood - a mild contrarian positive, though short of the <=25 extreme that scores.",
    "viz": {
-    "pos": 30.7,
+    "pos": 30.6,
     "labels": [
      "extreme fear",
      "extreme greed"
@@ -249,7 +249,7 @@
   },
   {
    "name": "Event calendar",
-   "value": "FOMC in 1d",
+   "value": "FOMC in 0d",
    "score": 0,
    "weight": 0,
    "lean": "bad",
@@ -1344,11 +1344,16 @@
     "d": "2026-12-08",
     "c": 50.55,
     "t": "good",
-    "s": 88
+    "s": 81
    }
   ]
  },
  "flips": [
+  {
+   "label": "VIX curve inversion",
+   "direction": 1,
+   "text": "VIX/VIX3M ratio at 1.00 (now 0.96) = inverted vol curve, genuine panic (+6 pts)"
+  },
   {
    "label": "Extreme fear",
    "direction": 1,
@@ -1366,7 +1371,7 @@
   "end": "2026-12-08",
   "days_total": 781,
   "backfilled_days": 706,
-  "fg_coverage_start": "2025-12-08",
+  "fg_coverage_start": "2025-12-09",
   "baseline": {
    "n": 760,
    "avg_pct": 1.57,
@@ -1401,8 +1406,8 @@
   "tbill_3mo": 4.37
  },
  "fx": {
-  "usd_krw": 1319.05,
-  "as_of": "2026-12-08T21:25Z"
+  "usd_krw": 1319.68,
+  "as_of": "2026-12-09T12:40Z"
  },
  "distributions": {
   "history": [
@@ -1531,16 +1536,16 @@
  },
  "vol": {
   "index": "VXN",
-  "level": 32.44
+  "level": 30.5
  },
  "fomc": {
   "next": "2026-12-09",
-  "days_until": 1,
+  "days_until": 0,
   "imminent": true
  },
  "cpi": {
   "next": "2026-12-10",
-  "days_until": 2
+  "days_until": 1
  },
  "backtest": {
   "start": "2023-10-27",
@@ -1558,44 +1563,44 @@
  },
  "headlines": [
   {
-   "title": "AI-enabled study identifies coronaviruses, paramyxoviruses in novel bat hosts",
-   "source": "CIDRAP",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdXprZDZNbHdDdVI5c2JhTkpPanE0ZWExN1dqak5TeUNYQVh5R1BfTU5CSDgwNUZZWnlDZ0ZmaUpMeWUtMXRnZFJvQXduczBIMks3WVNiQk5oZ1Q2TE92MW1RV2kwUFVrTjdLSVhhZ2hVY2NCQ2hydkpuNl90N05hUHhPVUtuNGRkbkRJVkV5cmZsVUVCbGZaYUZQTFVTdFFLZWU2UFJhRlVJU2gzODNSdW9GWXFkejRSWFZV?oc=5",
-   "published": "2026-12-08T21:14:37+00:00"
+   "title": "Forbes Daily: AI Agents Could Be Coming To Your Bank Account",
+   "source": "Forbes",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaENDdU1mbjZITjQ0dExwSFRFU195MmlfMnhsSTN1dENEYmttcnFKRHNfTHdyZlh5dlNPay1QSGlBelo1eGhIQlZJcFpUeHZqSGNLQU5GRjVjdnk3V0Y1SHpDZ3oyeGM1d09lUmQzdXlFQ2lVMWRkXzJVTmpORmpjSG00by1kZ1dKTTFsRF83MV9pZ0FFTzBrTnk0MXVOczVidE1XMi1INXNRdklBbUpMQVN4NDVnUjQ?oc=5",
+   "published": "2026-12-09T12:30:00+00:00"
   },
   {
-   "title": "AI saves time for a sliver of the workforce, Northeastern survey shows",
-   "source": "Northeastern Global News",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBYTUzbE9GLWUxT0dkX2ppNmZTdVZGOE9xWHEtMmdMNEVQRG5OdHVkX3VUZ1l4akhIU2ltMjRNSkZkSHA4TE94RFJILTNsTnpiRF9tR3hFQS00a1FlQmtPZWdNRmc5U1N2Si1aTi1oT29XMWpzcVE?oc=5",
-   "published": "2026-12-08T21:08:44+00:00"
+   "title": "Dallas investing big in health care AI",
+   "source": "Axios",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNlZCLWc4QWJIQjVfblF5TFE4eE52WmJqbEQtNXZlWHBtUGdMdjcxcy03WndpdE5EZm1tQzhrQ2ItWXBsYUVuYWhRcnV3Rjh2eHdRTGd2M2ZQcUtjU3E2R3dGaU80aFdRb1dkbTlnbUJLanZ5U3lwY1FRc3hqLUpaWmtndw?oc=5",
+   "published": "2026-12-09T12:26:01+00:00"
   },
   {
-   "title": "Government Contractors, Health Care Companies, and AI Vendors: DOJ\u2019s New AI Compliance Memo Puts Your AI Use in False Claims Act Territory",
-   "source": "Foley Hoag",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQcEc4ZmJTS1RXdFZWd043Uk1lMUJOWTlpTlhoMW9ScWdlU0doLV9ZdVk3OW5XaThLeWVQVTZmX0ZUWmsxYm4xVi12eHhQdC1GZEdqbDdURkxpcnVzLU9FVnJUUkd0UWFkMTJiR0trT2t1Z0JhbThVYnZMVHJpS0pkQ0Z3eFFlRGczdXBob2NxMzRxQk9MN2hOOHJfalAyaC1jRng3MTRtYVJ1QUJ2R2JMOVpEYXVsTTFMb1BMYWR2R05teHh0bWlPNGZIQi1hT0FRV0ZYNTR1LUVBZG9ZXzZKMjl2Z196aUthd05QeXc0RmhUaFN0RDk0aDNJWUVHa3pTWlNOTkVBWDM5U1F0ZEVzeTQzMndDQQ?oc=5",
-   "published": "2026-12-08T21:07:25+00:00"
+   "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9kZXpwLWZZMEdHa0s1eXpKWVpoOTE5eVJLOEpFM1JYYmdrVzA1NG5MZEhrZXUzZFZZdllya014d0xNaGNSQjRIZFd1SFhHNFZxeXFQNzlpSzlrY2twT3NpM3RlWV9hQUdrNk5IQWIwRHc2QnZYNnBfdzFNMNIBgAFBVV95cUxOT2dfWWlFSUJWZkVXb0R0MkpEdXg0U192WUdNZmFTZmZma283UmV5VWpLTXE0Yml2RjhCSkRXV0JVOGNzeFYwSmw4THJwbmVyYU5ia0JaZFNTblJlbHR6VDdKMU5zSHBSR1B6eWY4dGx1aVZ3aUtKdVZiRzFGUTViLQ?oc=5",
+   "published": "2026-12-09T12:23:48+00:00"
   },
   {
-   "title": "2027 healthcare AI trends: From experimentation to impact",
-   "source": "Wolters Kluwer",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOLW1zbDgxOExQOHVyZlI3NTVIVmVJSGpvOFk0WTB6dlRfeFJEMGpNelVqMFFQRnR2ZDdfQ0MzNnBJdUxoZW1uMVNwalhBVkNxWndmeFNGODdETVJGR1FOQl9heDJhVGw0YnRqQlk3ZXVmQVBCWUY4NnRLc3RZVkR0STRNOWxPaTcxbDl0aFNybURFSHFjemJUWm5BZUNyNkh0Ym5ZUTVUQnY?oc=5",
-   "published": "2026-12-08T21:03:29+00:00"
+   "title": "Agentic AI calls for new operating models: Forrester",
+   "source": "CIO Dive",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORWUxNXlzQnFZZkdIOEx3elNlYlB3WVUyUjk2M3lwR0NlR0NSQ0Jfb1p2ZDgxeE9nbWdQd1pUNjktLUp4SkN6QzFVM1ozSXV4SldqSTNNZVF2clhrajdzMTd1N29BZVAxVUZUMjBpSnhXWWRqeEFqRHZzWnFWSWZ1UW8weko?oc=5",
+   "published": "2026-12-09T12:05:41+00:00"
   },
   {
-   "title": "From AI literacy to AI judgment: A new clinical competency",
-   "source": "Wolters Kluwer",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZG1SUk53Q2Vlc1pxbjdKUVRnMVFPRHg2V1VVYzRSNGo2R0xxQ3lRQmV6TUF0c1RJdE9BTVRjbTE2a2laeTJ3WTBfQnFvLWhDSXd2cWhPb3dKbUtqQjVhQW9mOGRBM3J1MHFlbDlkY2V4Yll2UjNoOUxwRy1MWHVwZTNJUzFXRFQySkdzM3pUcDR4VGNHVlJ0U3FLaFBrcWRzOFVZTXBtc1MyQQ?oc=5",
-   "published": "2026-12-08T21:03:28+00:00"
+   "title": "Three portfolio plays for investors looking beyond the AI whiplash",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOExZYnppS21UX3VzYmlJTllOTlN1eGpjVFFpYnd4NC1PdThuYmx4WkdXdWFNdFB0VlE3S2pyVGFpTjFJX0h5WUZHRHE4c19EMHRQaFpjTUdtNnJJellIanhzZHhpcTRUV0w5SEs5RVdzZTl5Znd5anJWR25wYWQ5eWdRWl9QTTJiYzlNVlVyT0RWWlJEZFlqWjhVLVdhWFNoUjhWdWZsVVNEcTBPNC1EWmZnYw?oc=5",
+   "published": "2026-12-09T12:04:47+00:00"
   },
   {
-   "title": "Sugar Prices Pressured by Brazil Real Weakness and Larger Supplies",
-   "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeXhEOFhJeGVacjItVmlybGhLVWl2V0l5MUR1UG53TG9yUTBmTENPOS1YTlJsUWYzdTJLYTdaa0Q3LUxqVTlVRGx6R0pISFU0cFplR2owY1NhWExfUklMd3hNS2M5eXdwSV84Z1JJNE1EdFI3aENxb0hmd0lpVVpacy05N3k5UUtqZE1wazV1QUh2a0dxOUo4Rk1uTQ?oc=5",
-   "published": "2026-12-08T20:59:00+00:00"
+   "title": "The AI industry\u2019s era of \u2018tremendous self-policing\u2019 is over",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUExUeXFUMFFBblZsX0xaeVdPVzNYOUpKazRiRktPdFVFWkdELVkyRF9KNVowcW9jVXk5SFFaX0dnWVBpUkZyaFJjMkM5ZWNxMlZuX05wdmp5a0c5N1BkSm5aRTBtQU9fSmZYU21TYWVHZHlBV2wyVVVCaEc5TUdEY3g4RXhLT21mSE90QjdaYUJtbDRSVGFBadIBngFBVV95cUxQN0psWXZxeHIyYklIN2Y1VFVrMXV6RVpBRWhiQjBQTUItTUtOWEJVYV9NQ0hPNFZXSmUxa2VfOFM4czF2NXRwX2NIWkRteFptbklMd1Q1NklTNEdib2VQM0trSG1fZVBMOC1LWkRWeExnMUMzdHNvTldSTHhsRTdrUDdFYmJDZGhZZFRFYVRISjJUaWVEcS1MbU92S2VEZw?oc=5",
+   "published": "2026-12-09T12:00:02+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-08T21:25:12+00:00",
+  "run_at": "2026-12-09T12:40:23+00:00",
   "session": {
    "date": "2026-12-08",
    "bar": "final"
@@ -1614,7 +1619,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-08T21:12:30+00:00"
+    "as_of": "2026-12-09T12:19:16+00:00"
    },
    "fred:BAMLH0A0HYM2": {
     "ok": true,
@@ -1630,13 +1635,13 @@
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-08T21:14:37+00:00"
+    "as_of": "2026-12-09T12:30:00+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-08T21:20:00+00:00"
+    "as_of": "2026-12-09T12:35:00+00:00"
    },
    "yahoo:GPIQ": {
     "ok": true,
@@ -1653,7 +1658,7 @@
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-08T21:25Z"
+    "as_of": "2026-12-09T12:40Z"
    },
    "yahoo:QQQ": {
     "ok": true,
@@ -1671,7 +1676,7 @@
     "ok": true,
     "core": true,
     "bar": "prior_close",
-    "as_of": "2026-12-07"
+    "as_of": "2026-12-08"
    },
    "yahoo:^VIX3M": {
     "ok": true,
@@ -1683,7 +1688,7 @@
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-07"
+    "as_of": "2026-12-08"
    }
   },
   "degraded": [
