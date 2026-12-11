@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-10T23:25:00+00:00",
+ "generated_at": "2026-12-11T20:10:33+00:00",
  "rules_version": 4,
  "ticker": "TSLA",
  "asset": {
   "kind": "stock",
   "name": "Tesla",
   "ipo": null,
-  "sessions": 1003,
+  "sessions": 1004,
   "too_young": false,
   "validated": true,
   "evidence": "own"
@@ -26,13 +26,13 @@
  "signals": [
   {
    "name": "Short-term pullback (reversal)",
-   "value": "5 down days",
+   "value": "-14.9% in 5 sessions",
    "score": 2.0,
    "weight": 2.0,
    "lean": "good",
-   "note": "TSLA is down 18.1% over 5 sessions - the vol-scaled crash band. In 16 years of TSLA history these days averaged +0.9pt next-day excess (t=2.2) and +11pt over the next quarter, positive in every era at every horizon - the strongest single-name edge this tool found, hence the 2.0 weight.",
+   "note": "TSLA is down 14.9% over 5 sessions - the vol-scaled crash band. In 16 years of TSLA history these days averaged +0.9pt next-day excess (t=2.2) and +11pt over the next quarter, positive in every era at every horizon - the strongest single-name edge this tool found, hence the 2.0 weight.",
    "viz": {
-    "pos": 0.0,
+    "pos": 0.8,
     "labels": [
      "\u221215% in 5d",
      "flat"
@@ -55,7 +55,7 @@
    "lean": "good",
    "note": "TSLA's realized volatility is in the top decile of its own past year. In validation, these days averaged +0.35pt next-day excess (t=1.7) and +15.5pt over the next quarter, positive in every era - chaos has been the single-name buyer's friend. Weight 1.5.",
    "viz": {
-    "pos": 94.0,
+    "pos": 93.7,
     "labels": [
      "quiet year",
      "p90+ scores"
@@ -72,13 +72,13 @@
   },
   {
    "name": "Distance from 52-week high",
-   "value": "29.0%",
+   "value": "28.7%",
    "score": 0.0,
    "weight": 1.0,
    "lean": "neutral",
    "note": "A 20-35% drawdown - past the falling-knife band, short of deep value. 16 years of history show no reliable edge either way in this no-man's-land.",
    "viz": {
-    "pos": 58.0,
+    "pos": 57.4,
     "labels": [
      "at the high",
      "\u221250%"
@@ -112,7 +112,7 @@
   },
   {
    "name": "Market backdrop (VIX & fear)",
-   "value": "VIX 26.2 (p94), F&G 24",
+   "value": "VIX 23.3 (p86), F&G 25",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -120,30 +120,24 @@
   },
   {
    "name": "Event calendar",
-   "value": "CPI in 0d",
+   "value": "FOMC in 47d",
    "score": 0,
    "weight": 0,
-   "lean": "bad",
-   "note": "CPI print within 2 days - a market-wide volatility event. Expect a swing either way."
+   "lean": "neutral",
+   "note": "No event risk in the next few days (earnings 2027-01-27 est., FOMC 2027-01-27)."
   }
  ],
  "fund": {
-  "price": 347.87,
-  "as_of": "2026-12-10",
-  "bar": "final",
-  "day_change_pct": -0.33,
-  "sma50": 382.13,
-  "sma200": 380.11,
+  "price": 349.525,
+  "as_of": "2026-12-11",
+  "bar": "provisional",
+  "day_change_pct": 0.48,
+  "sma50": 382.04,
+  "sma200": 379.82,
   "high52w": 489.88,
   "high_label": "52-week high",
-  "drawdown_pct": 29.0,
+  "drawdown_pct": 28.7,
   "series": [
-   {
-    "d": "2026-03-26",
-    "c": 372.11,
-    "t": "neutral",
-    "s": 50
-   },
    {
     "d": "2026-03-27",
     "c": 361.83,
@@ -1217,6 +1211,12 @@
     "c": 347.87,
     "t": "good",
     "s": 72
+   },
+   {
+    "d": "2026-12-11",
+    "c": 349.525,
+    "t": "good",
+    "s": 72
    }
   ]
  },
@@ -1227,7 +1227,7 @@
   "end": "2026-12-10",
   "days_total": 783,
   "backfilled_days": 707,
-  "fg_coverage_start": "2025-12-10",
+  "fg_coverage_start": "2025-12-11",
   "baseline": {
    "n": 762,
    "avg_pct": 2.75,
@@ -1271,85 +1271,85 @@
  "distributions": null,
  "underlying": {
   "symbol": "TSLA",
-  "price": 347.87,
-  "sma200": 380.11,
+  "price": 349.525,
+  "sma200": 379.82,
   "above_200d": false
  },
  "vol": {
   "index": "20d realized",
-  "level": 72.0
+  "level": 71.7
  },
  "fomc": {
   "next": "2027-01-27",
-  "days_until": 48,
-  "imminent": true
+  "days_until": 47,
+  "imminent": false
  },
  "cpi": {
-  "next": "2026-12-10",
-  "days_until": 0
+  "next": null,
+  "days_until": null
  },
  "earnings": {
   "next": "2027-01-27",
-  "days_until": 48,
+  "days_until": 47,
   "estimate": true
  },
  "backtest": {
   "start": "2022-12-12",
-  "end": "2026-12-10",
+  "end": "2026-12-11",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 20900.0,
-  "dca_value": 27728.75,
-  "dca_return_pct": 32.67,
-  "dip_value": 27720.89,
-  "dip_return_pct": 32.64,
+  "dca_value": 27860.67,
+  "dca_return_pct": 33.3,
+  "dip_value": 27852.77,
+  "dip_return_pct": 33.27,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 203,
   "winner": "dca"
  },
  "headlines": [
   {
-   "title": "Tesla Stock Could End Its Losing Streak With an Assist From Battery Storage",
-   "source": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNnN5VWRfV1VYNnNNT1lrV29qQUdacm9EV1ItdHpZTXhmVDNCdmdOYmhqeGE1RTl1ZmZtYk0xejdySGUwTExsMXQtUGhlWkdZd3FCUm1RaUR4elVWWGhMTmVXOUUzdl9DcXYtaWZRalphR0dKVmFydW41TjRUMXo3ck5JYWs0Ymg5dHc?oc=5",
-   "published": "2026-12-10T21:29:00+00:00"
+   "title": "Uber Stock Faces Robotaxi Squeeze from Waymo and Tesla, Wells Fargo Warns in Downgrade",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWk5TT0RjQjFWTkVQMzFUZjdYTmM4WS1QbjdEY3M4TnFrY2pLcjRpRUt4ZnBad0JTRXBqajRFcnV1bFZTQXFoUGxmTjRjeTBLYkJ5aVlPdDBLNkNveXdEMUZrREMxM3p6STIxR1BXR1FxVlVtUkJGUWV2amxncEtOd3JvY2pZQUZhd011TmU4WDltVVRYZEpJLWV4dlJCM0U?oc=5",
+   "published": "2026-12-11T20:02:41+00:00"
   },
   {
-   "title": "SpaceX and Tesla Just Scrapped Their Merger. Why I Wouldn't Buy Either Stock Right Now.",
+   "title": "Tesla Has Given Back Its Entire Merger Speculation Run-Up. But 70% to 85% of Its Valuation Is Still at Risk.",
    "source": "The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeTdTaVppUGNoY1ZrV0FxRXNRRWlnc0NTMUFwSW4xbE8yUE5IVlV3ZkFheHlZYkZMNGhjREthRnhDYV8xdi1Hbjh5NS05OFRtSWE0Y2hnZDhScEgyYUxOTTlNOEN0d3NSd0NrMzdqODFObFAyQXpMOXhWNTNJcm51UmMtZkFpaWc5cXhxQS1Eb0N3OWFxOC15eVNDQUF6RzVjRjV5WEszOW53NTBIOHB1TTZ2R21WY2wxWl9kVkw4SkNZdzc4b1E?oc=5",
-   "published": "2026-12-10T21:19:21+00:00"
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOalpxRVpUMzV5NzloZHdEX3pUQnFxWjVYcjJ6aUdZd1hETkVJR3hZSjlaUkJRRW9QZjRPUkh5LU4ybkRzZXFncW1MMmNySGhKNEMtUlE1aEN2ZlNxbnNrc2tXODRBNU1SQTBMX0dVam9uOUpXLVZLNW1nbm1jcEZ0SUNSYVJGemdiVlVhVGFkQVJpQVd6T21STWVLNE5MU3B6M2s3UW1VWUJaMDRTRlkwZWI3UTVhU2xZeUFPR0t3VExaRFhXQVpvUDNqdVFWOFc5?oc=5",
+   "published": "2026-12-11T19:33:34+00:00"
   },
   {
-   "title": "Tesla Stock Has Fallen 30% From Its High: Can European Expansion Revive TSLA?",
-   "source": "Coinpaper",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSXlKR0xiMGVaNnJZdlZ2aUxKZTRPVDZkOTR4MlNDanR6amlWWFpmdC1PX1NVV052UTk0VTZlX1pzTy1iaUpzaDhQOG1MWGtTRlROLWVnSk40MUFWZmkwZFBGeFNHZlJySy11bUh5ZjJmUHdLZ0RWNF9TbnlVYmVPdFY0bTVTQlYwbGNRNGpwOTFnSmxRUHdTVDVnR3RtQVBnUXF4Qw?oc=5",
-   "published": "2026-12-10T21:17:08+00:00"
-  },
-  {
-   "title": "Opinion: In scuttled SpaceX-Tesla merger, will Elon Musk take no for an answer?",
+   "title": "Tesla Is Down 16% This Week Ahead of an EU Vote on Its Self-Driving Software. What Will It Take to Get TSLA Stock Back to $400?",
    "source": "The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObkVEUEpzdXNNSE1qT2xNSUFfTWJuOU5HOTJIcUdBMnpvbElyeXEzMnRMSDBlVkFfOFF1d2xLd1NBREpQMWlkaTh0OXhCQy1RVGdDTFJiRGs2bVpNeVMtd2VZemhJT0sxVzYzQ0RTOG4xdzA4al9uZzc0bnNwNWEtZVZ3bzF1VmdpMEdWSmtBYWlSN0NiQ25hUjVYVEpSZElFNW1WaA?oc=5",
-   "published": "2026-12-10T21:00:00+00:00"
+   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOaVloZ2VnT3NOczR3VDlHRFNSUXBCY3gzN1pWRUJGOEs0SS1KQzhoVy02ckFlcFlHZXVRakhzSV9iVnNqWlpIUHFhZXVVNzlxcHlkUmM0andKWlR4MFQtREpCbU1tVHVvVTJ6dmZNWGdLaVNSc01Kck1NNEh6ejVFMkFCazg5X3FoVnBwUjdsNXpCblRKcVpYQ1NKMFI0aXpJV3ozeERfS2pjUElrVzBETkpRRWFna09hSjNTWWhVUVF1dm1nWkd4RDR3YXI4THRsTEI5MW9aNy1oTExvTEczcjVjTlRQa3ptbmFEVHB1dkNXcjloZVlzYm5YRlVDOERwNWpSSWp3YnBrRW90M1U4dXBxSzQxMU81Q2FOR0V4ak9jN19JUnZCVVh0bnNoaDd4d0E?oc=5",
+   "published": "2026-12-11T18:32:40+00:00"
   },
   {
-   "title": "Musk Says Tesla Is Building Optimus \u201cin Our Image.\u201d To the Robots, \u201cWe Are the Gods\u201d",
-   "source": "TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNcXBnRTlvSEJlcjN6Rlkxdkp0OEk3ZjVsOUJDSC1PMjRsdmtSblJ1VEoydFBXajdodzRNaUVuUk5BeU1FZVh2N0NVUmVwM3RtdEFxd1RIZnZpbmFBUTAzUUo0UEdGMFVPMHVQVWdzcmRUZ0lMaFUybDBzcnlQVUNXTnhLbDJJbk95R01YeU1LY3B0TXhsb3I3bG5LYnNnZDZTNG9WMkdxVnJDcHdIcEFYZlc1YVlHeDJNZ2JMd1E2YzA1VVNNUEFzSXRwNGJOYTFwOWVlUFZBc3gwWkk3Y1AxWDFsQjFUcGFGWnNz?oc=5",
-   "published": "2026-12-10T20:27:26+00:00"
+   "title": "Tesla Stock Is Having a Terrible Week But Worth Buying at This Level",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhM3Ixb2d1TGJQelk2TktWZldlQVpUcjVCVG1oTUdSLXA0dkY5Q3hKRFdNTzVtWU5haGt3RWZrZ2wxMDNjZnp1V1ZsR0RrYnY4Z181RVVKcl9nWWUtOHY1TGE5Y1Z1NXpObTI3NEMtOE8?oc=5",
+   "published": "2026-12-11T18:27:00+00:00"
   },
   {
-   "title": "Fond du Lac woman charged in Tesla stock scam targeting 83-year-old woman",
-   "source": "WISN",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOVdhZ0puV2VDalBTV2JRMkg2U1NmMjNvaFJEYXllSUFDSHdiWWNIUmdhREEzdWVWcHZCWFFPWHR1QlNzSTA1RmZjYzdrZ3VDMXIyT0lycUhHOXI4OS1IaFVaY3EyUGpPZ29razJFdHRGbnV4aVNwRGd3WEx2Y1k5R2R6ZDRnNGpNT3I0alZaQQ?oc=5",
-   "published": "2026-12-10T20:13:26+00:00"
+   "title": "TSLA Dec 2026 372.500 call (TSLA261211C00372500) Stock Price, News, Quote & History",
+   "source": "Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pUUZkS0dVSTF4Wm9wVmxTSWVHc0dHLXAyekVkOEotNWZDM09pM3JPeHEwZjlldERiOUc0dllDeTN0aE9CXzE1OUlIZlRpcmxWMHZPRFlGZnk0bEVpbFkwdHR2UFkzUQ?oc=5",
+   "published": "2026-12-11T18:07:45+00:00"
+  },
+  {
+   "title": "SpaceX vs. Tesla: If I Could Only Buy 1 Elon Musk Artificial Intelligence (AI) Stock in 2027, It Would Be This One",
+   "source": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNc3pPclhfN0NYYnBvTUQzMnlTcjFvNEF0RmtLemJnTGU4VnpsSEp6b0dROXBWRV96MEkySVBBMkcyS1RrNVQ4YUMzR1Jtb3BMNEU4MG5Td0RoZWxQUTk2N19hTHNHcjFxWXZQVTN3ekFEU0tNUjJSWDFLT1Jrc1hhaTFDVGl2NkZSY1dCRk44YW5DVExRNEFGRC1iZFVEUTFFQXFudjBPZVNnX3NXb0dnMlkwd1p6aExFYTJkNkZSdUlDZTc4VXNtdUxRNTA2ZFBEUWQ3UmNyOHdYdTcwSmdqN1UtUW9ScGs?oc=5",
+   "published": "2026-12-11T18:00:01+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-10T23:25:01+00:00",
+  "run_at": "2026-12-11T20:10:34+00:00",
   "session": {
-   "date": "2026-12-10",
-   "bar": "final"
+   "date": "2026-12-11",
+   "bar": "provisional"
   },
   "sources": {
    "calendar:CPI": {
@@ -1365,7 +1365,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-10T23:06:28+00:00"
+    "as_of": "2026-12-11T20:08:19+00:00"
    },
    "earnings:TSLA": {
     "ok": true,
@@ -1377,7 +1377,7 @@
    "fred:BAMLH0A0HYM2": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-09"
+    "as_of": "2026-12-10"
    },
    "fred:DGS3MO": {
     "ok": true,
@@ -1385,79 +1385,79 @@
     "as_of": "2026-12-09"
    },
    "news:GPIQ": {
-    "ok": false,
+    "ok": true,
     "core": false,
-    "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    "items": 6,
+    "as_of": "2026-12-11T20:05:26+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-10T23:06:00+00:00"
+    "as_of": "2026-12-11T20:05:16+00:00"
    },
    "news:TSLA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-10T21:29:00+00:00"
+    "as_of": "2026-12-11T20:02:41+00:00"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-10"
+    "bar": "provisional",
+    "as_of": "2026-12-11"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-10"
+    "bar": "provisional",
+    "as_of": "2026-12-11"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-10T23:24Z"
+    "as_of": "2026-12-11T20:10Z"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-10"
+    "bar": "provisional",
+    "as_of": "2026-12-11"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-10"
+    "bar": "provisional",
+    "as_of": "2026-12-11"
    },
    "yahoo:TSLA": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-10"
+    "bar": "provisional",
+    "as_of": "2026-12-11"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-10"
+    "bar": "provisional",
+    "as_of": "2026-12-11"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-10"
+    "bar": "provisional",
+    "as_of": "2026-12-11"
    },
    "yahoo:^VXN": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-10"
+    "bar": "provisional",
+    "as_of": "2026-12-11"
    }
   },
   "degraded": [
-   "calendar:CPI",
-   "news:GPIQ"
+   "calendar:CPI"
   ],
   "degraded_core": []
  }

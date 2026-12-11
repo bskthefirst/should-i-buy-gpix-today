@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-10T23:24:58+00:00",
+ "generated_at": "2026-12-11T20:10:29+00:00",
  "rules_version": 4,
  "ticker": "GPIQ",
  "verdict": {
   "label": "Better-than-usual entry",
   "summary": "Heavily-weighted rare conditions aligned today - the kind of setup that has historically rewarded buyers. If you have cash earmarked for GPIQ, this is a sensible day to deploy it.",
   "tone": "good",
-  "score": 7.0,
-  "score100": 94,
+  "score": 4.0,
+  "score100": 75,
   "weights_max": 8.0
  },
  "meter": {
@@ -17,13 +17,13 @@
  "signals": [
   {
    "name": "VXN vs its own past year",
-   "value": "34.1 (p97)",
+   "value": "30.8 (p91)",
    "score": 1.5,
    "weight": 1.5,
    "lean": "good",
    "note": "Nasdaq-100 volatility in the top decile of its past year - the one vol band two independent backtests found reliably positive (about +1pt over the next month, so it carries a 1.5 weight).",
    "viz": {
-    "pos": 96.8,
+    "pos": 90.9,
     "labels": [
      "calm year",
      "p90+ scores"
@@ -40,13 +40,13 @@
   },
   {
    "name": "VIX term structure (1mo/3mo)",
-   "value": "1.02",
-   "score": 1.0,
+   "value": "0.96",
+   "score": 0.0,
    "weight": 1.0,
    "lean": "good",
-   "note": "VIX curve inverted - genuine panic. The backtest evidence on this band is mixed, but it fires rarely and coincides with real panics, so it keeps a modest 1.0 weight.",
+   "note": "VIX curve flattening - near-term stress building toward the inversions that mark genuine panics. Reads good for a contrarian buyer; points only come at full inversion (1.00+).",
    "viz": {
-    "pos": 78.9,
+    "pos": 66.1,
     "labels": [
      "0.70 calm",
      "1.10 panic"
@@ -63,13 +63,13 @@
   },
   {
    "name": "Tech fear premium (VXN/VIX)",
-   "value": "1.30x (p35)",
+   "value": "1.32x (p40)",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
    "note": "Tech vol priced normally relative to the broad market. The audits found rich tech premiums preceded weaker returns, so this only turns interesting at the extremes.",
    "viz": {
-    "pos": 35.5,
+    "pos": 40.1,
     "labels": [
      "cheap tech vol",
      "rich tech vol"
@@ -90,7 +90,7 @@
   },
   {
    "name": "Are call-sellers overpaid?",
-   "value": "-7.2 pts",
+   "value": "-11.0 pts",
    "score": 0,
    "weight": 0,
    "lean": "bad",
@@ -117,7 +117,7 @@
   },
   {
    "name": "Discount from 52-week high",
-   "value": "14.4%",
+   "value": "13.4%",
    "score": 1.5,
    "weight": 1.5,
    "lean": "good",
@@ -140,15 +140,15 @@
   },
   {
    "name": "Short-term pullback (reversal)",
-   "value": "-5.9% in 5 sessions",
-   "score": 2.0,
+   "value": "no pullback",
+   "score": 0.0,
    "weight": 2.0,
-   "lean": "good",
-   "note": "QQQ is down 5.9% over the last 5 sessions. Sharp week-scale pullbacks like this have reliably bounced - the market pays whoever provides liquidity into them. Validated era-robust in our backtest (+0.39% next-day excess (t=4.0) after the signal fires) - the strongest edge this tool has, hence its top weight of 2.0."
+   "lean": "neutral",
+   "note": "No short-term pullback in QQQ - this check pays only after 3 straight down closes or a 3%+ five-session drop, roughly 25-35 days a year. When it fires, next days averaged +0.39% next-day excess (t=4.0) in our validation, positive in every era - the strongest edge this tool has, hence its top weight of 2.0."
   },
   {
    "name": "GPIQ vs 50-day average",
-   "value": "-7.3%",
+   "value": "-6.0%",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -171,13 +171,13 @@
   },
   {
    "name": "Credit stress (junk-bond spreads)",
-   "value": "3.65% (+0.35 1mo)",
+   "value": "3.76% (+0.46 1mo)",
    "score": 0.0,
    "weight": 1.0,
    "lean": "neutral",
    "note": "Credit spreads moderately elevated but well short of the 5% panic band.",
    "viz": {
-    "pos": 41.2,
+    "pos": 44.0,
     "labels": [
      "2% calm",
      "6% crisis"
@@ -194,13 +194,13 @@
   },
   {
    "name": "Payout vs safe cash",
-   "value": "11.7% vs 4.4% cash",
+   "value": "11.5% vs 4.4% cash",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
    "note": "GPIQ yields comfortably more than cash - the normal state of affairs.",
    "viz": {
-    "pos": 72.7,
+    "pos": 71.4,
     "labels": [
      "no edge over cash",
      "+10 pts"
@@ -221,13 +221,13 @@
   },
   {
    "name": "Fear & Greed index",
-   "value": "24 (extreme fear)",
+   "value": "25 (extreme fear)",
    "score": 1.0,
    "weight": 1.0,
    "lean": "good",
    "note": "Extreme fear across market internals - a contrarian extreme. Honesty note: CNN publishes only ~1 year of testable history, so its 1.0 weight rests mostly on principle.",
    "viz": {
-    "pos": 24.1,
+    "pos": 24.7,
     "labels": [
      "extreme fear",
      "extreme greed"
@@ -249,29 +249,23 @@
   },
   {
    "name": "Event calendar",
-   "value": "CPI in 0d",
+   "value": "FOMC in 47d",
    "score": 0,
    "weight": 0,
-   "lean": "bad",
-   "note": "CPI print within 2 days - the biggest single-day volatility event most months. Not a reason to skip a scheduled buy, but expect a swing."
+   "lean": "neutral",
+   "note": "No event risk in the next few days (next FOMC 2027-01-27)."
   }
  ],
  "fund": {
-  "price": 49.34,
-  "as_of": "2026-12-10",
-  "bar": "final",
-  "day_change_pct": -3.03,
-  "sma50": 53.86,
-  "sma200": 55.13,
+  "price": 49.905,
+  "as_of": "2026-12-11",
+  "bar": "provisional",
+  "day_change_pct": 1.15,
+  "sma50": 53.71,
+  "sma200": 55.12,
   "high52w": 59.52,
-  "drawdown_pct": 17.1,
+  "drawdown_pct": 16.2,
   "series": [
-   {
-    "d": "2026-03-26",
-    "c": 49.19,
-    "t": "good",
-    "s": 94
-   },
    {
     "d": "2026-03-27",
     "c": 48.27,
@@ -1345,14 +1339,30 @@
     "c": 49.34,
     "t": "good",
     "s": 94
+   },
+   {
+    "d": "2026-12-11",
+    "c": 49.905,
+    "t": "good",
+    "s": 75
    }
   ]
  },
  "flips": [
   {
+   "label": "Short-term pullback",
+   "direction": 1,
+   "text": "QQQ 5-session return -2.2% - another -0.8% = short-term reversal (+12 pts)"
+  },
+  {
+   "label": "VIX curve inversion",
+   "direction": 1,
+   "text": "VIX/VIX3M ratio at 1.00 (now 0.96) = inverted vol curve, genuine panic (+6 pts)"
+  },
+  {
    "label": "Extreme credit stress",
    "direction": 1,
-   "text": "Junk-bond spreads at 5.00% (now 3.65%) = extreme credit stress (+6 pts)"
+   "text": "Junk-bond spreads at 5.00% (now 3.76%) = extreme credit stress (+6 pts)"
   }
  ],
  "report_card": {
@@ -1361,7 +1371,7 @@
   "end": "2026-12-10",
   "days_total": 783,
   "backfilled_days": 706,
-  "fg_coverage_start": "2025-12-10",
+  "fg_coverage_start": "2025-12-11",
   "baseline": {
    "n": 762,
    "avg_pct": 1.56,
@@ -1392,12 +1402,12 @@
   ]
  },
  "income": {
-  "ttm_yield_pct": 11.65,
+  "ttm_yield_pct": 11.52,
   "tbill_3mo": 4.38
  },
  "fx": {
-  "usd_krw": 1328.16,
-  "as_of": "2026-12-10T23:24Z"
+  "usd_krw": 1324.35,
+  "as_of": "2026-12-11T20:10Z"
  },
  "distributions": {
   "history": [
@@ -1520,43 +1530,80 @@
  },
  "underlying": {
   "symbol": "QQQ",
-  "price": 632.6,
-  "sma200": 685.95,
+  "price": 640.045,
+  "sma200": 686.11,
   "above_200d": false
  },
  "vol": {
   "index": "VXN",
-  "level": 34.14
+  "level": 30.77
  },
  "fomc": {
   "next": "2027-01-27",
-  "days_until": 48,
-  "imminent": true
+  "days_until": 47,
+  "imminent": false
  },
  "cpi": {
-  "next": "2026-12-10",
-  "days_until": 0
+  "next": null,
+  "days_until": null
  },
  "backtest": {
   "start": "2023-10-27",
-  "end": "2026-12-10",
+  "end": "2026-12-11",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 16400.0,
-  "dca_value": 19636.78,
-  "dca_return_pct": 19.74,
-  "dip_value": 19434.95,
-  "dip_return_pct": 18.51,
+  "dca_value": 19861.64,
+  "dca_return_pct": 21.11,
+  "dip_value": 19657.5,
+  "dip_return_pct": 19.86,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 70,
   "winner": "dca"
  },
- "headlines": [],
+ "headlines": [
+  {
+   "title": "AI Selloff Creates Opportunity in Uranium Stocks",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMUVFZHdEanpidWdoT1BCSTVqQW8xa2F1bTVaaTQ1WjY2YWJ4SlFhMUZMcDlKNGZwaEhMOWNWdjZVWG9rNXZWUmlxWHBSZzd6NlcweGdPYWlNSnNpQUwzM3BLVHZBaUFrMGU4WmZfT3NrSDdXdjRFS2FsSXFYcGl1WXJ1SWxLbW9CamYzaGNoOE13WldHMzhLMXpBUQ?oc=5",
+   "published": "2026-12-11T20:05:26+00:00"
+  },
+  {
+   "title": "Why AI still needs humans",
+   "source": "GZERO Media",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qbjJkRkd2U3puQmZsZE5jeDAzV3lrU1hfdlNYM2MzMF9rVzlqVk12UDJLaUJCYzY2T25qOXRzQWlYc0Rnd3ZkLTlyVDhuV2xkUEZ4czFBQ2F6NWdYZEE2aDFhLVNvb2VuU1Z1eTJBM2dYRk4xYWhRLXdGMA?oc=5",
+   "published": "2026-12-11T20:00:08+00:00"
+  },
+  {
+   "title": "Newsom seeks to bolster state\u2019s defenses against AI-related attacks",
+   "source": "Los Angeles Times",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSWlsZm84UkZsa3V5OU43TnBna21XNmNpR3d4Z2JmWDRqOHlkSE5jNEdWa0o2bVkzQ3AyYmlkSUpZTGMyZExxNUZGWThjVXM0aWE1Nzc5MFlLdy1jSXZ2VTl2TWhxNEhKenE4Y1RRMmNVb0M2ZkIxQnFqUWxuLXpkOW9oSk5EcDRqUi1ma0NRSG95QmRZTzhMVWJhaDJfYWx0eVJaSzNNblQ4ZU03S0FYOUdzV1ZFQUhJMVE?oc=5",
+   "published": "2026-12-11T19:58:00+00:00"
+  },
+  {
+   "title": "AI Policy Agenda for the 120th Congress: Affordability and Accountability",
+   "source": "Ash Center",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQWhKQXlwQWN5UF9TT0NCS0M4RzgxY3c1ZWVqV282a093UVZVanpIQXMtRjFzbnlzWk9UXzdiV1BuV0pQRmlaSXJ0TWc5UzVCQ0g5MUt5YWMyNGNPSFlDdWVSdUxiWFd0NEdwWHU2dER5RE0yQU94WFJtWFVoTk13VWVJa3BwUUJuNGQwXzdfNkFrcXNMamt2dXY0OEZrZUEyMGpyaElTMERrQQ?oc=5",
+   "published": "2026-12-11T19:47:19+00:00"
+  },
+  {
+   "title": "Fact-check: Trump says US was 'on track to lose' the AI chip race under Biden",
+   "source": "WRAL",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPbk50TEpBczNLdnNfME9GazI1VF9XSXNzRHVhT1RJVWU3UmVLWDVRbTRON1doLWRhV19TTUVmanhhX0tfQS1nSjFVTTlxWDFXLW42UnVoQzhkQTN0RzJoMWtlV1h3cG5CZV9nYmlnb3ROTGxGX2ZwRDBGcV8ya2ZPMHdwNnBfb3o1eC0xTDJwczdCdw?oc=5",
+   "published": "2026-12-11T19:39:57+00:00"
+  },
+  {
+   "title": "Wall St bounces back with pause in AI selling, decline in oil",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
+   "published": "2026-12-11T19:39:43+00:00"
+  }
+ ],
  "health": {
-  "run_at": "2026-12-10T23:24:59+00:00",
+  "run_at": "2026-12-11T20:10:30+00:00",
   "session": {
-   "date": "2026-12-10",
-   "bar": "final"
+   "date": "2026-12-11",
+   "bar": "provisional"
   },
   "sources": {
    "calendar:CPI": {
@@ -1572,12 +1619,12 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-10T23:06:28+00:00"
+    "as_of": "2026-12-11T20:08:19+00:00"
    },
    "fred:BAMLH0A0HYM2": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-09"
+    "as_of": "2026-12-10"
    },
    "fred:DGS3MO": {
     "ok": true,
@@ -1585,67 +1632,67 @@
     "as_of": "2026-12-09"
    },
    "news:GPIQ": {
-    "ok": false,
+    "ok": true,
     "core": false,
-    "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    "items": 6,
+    "as_of": "2026-12-11T20:05:26+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-10T23:06:00+00:00"
+    "as_of": "2026-12-11T20:05:16+00:00"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-10"
+    "bar": "provisional",
+    "as_of": "2026-12-11"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-10"
+    "bar": "provisional",
+    "as_of": "2026-12-11"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-10T23:24Z"
+    "as_of": "2026-12-11T20:10Z"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-10"
+    "bar": "provisional",
+    "as_of": "2026-12-11"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-10"
+    "bar": "provisional",
+    "as_of": "2026-12-11"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-10"
+    "bar": "provisional",
+    "as_of": "2026-12-11"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-10"
+    "bar": "provisional",
+    "as_of": "2026-12-11"
    },
    "yahoo:^VXN": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-10"
+    "bar": "provisional",
+    "as_of": "2026-12-11"
    }
   },
   "degraded": [
-   "calendar:CPI",
-   "news:GPIQ"
+   "calendar:CPI"
   ],
   "degraded_core": []
  }
