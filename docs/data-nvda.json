@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T20:10:38+00:00",
+ "generated_at": "2026-12-11T23:52:46+00:00",
  "rules_version": 4,
  "ticker": "NVDA",
  "asset": {
@@ -26,13 +26,13 @@
  "signals": [
   {
    "name": "Short-term pullback (reversal)",
-   "value": "-7.4% in 5 sessions",
+   "value": "-8.1% in 5 sessions",
    "score": 0.0,
    "weight": 2.0,
    "lean": "neutral",
    "note": "No qualifying pullback. Scores after 3 straight down closes (+1.0) or a 12%+ five-session drop (+2.0) \u2014 thresholds from the TSLA validation (high-vol single name), applied here provisionally. The index's milder \u22123% band is not used.",
    "viz": {
-    "pos": 50.7,
+    "pos": 45.8,
     "labels": [
      "\u221215% in 5d",
      "flat"
@@ -49,13 +49,13 @@
   },
   {
    "name": "Realized volatility vs its past year",
-   "value": "126% ann. (p96)",
+   "value": "126% ann. (p95)",
    "score": 1.5,
    "weight": 1.5,
    "lean": "good",
    "note": "NVDA's realized volatility is in the top decile of its own past year. The TSLA-validated framework scores this +1.5 (provisional on NVDA): elevated single-name chaos tended to mark better entries on the calibrated name.",
    "viz": {
-    "pos": 96.0,
+    "pos": 95.2,
     "labels": [
      "quiet year",
      "p90+ scores"
@@ -72,13 +72,13 @@
   },
   {
    "name": "Distance from 52-week high",
-   "value": "46.2%",
+   "value": "46.6%",
    "score": 0.0,
    "weight": 1.0,
    "lean": "good",
    "note": "A 35%+ drawdown - the deep-value zone. Validation showed +13pt over the next quarter on average, but the effect was era-fragile (t=1.1) and narrowly missed the scoring bar. Reads good; scores nothing.",
    "viz": {
-    "pos": 92.4,
+    "pos": 93.2,
     "labels": [
      "at the high",
      "\u221250%"
@@ -112,7 +112,7 @@
   },
   {
    "name": "Market backdrop (VIX & fear)",
-   "value": "VIX 23.3 (p86), F&G 25",
+   "value": "VIX 23.2 (p85), F&G 24",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -128,15 +128,15 @@
   }
  ],
  "fund": {
-  "price": 128.54,
+  "price": 127.53,
   "as_of": "2026-12-11",
-  "bar": "provisional",
-  "day_change_pct": 2.37,
-  "sma50": 184.86,
-  "sma200": 200.24,
+  "bar": "final",
+  "day_change_pct": 1.56,
+  "sma50": 184.84,
+  "sma200": 200.23,
   "high52w": 239.24,
   "high_label": "52-week high",
-  "drawdown_pct": 46.3,
+  "drawdown_pct": 46.7,
   "series": [
    {
     "d": "2026-03-27",
@@ -1214,7 +1214,7 @@
    },
    {
     "d": "2026-12-11",
-    "c": 128.54,
+    "c": 127.53,
     "t": "ok",
     "s": 59
    }
@@ -1224,28 +1224,28 @@
   {
    "label": "Crash band",
    "direction": 1,
-   "text": "NVDA 5-session return -7.4% - another -4.6% reaches the validated crash band (+12 pts)"
+   "text": "NVDA 5-session return -8.1% - another -3.9% reaches the validated crash band (+12 pts)"
   }
  ],
  "report_card": {
   "horizon_days": 21,
   "start": "2023-10-27",
-  "end": "2026-12-10",
-  "days_total": 783,
+  "end": "2026-12-11",
+  "days_total": 784,
   "backfilled_days": 711,
   "fg_coverage_start": "2025-12-11",
   "baseline": {
-   "n": 762,
-   "avg_pct": 4.14,
-   "median_pct": 2.91
+   "n": 763,
+   "avg_pct": 4.1,
+   "median_pct": 2.88
   },
   "bands": [
    {
     "tone": "good",
     "label": "Better-than-usual entry (score \u2265 69)",
-    "n": 5,
-    "avg_pct": 0.03,
-    "median_pct": 3.96
+    "n": 6,
+    "avg_pct": -4.39,
+    "median_pct": -10.78
    },
    {
     "tone": "ok",
@@ -1271,8 +1271,8 @@
   ]
  },
  "income": {
-  "ttm_yield_pct": 0.599,
-  "tbill_3mo": 4.38
+  "ttm_yield_pct": 0.6038,
+  "tbill_3mo": 4.36
  },
  "distributions": {
   "history": [
@@ -1355,13 +1355,13 @@
  },
  "underlying": {
   "symbol": "NVDA",
-  "price": 128.54,
-  "sma200": 200.24,
+  "price": 127.53,
+  "sma200": 200.23,
   "above_200d": false
  },
  "vol": {
   "index": "20d realized",
-  "level": 126.2
+  "level": 126.0
  },
  "fomc": {
   "next": "2027-01-27",
@@ -1383,57 +1383,57 @@
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 20900.0,
-  "dca_value": 38036.43,
-  "dca_return_pct": 81.99,
-  "dip_value": 37984.37,
-  "dip_return_pct": 81.74,
+  "dca_value": 37737.56,
+  "dca_return_pct": 80.56,
+  "dip_value": 37685.9,
+  "dip_return_pct": 80.32,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 182,
   "winner": "dca"
  },
  "headlines": [
   {
-   "title": "Artificial Intelligence and the Ethics of Self-Study",
-   "source": "The CPA Journal",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXdpeGZKZjRHWGNHMUhuX3VmeGF6bjE0N3dtek9oVDBzZDN5MWdRdmxrbFFid3FWWE51SWh3SVYtandnc1o0YzJCNjZvbjZNSTAzbzdQNW5KWG5YVU5UWXdmSWNBdmNUUXFGZl9FeGFPNWNIOWtJQi1qRnhrVG1tU0hCRTE2SGREbWF3eTlSS21YZUNCRDRtWA?oc=5",
-   "published": "2026-12-11T20:04:06+00:00"
+   "title": "McGuire disclosure shows Nvidia stock sale around time Huang fired",
+   "source": "cbs19news.com",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc3BMdGtUR0p6TDJXUV9tWlZUNURYWXphZGpnR2ZKcFR2X2dadVBLd3NRYXBaTEFpRTFUZWxSdV9vNUVWYkh1OGU2emViXzdEeXFVeXRYZ3dKX0UyZThLTVBZN0x5V0xWTjhDUnBsY1ZFdUk1dlpyUF9HeVJKdlpzR3M4MnVXbWhBcXFyWjVYb3ZGWjBZWUN0TGtiS1ZkcjdxR28wRFVrUEotY0tvT29qeElPWGx2RF9GMzNqWU5hRkhGa1JqcWYzbVlGUHM2X2VrdFJWb2EzLUhSb0tBOHdveA?oc=5",
+   "published": "2026-12-11T22:50:00+00:00"
   },
   {
-   "title": "Nvidia Stock in 2027: The Best Case, Base Case, and Worst Case",
+   "title": "Will Nvidia and OpenAI Pop the AI Bubble? Here's What History Suggests.",
    "source": "The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb0pCdjlxUGhONlpSWjByZmk0cDRBV3pFMmtqNHk2WjZnM3BkYnczdGtraDgwLTZHM3k3WHA0SUtFc2RYWEQ4NU9QUkYwNlJYdnI5TDlTS0ZiVmM3S1cxd3F4WGlISXE1TXA3WHo2eXl5TnVVb2lxalh2bXZxNi1HZXF4QmtJVUl5Tm1yM0U2cXp1Q21vNm9qTWJUUXpEMXhOdzBwMw?oc=5",
-   "published": "2026-12-11T20:00:00+00:00"
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeE5iX3pKN3A0b2dOdXRqeVhvYWVjUnFVUFBaUGdQQWJINFVZRGR6dUJaM2JMVnNOa01oVXc3TEFGalBsQzFjWmh2UmUxTmVDQWlieWdXaUlmbHI4eFppVV9sQjN3SW1Xb1ZYcnRselVpRmZnbFh1c2daM0NPTWcwc2tQdnczMTNKRDRNUHJManNKZHppTEdjbDAzcF96QU56Q1pNUGxvUGhNemNKSEZSdFFR?oc=5",
+   "published": "2026-12-11T22:30:02+00:00"
   },
   {
-   "title": "If You'd Put $10,000 Into Nvidia in January, Here's How Much You'd Have Now",
-   "source": "The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLXNobDJMUUd5XzF2a2d5R2VwNEZaY0I3M3NWMHBDWDg3Nkhyd19fWXE0Yklhd1dnRVpmMXlIOTZ2bTBfS0pPdVMxQlBqOXoxaEl5UlhDSWZuTWZGZHEzTlRxVjhGdndWYkNveHV3WTJEU0ctRzMtNk15VnV3d2o3ZEtpdmtac3luNnlXQU0tUEloOEtLci1BNW5ycU50TTl6U1VhSDhQdlpQeENZN1g2UUU1RGZCbWM2MFRF?oc=5",
-   "published": "2026-12-11T19:42:01+00:00"
+   "title": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQejFKZlBlNlc4TkE5LXlMcUZobzhXT2RDcUhKaWQ1VjE5eXNxdURoVWZFZ0RRVllrcVlaaTVTM3lRQzAzRmRKM3BmNHJ6RldEc1AtakpNTDdDUHhhNFpzV3dGR0pSVUN0Mkx1dHhPY0g0TzFPN19vS3c0VER4ZlRsODhmdWxiSkY5OGxLSkRn0gGTAUFVX3lxTE92aHFRVXpES2Ixekw4aXA3dVdxYTNRZ2FSSXE5WjJhVFhQVzBpOUF5Q0tHNnhCUUowMmdKejFaTmhrQTJGUjJXaWVJQldCQUtPV0xKaFJNUHNKR2c1WG5SYUN6aHBaYXpFa2dxSFVBb19Hdk4xdWI1TUhKQ0xGYXU2ckdQejY3UlU3R1ZxQTQ2TkpPUQ?oc=5",
+   "published": "2026-12-11T22:28:16+00:00"
   },
   {
-   "title": "New CNN reporting: Senator pushes for stock trading ban weeks after buying Nvidia stock",
-   "source": "CNN",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPXy0wMFJDN3dTOFN5eU1XMGszZnZkSEdDMDJIVXlPbGxLVGpMOTJCLWh3Z3ppTzN5aGZDdy1FVnBiZ0tTTm1WV09TcXJmSm5OSzFHMTgxcjd1cU9hZUIyUW5NT19RY1hzREYxV2dfbTdONjNuRzZWeGtLRXlLdkctRDgzRV96cVphX095emJhdndlOVpfLV9HRk1xYUNvQnpQLWJ0N0lBU3M3Uzg?oc=5",
-   "published": "2026-12-11T19:16:29+00:00"
+   "title": "Nvidia is changing the way it supplies its new chips. Here\u2019s what that could mean for revenue.",
+   "source": "MarketWatch",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObEJERXczeGUycjQwSmdvZnVNdk5Sa2VBMGNMMUZkYjBzT1pSTmQwZ1VpeHV5STlGeUhFU1VxdERoUkswYnpFUEJ3MTF0UEllWDF2emJlUVh6TzJaX3RjWUZ5cVZlcTdfaG8wM01wU3dZSFR5dVJpejJMVUl3OUlJdzJrNnFIV1AyT1pua2V6R21veXR4cGdzdmVaREtDelN0LVFUN3p0cVFMRDVyaWhEQ0o2T0had0htdlBWSlNSRlhubzB5dUVvbXplRS00NDQ?oc=5",
+   "published": "2026-12-11T22:27:00+00:00"
   },
   {
-   "title": "Oklo Has Lost 26% in a Month Despite Teaming Up With NVIDIA and Los Alamos to Speed Up Nuclear Fuel Development. What Will It Take to Get OKLO Stock Back to $25?",
-   "source": "24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNZ2V2YUxTQ0xXbDhFaFJPWHVXQlpHV05YN05nMWlkbGk1c2habHFlTjZ2dGgtS3NRRzdzcnFLYVpKaUkzd09vUHZHQ3ZGSTNXd1VVRXFNbVhZMHBwdGJqWUJ3RFdXV3ozcXRkZmpOUzJETk03eEFrMXFfMWVKc1oxc0RmVVRIbEtIWU1lNElpVmlobXBkRWVBOUx3TG9SZm14X1l5SjZEakZjZHZZdjRkZ1NDc25RVS11MkJZejFxUzdmUnVvTUVZUW9JSUdLcjUtV2c0WFdTdE02N0R3VHQzLUtnRi1sTlJPUkdWcERPdzBkS0I3QWdSS21YaVFvY2VZLUtFQWRuc2NFNi1zb3p3SUdrNnF0cmo3b2ltUXd1RG9oRjRoMHlNVA?oc=5",
-   "published": "2026-12-11T19:08:00+00:00"
+   "title": "Dell, Nvidia, Chevron, Planet Labs, GameStop, and More Stocks That Explain Today\u2019s Market",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DVTNuMmpaMUJQV3pkQ3dRZzl1OElCYUZ5ckxWTUNhcDk2VVhfWV81bDFrOFk1SUYwWGVsY1BLUU1aRmpQX2EtazdDSVZpcFNzOEVCT1lURHZvVm16a2xad2djRTI?oc=5",
+   "published": "2026-12-11T22:26:00+00:00"
   },
   {
-   "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips",
-   "source": "Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcC1KZzhoNVRQa0ttN3RRejYwR1N5aHI1ZUZvX281UlAtRUluWmpBeTNSRlhmaWN2dWM1VUE4b3cxSGw0SW80dVRTMDAtZmNqcVhfR2p3LW5LczM4bklzTlNrNkRWOGpfTmVwc0VEQWMtaGN3MkZ0aUdOemVMUzFvdUs3NDkwZWpxLVg4OEVmSm4yZw?oc=5",
-   "published": "2026-12-11T19:07:00+00:00"
+   "title": "Could Nvidia Stock Fall Below $100 Before the End of 2026?",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40aXlNTVRzR1VwMWdoTlZvdEJGcHpuckpMUU1sbTkyaDdtM2xWeXNKRmhOSnpLQ3pmZFd4TTAyeTlLeVk3Z2NrTExzTW5SYWdWN2pNSzctUWVwV2FKM3hHam03WU5XOEFpRHpoaU5Nb1dBc0lZczJ1V2xuVUtvNjg?oc=5",
+   "published": "2026-12-11T22:20:00+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-11T20:10:38+00:00",
+  "run_at": "2026-12-11T23:52:47+00:00",
   "session": {
    "date": "2026-12-11",
-   "bar": "provisional"
+   "bar": "final"
   },
   "sources": {
    "calendar:CPI": {
@@ -1449,7 +1449,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-11T20:08:19+00:00"
+    "as_of": "2026-12-11T23:33:36+00:00"
    },
    "earnings:NVDA": {
     "ok": false,
@@ -1478,101 +1478,101 @@
    "fred:DGS3MO": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-09"
+    "as_of": "2026-12-10"
    },
    "news:GPIQ": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-11T20:05:26+00:00"
+    "as_of": "2026-12-11T23:27:14+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-11T20:05:16+00:00"
+    "as_of": "2026-12-11T23:49:12+00:00"
    },
    "news:NVDA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-11T20:04:06+00:00"
+    "as_of": "2026-12-11T22:50:00+00:00"
    },
    "news:SPCX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-11T19:51:13+00:00"
+    "as_of": "2026-12-11T23:04:22+00:00"
    },
    "news:TSLA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-11T20:02:41+00:00"
+    "as_of": "2026-12-11T22:06:54+00:00"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-11"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-11"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-11T20:10Z"
+    "as_of": "2026-12-11T22:21Z"
    },
    "yahoo:NVDA": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-11"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-11"
    },
    "yahoo:SPCX": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-11"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-11"
    },
    "yahoo:TSLA": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-11"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-11"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-11"
    },
    "yahoo:^VXN": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-11"
    }
   },
