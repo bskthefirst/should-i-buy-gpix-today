@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T12:00:34+00:00",
+ "generated_at": "2026-12-15T20:16:49+00:00",
  "rules_version": 4,
  "ticker": "GPIQ",
  "verdict": {
@@ -17,13 +17,13 @@
  "signals": [
   {
    "name": "VXN vs its own past year",
-   "value": "31.7 (p93)",
+   "value": "31.6 (p92)",
    "score": 1.5,
    "weight": 1.5,
    "lean": "good",
    "note": "Nasdaq-100 volatility in the top decile of its past year - the one vol band two independent backtests found reliably positive (about +1pt over the next month, so it carries a 1.5 weight).",
    "viz": {
-    "pos": 92.8,
+    "pos": 92.5,
     "labels": [
      "calm year",
      "p90+ scores"
@@ -40,13 +40,13 @@
   },
   {
    "name": "VIX term structure (1mo/3mo)",
-   "value": "0.98",
+   "value": "0.97",
    "score": 0.0,
    "weight": 1.0,
    "lean": "good",
    "note": "VIX curve flattening - near-term stress building toward the inversions that mark genuine panics. Reads good for a contrarian buyer; points only come at full inversion (1.00+).",
    "viz": {
-    "pos": 70.5,
+    "pos": 68.2,
     "labels": [
      "0.70 calm",
      "1.10 panic"
@@ -63,13 +63,13 @@
   },
   {
    "name": "Tech fear premium (VXN/VIX)",
-   "value": "1.29x (p31)",
+   "value": "1.30x (p35)",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
    "note": "Tech vol priced normally relative to the broad market. The audits found rich tech premiums preceded weaker returns, so this only turns interesting at the extremes.",
    "viz": {
-    "pos": 30.7,
+    "pos": 34.9,
     "labels": [
      "cheap tech vol",
      "rich tech vol"
@@ -90,7 +90,7 @@
   },
   {
    "name": "Are call-sellers overpaid?",
-   "value": "-10.1 pts",
+   "value": "-9.4 pts",
    "score": 0,
    "weight": 0,
    "lean": "bad",
@@ -148,7 +148,7 @@
   },
   {
    "name": "GPIQ vs 50-day average",
-   "value": "-6.8%",
+   "value": "-6.6%",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -171,13 +171,13 @@
   },
   {
    "name": "Credit stress (junk-bond spreads)",
-   "value": "3.80% (+0.60 1mo)",
+   "value": "3.85% (+0.62 1mo)",
    "score": 0.0,
    "weight": 1.0,
    "lean": "bad",
    "note": "Credit spreads widening fast - stress building under the surface. The audit couldn't validate a score on this (those days actually rebounded), but as a plain read of conditions it leans bad.",
    "viz": {
-    "pos": 45.0,
+    "pos": 46.2,
     "labels": [
      "2% calm",
      "6% crisis"
@@ -200,7 +200,7 @@
    "lean": "neutral",
    "note": "GPIQ yields comfortably more than cash - the normal state of affairs.",
    "viz": {
-    "pos": 72.8,
+    "pos": 72.9,
     "labels": [
      "no edge over cash",
      "+10 pts"
@@ -221,13 +221,13 @@
   },
   {
    "name": "Fear & Greed index",
-   "value": "24 (extreme fear)",
+   "value": "23 (extreme fear)",
    "score": 1.0,
    "weight": 1.0,
    "lean": "good",
    "note": "Extreme fear across market internals - a contrarian extreme. Honesty note: CNN publishes only ~1 year of testable history, so its 1.0 weight rests mostly on principle.",
    "viz": {
-    "pos": 23.8,
+    "pos": 23.1,
     "labels": [
      "extreme fear",
      "extreme greed"
@@ -257,21 +257,15 @@
   }
  ],
  "fund": {
-  "price": 49.34,
-  "as_of": "2026-12-14",
-  "bar": "final",
-  "day_change_pct": -1.2,
-  "sma50": 53.53,
-  "sma200": 55.11,
+  "price": 49.32,
+  "as_of": "2026-12-15",
+  "bar": "provisional",
+  "day_change_pct": -0.04,
+  "sma50": 53.35,
+  "sma200": 55.1,
   "high52w": 59.52,
   "drawdown_pct": 17.1,
   "series": [
-   {
-    "d": "2026-03-30",
-    "c": 47.96,
-    "t": "good",
-    "s": 94
-   },
    {
     "d": "2026-03-31",
     "c": 49.49,
@@ -1344,6 +1338,12 @@
     "d": "2026-12-14",
     "c": 49.34,
     "t": "good",
+    "s": 69
+   },
+   {
+    "d": "2026-12-15",
+    "c": 49.32,
+    "t": "good",
     "s": 75
    }
   ]
@@ -1352,17 +1352,17 @@
   {
    "label": "Short-term pullback",
    "direction": 1,
-   "text": "QQQ 5-session return -1.9% - another -1.1% = short-term reversal (+12 pts)"
+   "text": "QQQ has fallen 2 straight sessions - one more down close = short-term reversal (+12 pts)"
   },
   {
    "label": "VIX curve inversion",
    "direction": 1,
-   "text": "VIX/VIX3M ratio at 1.00 (now 0.98) = inverted vol curve, genuine panic (+6 pts)"
+   "text": "VIX/VIX3M ratio at 1.00 (now 0.97) = inverted vol curve, genuine panic (+6 pts)"
   },
   {
    "label": "Extreme credit stress",
    "direction": 1,
-   "text": "Junk-bond spreads at 5.00% (now 3.80%) = extreme credit stress (+6 pts)"
+   "text": "Junk-bond spreads at 5.00% (now 3.85%) = extreme credit stress (+6 pts)"
   }
  ],
  "report_card": {
@@ -1402,12 +1402,12 @@
   ]
  },
  "income": {
-  "ttm_yield_pct": 11.65,
+  "ttm_yield_pct": 11.66,
   "tbill_3mo": 4.37
  },
  "fx": {
-  "usd_krw": 1341.3,
-  "as_of": "2026-12-15T12:00Z"
+  "usd_krw": 1340.16,
+  "as_of": "2026-12-15T20:16Z"
  },
  "distributions": {
   "history": [
@@ -1530,13 +1530,13 @@
  },
  "underlying": {
   "symbol": "QQQ",
-  "price": 631.8,
-  "sma200": 686.23,
+  "price": 631.7,
+  "sma200": 686.35,
   "above_200d": false
  },
  "vol": {
   "index": "VXN",
-  "level": 31.72
+  "level": 31.56
  },
  "fomc": {
   "next": "2027-01-27",
@@ -1549,61 +1549,61 @@
  },
  "backtest": {
   "start": "2023-10-27",
-  "end": "2026-12-14",
+  "end": "2026-12-15",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 16500.0,
-  "dca_value": 19736.78,
-  "dca_return_pct": 19.62,
-  "dip_value": 19534.95,
-  "dip_return_pct": 18.39,
+  "dca_value": 19728.78,
+  "dca_return_pct": 19.57,
+  "dip_value": 19527.03,
+  "dip_return_pct": 18.35,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 71,
   "winner": "dca"
  },
  "headlines": [
   {
-   "title": "Pope Leo urges global action to avert AI warfare spiral",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX2tCMkJQS05LdFB2dHZhRkVzR3Z4cWFsQjRHZk42WGpCVl9zS3JWeEg4dWloSzVYVm9UWlFZWmJYQmNGdDlaYWU0ekV1Ny1tZU9wVnByOGthMm9YSzQtRjY2ZnB0RFpxMU92SW1jS2pIVERsWGlFSnpKdmZmZDlQa3FxQ0htX3p1UDdhUEV5ZU5pdnpkMFp0X3Jn?oc=5",
-   "published": "2026-12-15T11:53:43+00:00"
+   "title": "Opening statement at the informal plenary meeting of the General Assembly, \u201cResponsible AI: A Transformation That Belongs to All\u201d",
+   "source": "Welcome to the United Nations",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQkpvZFV2UE9IclNPQ2ZYYTlNRDFKNjhuLTh5aDZzOWNzVDViVEIyVlQtQzlMMjloU25nOEhISnFHLVN5eUZsOVZiX202VjVhREVGbjVKVjVRS19CX1lZMGRJU3JPV3hmc3ZENFpsYk5UTlZPN2pCNVBoRmRfRm1Sc2xhNWRLZmU2eENENEdmUG81WGdQMHNpT1Uxbw?oc=5",
+   "published": "2026-12-15T20:12:52+00:00"
   },
   {
-   "title": "Equinor ASA: Buy-back of shares to share programme for employees",
-   "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPY18tRDNOU1FHeEc4QkZQcF8xZTl6a3hnQ2RJNll6Y3A4RWlXc2czVndQSlRUbDBqdVdkMzdRdUdFaEw4M3dsMVJ0OVZtd01raW9KNFJSZG82c0UxcWw4ZHVHazk2SjlUV1picDMxeFRaT0tPbUZ4SmFLUjJrVUNEeGVoUWowaEJvZ1BxRDZB?oc=5",
-   "published": "2026-12-15T11:49:00+00:00"
-  },
-  {
-   "title": "Rabobank, Cognizant Sign 10-Year Mortgage Modernization Deal",
-   "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa2huVjA0YWJkWHVTcVpQSXBaaU9FUThvVFVhZW12YVAyZHU5WFBVZmg5VVQ2TDdqU3lwbGpCekQyOTliZnp3NW5hTld1WHhGWlFZU05adE1TN0hIbFVYMUdBWEVDUTJaLVBRZUhhbDM1a19LTlZJRVgzeGZ3OGJOWUV1S1N5UU4yWlhPM1FwWTZ6VmVxVlE?oc=5",
-   "published": "2026-12-15T11:40:00+00:00"
-  },
-  {
-   "title": "CAC 40 Slips To 2-week Low In Cautious Trade",
-   "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE84YzFVZXVNSVFPUEhTSjYzQjAxOWlIQ2kySFY1elN6bi02WFJkQ3Q3RHBBcE0yekNUcHNxcjlEdEhlNWgwelVuVE43dXFmOW1GNDhnSzhJS1RRMXQxSVdULTZId0o3b2stXzlibExodWJPTkkxWUctR3lR?oc=5",
-   "published": "2026-12-15T11:33:00+00:00"
-  },
-  {
-   "title": "Guardian Metal Resources: AI isn't only factor driving tungsten demand",
+   "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
    "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWFZJc1VyN2ZRRDZXS3RqNVZ4Zi1id3dVS2RjdXhUbktMdlh2UzhSYWY5amtrZ2E2T19Vc2FleU5saFhnNE9kWkZYUHNWRC1QcTFjNmJwY3hLZUpyTmlWZ3FGWWZLNmhaQ1ZhUE1vWDV2Y0xLRXFQdTVrNGdUM3hHREQyUWpuaDhDSFAwd0RJSEhXV3A3UVNiYm5NLXpkM1RuM3ZCX2gzUm4yRkpJRG0ybE5OLUNoRmJRTHRV?oc=5",
-   "published": "2026-12-15T11:32:31+00:00"
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOVNFRC1TZmZlcXZqTE13eUFySXp2Zm1fVV9rYUllc0FlcGRrcmx5OGQ1VDRkRjJtcjIzcVd3bjlOZ0puX2FicnlKM2pTaGJHcmp0RWE4b2hCYk11LXFNdmNiRHYzc2pUaWdzUC1oNVlxM21Pd2t1dUJlcFNGckhiOEZiYTdXS1Y0VFlnRFp3OTZqU0lmcHUwbHE3SXJ1RTdNYVBGdHJ3M3Rya3R3OWoxSGl5MUU1dm5OeFFoQ0RrYzhDd3RxU2c?oc=5",
+   "published": "2026-12-15T20:10:10+00:00"
   },
   {
-   "title": "Expect tension between AI investment, restrictive Fed in 2027: Vanguard's Davis",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTmRGSDdfT3VTREVQVDJJSWctMmd5Rks2ZXF4UEF6bzBNT1VKUW0yMld4QXNudGlZejhDamNuV3p1ZTR1WWl6UTd1TTF1OHhVcVR6bl9mcWxzNWowc3FXSnpJenhRdkt6N2tXY3lQWDRBMERidWcxVklib3BBZjlROVNScHIyd0tlZ2g4ZzlwbEJWZ1VqUEFvQzdZQUtXZVd3MWM3dThjTndSUVV5YndxcWpSQnBRSGRSNkd3?oc=5",
-   "published": "2026-12-15T11:29:31+00:00"
+   "title": "Google AI Studio: Publish more, see your data, track usage",
+   "source": "Google for Developers Blog",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXVVNsSnJJQnk4YUpRaU5xU29uU3JETmlyNW52ejQ2MkNLb1V1eVdXSC1vSzduS3VzZi0yc1NRM21hcWN1ZlJ6X1Y4ajRCTm5WZGlfSm11VzNwVFRMOVBIakxYQ25qOTQ0ckluZ3RDU2M5YVdycWUyTw?oc=5",
+   "published": "2026-12-15T20:06:28+00:00"
+  },
+  {
+   "title": "Cotton Fading Lower on Tuesday",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRWVJoVFRCSi01cDV5QXlKREtWTWE3RDF4Y1JLbkw5NW5rVmRVcFJ6czV5YzNEM1JleDZKc1pHSmlLcmMtME1mRVpHUW1yRVd6UllBcDd6UGplbl9NTHVoeTRORFBEV0N5NlhXcWhR?oc=5",
+   "published": "2026-12-15T20:01:00+00:00"
+  },
+  {
+   "title": "Cattle Fading Lower on Tuesday",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wVFJDQnhlR0NwN3hWekxDOTAxT3otVzd0SE1sUVI2WlNob2hFcldhVXVFNm1uQlNOd3F3Zjh1cnpWcmE3OXoweUQ2MmFRekwwVEM2aTRicGh5cXA2UHFhSUxZeGIwM2pTbHpiaFlR?oc=5",
+   "published": "2026-12-15T20:01:00+00:00"
+  },
+  {
+   "title": "Corn Fading Lower on Tuesday\u2019s Midday",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40Tm9Ta1VEejVvd3N4X2lrWUhvTEZ6Z0FyVmFhOXE2b1BKR2xKZlVqcGFWZS1HTUxvcXZfRXd3ZWZFS1ZXVFVEemRNVmpianVfTThmQklZZ1JTcE5nZHZLVzhmeVk1bUNTTE5mZkE0emRKZG8?oc=5",
+   "published": "2026-12-15T20:01:00+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-15T12:00:34+00:00",
+  "run_at": "2026-12-15T20:16:50+00:00",
   "session": {
-   "date": "2026-12-14",
-   "bar": "final"
+   "date": "2026-12-15",
+   "bar": "provisional"
   },
   "sources": {
    "calendar:CPI": {
@@ -1619,12 +1619,12 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-15T11:42:31+00:00"
+    "as_of": "2026-12-15T20:15:22+00:00"
    },
    "fred:BAMLH0A0HYM2": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-11"
+    "as_of": "2026-12-14"
    },
    "fred:DGS3MO": {
     "ok": true,
@@ -1635,60 +1635,60 @@
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-15T11:53:43+00:00"
+    "as_of": "2026-12-15T20:12:52+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-15T11:27:25+00:00"
+    "as_of": "2026-12-15T20:09:41+00:00"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-15"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-15"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-15T12:00Z"
+    "as_of": "2026-12-15T20:16Z"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-15"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-15"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "prior_close",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-15"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-15"
    },
    "yahoo:^VXN": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-15"
    }
   },
   "degraded": [
