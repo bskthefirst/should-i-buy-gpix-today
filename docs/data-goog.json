@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-16T12:19:46+00:00",
+ "generated_at": "2026-12-16T20:10:40+00:00",
  "rules_version": 4,
  "ticker": "GOOG",
  "asset": {
   "kind": "stock",
   "name": "Alphabet",
   "ipo": null,
-  "sessions": 1001,
+  "sessions": 1003,
   "too_young": false,
   "validated": true,
   "evidence": "tsla_framework"
  },
  "verdict": {
-  "label": "Mild tailwind - fine day to buy",
-  "summary": "A validated single-stock condition is in your favor on GOOG today. Nothing dramatic - and single-stock risk still dwarfs entry timing. Weights come from the TSLA-validated single-stock framework, applied provisionally to GOOG.",
-  "tone": "ok",
-  "score": 1.0,
-  "score100": 56,
+  "label": "No edge either way",
+  "summary": "None of the scored GOOG conditions are present. Unlike the index funds, this page can't add \"any day is fine\": that logic was proven on diversified indexes, not single companies. Weights come from the TSLA-validated single-stock framework, applied provisionally to GOOG.",
+  "tone": "neutral",
+  "score": 0.0,
+  "score100": 50,
   "weights_max": 4.5
  },
  "meter": {
@@ -26,13 +26,13 @@
  "signals": [
   {
    "name": "Short-term pullback (reversal)",
-   "value": "5 down days",
-   "score": 1.0,
+   "value": "-5.9% in 5 sessions",
+   "score": 0.0,
    "weight": 2.0,
-   "lean": "good",
-   "note": "GOOG has closed down 5 straight sessions. Under the TSLA single-stock framework this earns +1.0 (provisional on GOOG): three down closes tended to bounce the next day on the calibrated name.",
+   "lean": "neutral",
+   "note": "No qualifying pullback. Scores after 3 straight down closes (+1.0) or a 12%+ five-session drop (+2.0) \u2014 thresholds from the TSLA validation (high-vol single name), applied here provisionally. The index's milder \u22123% band is not used.",
    "viz": {
-    "pos": 50.8,
+    "pos": 60.7,
     "labels": [
      "\u221215% in 5d",
      "flat"
@@ -49,13 +49,13 @@
   },
   {
    "name": "Realized volatility vs its past year",
-   "value": "44% ann. (p85)",
+   "value": "43% ann. (p81)",
    "score": 0.0,
    "weight": 1.5,
    "lean": "good",
    "note": "Realized volatility elevated vs GOOG's own past year. Only the top decile scores, but the direction of the evidence says turbulent tapes have been better entries.",
    "viz": {
-    "pos": 84.9,
+    "pos": 81.3,
     "labels": [
      "quiet year",
      "p90+ scores"
@@ -72,13 +72,13 @@
   },
   {
    "name": "Distance from 52-week high",
-   "value": "33.9%",
+   "value": "34.2%",
    "score": 0.0,
    "weight": 1.0,
    "lean": "neutral",
    "note": "A 20-35% drawdown - past the falling-knife band, short of deep value. 16 years of history show no reliable edge either way in this no-man's-land.",
    "viz": {
-    "pos": 67.8,
+    "pos": 68.4,
     "labels": [
      "at the high",
      "\u221250%"
@@ -112,7 +112,7 @@
   },
   {
    "name": "Market backdrop (VIX & fear)",
-   "value": "VIX 24.6 (p90), F&G 22",
+   "value": "VIX 23.4 (p85), F&G 23",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -128,28 +128,16 @@
   }
  ],
  "fund": {
-  "price": 263.04,
-  "as_of": "2026-12-14",
-  "bar": "final",
-  "day_change_pct": -0.66,
-  "sma50": 300.56,
-  "sma200": 332.39,
+  "price": 262.1808,
+  "as_of": "2026-12-16",
+  "bar": "provisional",
+  "day_change_pct": 1.26,
+  "sma50": 297.21,
+  "sma200": 331.95,
   "high52w": 399.04,
   "high_label": "52-week high",
-  "drawdown_pct": 34.1,
+  "drawdown_pct": 34.3,
   "series": [
-   {
-    "d": "2026-03-30",
-    "c": 273.14,
-    "t": "ok",
-    "s": 56
-   },
-   {
-    "d": "2026-03-31",
-    "c": 286.86,
-    "t": "caution",
-    "s": 41
-   },
    {
     "d": "2026-04-01",
     "c": 294.9,
@@ -1217,32 +1205,39 @@
     "c": 263.04,
     "t": "ok",
     "s": 56
+   },
+   {
+    "d": "2026-12-15",
+    "c": 258.92,
+    "t": "ok",
+    "s": 56
+   },
+   {
+    "d": "2026-12-16",
+    "c": 262.1808,
+    "t": "neutral",
+    "s": 50
    }
   ]
  },
  "flips": [
   {
-   "label": "Crash band",
-   "direction": 1,
-   "text": "GOOG 5-session return -7.4% - another -4.6% reaches the validated crash band (+6 pts)"
-  },
-  {
    "label": "Top-decile volatility",
    "direction": 1,
-   "text": "20-day realized vol above 49% annualized (now 44%) = top decile of its year (+9 pts)"
+   "text": "20-day realized vol above 49% annualized (now 43%) = top decile of its year (+9 pts)"
   }
  ],
  "report_card": {
   "horizon_days": 21,
   "start": "2023-10-27",
-  "end": "2026-12-14",
-  "days_total": 785,
+  "end": "2026-12-15",
+  "days_total": 786,
   "backfilled_days": 711,
   "fg_coverage_start": "2025-12-16",
   "baseline": {
-   "n": 764,
-   "avg_pct": 2.48,
-   "median_pct": 2.48
+   "n": 765,
+   "avg_pct": 2.46,
+   "median_pct": 2.47
   },
   "bands": [
    {
@@ -1255,9 +1250,9 @@
    {
     "tone": "ok",
     "label": "Mild tailwind (score 56\u201368)",
-    "n": 210,
-    "avg_pct": 0.99,
-    "median_pct": 1.21
+    "n": 211,
+    "avg_pct": 0.93,
+    "median_pct": 1.15
    },
    {
     "tone": "neutral",
@@ -1276,7 +1271,7 @@
   ]
  },
  "income": {
-  "ttm_yield_pct": 0.4106,
+  "ttm_yield_pct": 0.4119,
   "tbill_3mo": 4.39
  },
  "distributions": {
@@ -1340,13 +1335,13 @@
  },
  "underlying": {
   "symbol": "GOOG",
-  "price": 263.04,
-  "sma200": 332.39,
+  "price": 262.1808,
+  "sma200": 331.95,
   "above_200d": false
  },
  "vol": {
   "index": "20d realized",
-  "level": 44.2
+  "level": 42.8
  },
  "fomc": {
   "next": "2027-01-27",
@@ -1364,61 +1359,61 @@
  },
  "backtest": {
   "start": "2022-12-16",
-  "end": "2026-12-14",
+  "end": "2026-12-16",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 21000.0,
-  "dca_value": 32166.79,
-  "dca_return_pct": 53.18,
-  "dip_value": 32200.59,
-  "dip_return_pct": 53.34,
+  "dca_value": 32061.72,
+  "dca_return_pct": 52.67,
+  "dip_value": 32095.41,
+  "dip_return_pct": 52.84,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 161,
   "winner": "dip"
  },
  "headlines": [
   {
-   "title": "Deutsche Bank raises New York Times stock target on Google AI deal",
-   "source": "Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQemt2LTdNY3FITTZhZ3ZZdFY4c3VRM2FpTm51RVFicHFfbHhvd3NMZUxSNE9wNFgxM09FN0xCQ0lTWkJDQTJkRDQ2aC1JWVQ1QWs4TTRiRk1yRkEtRGZrUjhRbHZDczVpOWJQTWpXclVaWVFoNVZOYU9FcExVVXg1TjNPTDc1YUJsVTZWbjNnekFfNVUyX2lZbmpMVmNYNU8wRlp3anBkLUdseUwzbjdUcFNzdXVUTThnUFE5Wkl5R2pINUNaNmxF?oc=5",
-   "published": "2026-12-16T12:17:43+00:00"
+   "title": "Google updates healthcare and pharma ad policy: Here\u2019s what to know",
+   "source": "Medical Marketing and Media",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3oxd2cyeHpidUt6UlZVVDJNMGV3aEgwNlA0dTZDMjBXbHMwbmlmT1dmYXV2Mk1mTVlQN01oU0l6elhGVURqV3ladFVwWnczQXBMYmtMN1NRSTh0U0FwclhtVXNkd2hMdG5VWnRhaGJfdjFoNnBXTGM1a2FTMHVYblJiUGhrbFV4X3dKRXNEd0g0ZXpFeV9lN01iZU9CdlU?oc=5",
+   "published": "2026-12-16T20:05:50+00:00"
   },
   {
-   "title": "Why Google and Meta\u2019s Cloud Deals Set Up an Oracle Surge in 2027",
-   "source": "24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPLUVtUFFVQW5Jb0phdnNDN3MtTWE4QTY5RTFNS19GSzlQVTE5WHBPLWN2U0NNclNlTXlwR0xxQlNTYlBWVW1meGZDLWVJT1Y2dTBNV0U5UlRMbGxFaEtqVF9yUGgwWkNDV1VlUUZON2hNdGZaNUcyMlNpVDgzSWZGSWVLQkNxTVR4MkxqdGc5UlFMZU92UU5nTFlMOFJMV2J1RUV3aXNWWmJtYVk?oc=5",
-   "published": "2026-12-16T12:15:00+00:00"
+   "title": "Google Will Pay $1 Billion To Settle With FTC In Children\u2019s Privacy Suit",
+   "source": "Deadline",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWU1OZEZfSXB2UDhJbjRlR2J3bFk3OF9CMGM1cFcxX2ZlbzZmcW1wVmllMGlBcHByMkFxSXpJSTJkeWFnSVZKbTVxeThJeDd0S0xhSFhtSFVqMVZSVkF2Q3lUMDdTVlgtNzI4bkdQc0N5cF9VS1R3ZC1sWDhSQTFJVVBTSDBEc0ZDc3pIX1JZZUJoYnBwekQxTmpB?oc=5",
+   "published": "2026-12-16T20:02:00+00:00"
   },
   {
    "title": "Meet the new Gemini agent, built to stay steps ahead",
    "source": "blog.google",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
-   "published": "2026-12-16T12:12:48+00:00"
+   "published": "2026-12-16T20:00:52+00:00"
   },
   {
-   "title": "Google To Allow Users To Download Original Images & Meta Data On Google Shopping",
-   "source": "Search Engine Roundtable",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcUZwTjN5TU14U0s1UU45aUMzT0pyZ2Q2RFkwUG5ENVhOOUE3SkRmNnVyMlhpazNMN19JbmdFdHBBQ1RQbzRfdFJIUU4zcUtHQ3pKZjR5ZHdiMXdYb2tSM0p5UGRSdkNSRXZOczBEeFA0alNrSzBSajdOY0VEa3U1SlM0RzJ3RzQ?oc=5",
-   "published": "2026-12-16T12:11:00+00:00"
+   "title": "Google Ads Accounts Can Be Over-Optimized \u2013 4 Signs Efficiency Is Costing You Growth",
+   "source": "Search Engine Journal",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbDZRdUMtWnNOcGxUVGVHUTN6TlZmVlJpUnB2bXZYSFAwdnFfc282bnJyN0hTUnJ4emlySHd2MXVqZmdfS2pmVVA3OWRkVlVrOVRMQkVLbG9XMG1aWHZsTkZseXRhMm9RUFh4N3ktdENPeV93QnlmTEphSlNlTjRsTm9ocEt6RFNpaGNTTjBnaDNnREhfZlhnNVR4ZEowRlAyNmw4eVJsNThyQlJxdkxfWFgtSVJ3LVVvYmIyeGhzaTBkNk80?oc=5",
+   "published": "2026-12-16T20:00:37+00:00"
   },
   {
-   "title": "Google Analytics Search Console Generative AI Report Now Live",
-   "source": "Search Engine Roundtable",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNa3FlMVBrMlBiMEYzRU1XUXMwdUZXa0pTdmtxOHJyclFuVFUzWlhNX2RaRVU5QVo2UnhuaGxnX1BnUVFwWWM5MURLb292OWNaRFlKYm52S3d2STQzbkdJZHlQNWdYOGxIR2NuWmxNWHdFQUFJSFBGVmswNV9Iakcyb2w0QkdlNVJULTF2TXk5ZlM2bklsN2lEYzdDcFRPZw?oc=5",
-   "published": "2026-12-16T12:08:00+00:00"
+   "title": "Google to pay $1 billion, let schools opt out of AI in settlement with FTC - ABC News",
+   "source": "Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUkcyYXJ2bjhUam51bFVIZ3NYdzhyTWFsMTFFMmZxNzBYM3F1VDZsWkN3YlBCcFpteWhoNFZjNER0alU1eHQ4c3N4aFN4M3dOWW1sNG56enpoeTJzbDM2dGZaQ3ZLemtYblY1WVBKQndZU21jT1BHT3FvQWpUdVFreFNMNTFwUzhhbHk5RUowTVBjdWgzZGwzQWNR0gGfAUFVX3lxTE0tVEpRTFlBUHRCSzhMUnlEU1BDTFhiVWs1VnhkZkp3dVRWc3JJdHZ3dWZ5a2FiRXJyS3hfTmhWb2l6R2QxTUdIMGdxY3RzTVJZaGtWOU5UOS0ycnZnUU1iS0lJWUpLSUhYcHgtQy1iXzhPWVVMV1lEV2dIazJsbmhDczJKVDdxNVJIQnZ3ZHo2SjhOdVJnMzJMQnRUa3h6NA?oc=5",
+   "published": "2026-12-16T19:58:55+00:00"
   },
   {
-   "title": "NBC 6. . You\u2019re watching the NBC6 South Florida News YouTube channel. The latest news and weather from the South Florida area.",
-   "source": "Facebook",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdUEyNjNlUlpQQmVBYXE1VWNSWEJEbUxtZFpxS2JuNGNDQVhaelpFaktjNFJWRFVZWENSRTd6dEdzZm1vSnZKOWtQOGFDUVBBZ19UWHdjN3hKc1FpTXlTWFNUdm05MGF2LWlYRDhmamV5YXRmeTFEekpObEVQMWxDOGIzcGM5TVhqRFRWR3Zzby1vZGpYVmYyM0tYZ0pCcDY0?oc=5",
-   "published": "2026-12-16T12:00:13+00:00"
+   "title": "Google debuts Titanium, a restricted-access AI model for cyber defense",
+   "source": "CyberScoop",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ2RWVVNNZDc3QkFjaWk3NTZGZXJ6a0xwMjE1Q3hXUjFGekF1T3h1U29aN0gtU1JxT0k4XzV1WWNzX3Rfa1E1Qm5fZUxoN1F5UXV4UmMxTmRBTHpSRnA5X0wzWGNSTUZsc3NDaWNBZjZhZDUwTmVIUzhqTU44MWVWTlhvXzJwYXVWRF9HNUo3OA?oc=5",
+   "published": "2026-12-16T19:54:29+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-16T12:19:46+00:00",
+  "run_at": "2026-12-16T20:10:40+00:00",
   "session": {
-   "date": "2026-12-14",
-   "bar": "final"
+   "date": "2026-12-16",
+   "bar": "provisional"
   },
   "sources": {
    "calendar:CPI": {
@@ -1434,7 +1429,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-16T12:01:31+00:00"
+    "as_of": "2026-12-16T20:05:27+00:00"
    },
    "earnings:GOOG": {
     "ok": true,
@@ -1465,7 +1460,7 @@
    "fred:BAMLH0A0HYM2": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-14"
+    "as_of": "2026-12-15"
    },
    "fred:DGS3MO": {
     "ok": true,
@@ -1476,108 +1471,108 @@
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-16T12:17:43+00:00"
+    "as_of": "2026-12-16T20:05:50+00:00"
    },
    "news:GPIQ": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-16T12:13:31+00:00"
+    "as_of": "2026-12-16T19:58:00+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-16T11:18:51+00:00"
+    "as_of": "2026-12-16T19:58:18+00:00"
    },
    "news:NVDA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-16T12:08:59+00:00"
+    "as_of": "2026-12-16T19:46:52+00:00"
    },
    "news:SPCX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-16T12:07:48+00:00"
+    "as_of": "2026-12-16T20:07:05+00:00"
    },
    "news:TSLA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-16T11:53:21+00:00"
+    "as_of": "2026-12-16T19:46:43+00:00"
    },
    "yahoo:GOOG": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-16"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-16"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-16"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-16T12:19Z"
+    "as_of": "2026-12-16T20:10Z"
    },
    "yahoo:NVDA": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-16"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-16"
    },
    "yahoo:SPCX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-16"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-16"
    },
    "yahoo:TSLA": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-16"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "prior_close",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-16"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-16"
    },
    "yahoo:^VXN": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-16"
    }
   },
   "degraded": [

@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-16T12:19:35+00:00",
+ "generated_at": "2026-12-16T20:10:30+00:00",
  "rules_version": 4,
  "ticker": "TSLA",
  "asset": {
   "kind": "stock",
   "name": "Tesla",
   "ipo": null,
-  "sessions": 1001,
+  "sessions": 1003,
   "too_young": false,
   "validated": true,
   "evidence": "own"
@@ -32,7 +32,7 @@
    "lean": "neutral",
    "note": "No qualifying pullback. This check pays after 3 straight down closes (+1.0) or a 12%+ five-session drop (+2.0). The thresholds are TSLA-specific: at roughly 3x index volatility, the index's -3% band would fire a third of all days and tested as noise here.",
    "viz": {
-    "pos": 89.9,
+    "pos": 100.0,
     "labels": [
      "\u221215% in 5d",
      "flat"
@@ -49,13 +49,13 @@
   },
   {
    "name": "Realized volatility vs its past year",
-   "value": "73% ann. (p96)",
+   "value": "73% ann. (p94)",
    "score": 1.5,
    "weight": 1.5,
    "lean": "good",
    "note": "TSLA's realized volatility is in the top decile of its own past year. In validation, these days averaged +0.35pt next-day excess (t=1.7) and +15.5pt over the next quarter, positive in every era - chaos has been the single-name buyer's friend. Weight 1.5.",
    "viz": {
-    "pos": 95.6,
+    "pos": 94.0,
     "labels": [
      "quiet year",
      "p90+ scores"
@@ -72,13 +72,13 @@
   },
   {
    "name": "Distance from 52-week high",
-   "value": "26.0%",
+   "value": "25.0%",
    "score": 0.0,
    "weight": 1.0,
    "lean": "neutral",
    "note": "A 20-35% drawdown - past the falling-knife band, short of deep value. 16 years of history show no reliable edge either way in this no-man's-land.",
    "viz": {
-    "pos": 52.0,
+    "pos": 50.0,
     "labels": [
      "at the high",
      "\u221250%"
@@ -112,7 +112,7 @@
   },
   {
    "name": "Market backdrop (VIX & fear)",
-   "value": "VIX 24.6 (p90), F&G 22",
+   "value": "VIX 23.4 (p85), F&G 23",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -128,28 +128,16 @@
   }
  ],
  "fund": {
-  "price": 362.57,
-  "as_of": "2026-12-14",
-  "bar": "final",
-  "day_change_pct": 3.84,
-  "sma50": 381.87,
-  "sma200": 379.61,
+  "price": 367.45,
+  "as_of": "2026-12-16",
+  "bar": "provisional",
+  "day_change_pct": 0.35,
+  "sma50": 381.35,
+  "sma200": 379.3,
   "high52w": 489.88,
   "high_label": "52-week high",
-  "drawdown_pct": 26.0,
+  "drawdown_pct": 25.0,
   "series": [
-   {
-    "d": "2026-03-30",
-    "c": 355.28,
-    "t": "ok",
-    "s": 56
-   },
-   {
-    "d": "2026-03-31",
-    "c": 371.75,
-    "t": "neutral",
-    "s": 50
-   },
    {
     "d": "2026-04-01",
     "c": 381.26,
@@ -1217,6 +1205,18 @@
     "c": 362.57,
     "t": "ok",
     "s": 59
+   },
+   {
+    "d": "2026-12-15",
+    "c": 366.18,
+    "t": "ok",
+    "s": 59
+   },
+   {
+    "d": "2026-12-16",
+    "c": 367.45,
+    "t": "ok",
+    "s": 59
    }
   ]
  },
@@ -1224,14 +1224,14 @@
  "report_card": {
   "horizon_days": 21,
   "start": "2023-10-27",
-  "end": "2026-12-14",
-  "days_total": 785,
+  "end": "2026-12-15",
+  "days_total": 786,
   "backfilled_days": 707,
   "fg_coverage_start": "2025-12-16",
   "baseline": {
-   "n": 764,
-   "avg_pct": 2.71,
-   "median_pct": 0.97
+   "n": 765,
+   "avg_pct": 2.7,
+   "median_pct": 0.95
   },
   "bands": [
    {
@@ -1251,9 +1251,9 @@
    {
     "tone": "neutral",
     "label": "No edge either way (score ~50)",
-    "n": 399,
-    "avg_pct": 2.53,
-    "median_pct": 1.0
+    "n": 400,
+    "avg_pct": 2.5,
+    "median_pct": 0.96
    },
    {
     "tone": "caution",
@@ -1271,13 +1271,13 @@
  "distributions": null,
  "underlying": {
   "symbol": "TSLA",
-  "price": 362.57,
-  "sma200": 379.61,
+  "price": 367.45,
+  "sma200": 379.3,
   "above_200d": false
  },
  "vol": {
   "index": "20d realized",
-  "level": 73.1
+  "level": 72.8
  },
  "fomc": {
   "next": "2027-01-27",
@@ -1295,61 +1295,61 @@
  },
  "backtest": {
   "start": "2022-12-16",
-  "end": "2026-12-14",
+  "end": "2026-12-16",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 21000.0,
-  "dca_value": 29025.78,
-  "dca_return_pct": 38.22,
-  "dip_value": 29051.33,
-  "dip_return_pct": 38.34,
+  "dca_value": 29416.45,
+  "dca_return_pct": 40.08,
+  "dip_value": 29442.34,
+  "dip_return_pct": 40.2,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 203,
   "winner": "dip"
  },
  "headlines": [
   {
-   "title": "Musk Said EU and China FSD Approval Could Come \u201cThis Month.\u201d Europe Voted Yes. Is China Next?",
+   "title": "Tesla (NASDAQ:TSLA) Stock in Focus as EU Backs Full Self-Driving: Can It Revive EV Sales Across Europe?",
+   "source": "Stocks Down Under",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94SXh5YlVMLU5LZmwtay15STRGUmhxeFpkTkdrWVpGQVpHSkdJSE42MGVEU2tuczJZWS11RnQtNlJfVVI2S2VOQzQ5WGV3aEtnZlF6V0xENVdLNXVXand5SEJvaFUxNXBYd2ZDY09oVEU4Yk5iaVZpTDRlcw?oc=5",
+   "published": "2026-12-16T19:46:43+00:00"
+  },
+  {
+   "title": "Tesla gets approval for cars to go hands-free in Europe, a big win as it tries to revive sales there",
+   "source": "yoursun.com",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcjdsUFZLOHdLVklYbncyWkJTeWVPbmo2WDY4a1BmdFpJS25PUkF1S056ZVNpQzlNQkRUZjB4R191bjVhRy1XbzhXOC05RncyVWp5eGt1Z1RPZ3Y1cjdsUkxrXzhnUGowRHozc2diOW9lcXJsRm5zNXd0VklCdlVtcTZzSkg2RVVackM5MXRScmNIS0pqUkJGclNSVXJFcE8zWG1DbENyRFJLTnNrMlZraUtSWGQtNVdBUUIxY2YtLTFVNmgydWVYREZKMVdLMXRqMDR6Zk9xQWlLZ1V5cU0tRTFRY1lBU2NvcFE?oc=5",
+   "published": "2026-12-16T19:39:00+00:00"
+  },
+  {
+   "title": "Musk Says FSD Is \u201cProbably Approved in the UK\u201d by Early March. Tesla\u2019s Software Revenue Could Get a New Market",
    "source": "TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNWtkcVVyZk1xdnlKaXhUQlFvZTVjN1phNVVFVl83dEhFMnRDNGNsQzc0M3J4Mm5LZmVhYTgzRFF3amZzZEJZZnJQR2Fkbi1YZTBYeWNfb3RQb3hZQ3luR21SbkhBLUNpUVNqdmpjcnp6NEFHc25qSHpNMkFoUGxHMjRwaWNHeHlqdjRhNy0wQ0lGbVhlaTJkNDRfakdEZE43OHdqamIySE1VWC1KSl83NHhJR1hBUQ?oc=5",
-   "published": "2026-12-16T11:53:21+00:00"
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSHc4RzNtcXAtcHNCaG9PSGVXalFnb1VROWtYYUFaZFdDcUtvM21jUU12TlF5T0tFaW0tOEk4LTF5cXlmalVFcTF1djZxck5QWnQtLS1PaDVkVFNhb2RVdTJud0hyS3hsVDA5bG9KMEREVHN1SnVuc0R6cFVQaXFSTGtjM2Jkc3dGM2tOYkNpSkNjX0c4MzZBdVRHc0tycGNsbUVNaVJLSzBNc2tTemx0enhrVFBWbzdOSVBFYzc2SGlsV3FLRW82VTlRa3BsZTI3WkFjdUdxbFdzZE9iV3c?oc=5",
+   "published": "2026-12-16T18:56:15+00:00"
   },
   {
-   "title": "Elon Musk responds to viral video of a group of cyclists circling Cybercab with \u2018get bored\u2019 message; as t",
-   "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPUERfalZwSUV6eGZ6b0k5b3RXQ0kwanViTXpJUWlyRDEyaG1aUVprU1A3dzd4X1BqUGhtRXNiWllSLXpGclQ3OTMtWTZidzNjekMwMy1hOWpPcUpRYzJIa0lnQXdrZVlST0xfOHQ0dDRLcFJmYy0yeE1YTnlla2U2Sml2bnRNRXpLMkxaaVlHSGdZYk1aYlNaT1FPMWRudFFMUldYRFp5Y1lMOGxOczEzd1Z2cmpHUHc0QWs0UUVxcFV5Q041U2hQcTVKUUx1dFV2eXM0T2ZYTlBtcGlqSC1QWTd2c3BTeHZEX1hhZXlSM2ZjT2pQcTRnLXlleHlNYTdFcUdrOGcxQVRQRTlpaEZQcmVfNXZRUDVxWXR3eThuSmNpNXRjeW1BX0pjUXJkaWVLbTVBanZn0gG7AkFVX3lxTFAxUmotX0hhaTlPdEdnYzN4aFRYelJ4MUYtTHkxTWZRdS0yMnppM1dSMng3dzViYlhBSmVpNFpCUTdJTXZiRDF4QUxRR1VWZEFHTXNfMkhFZnBYTjR2N0xFdmxwTEp4bnhRUnFPTWozQXBUTVdhNlJiM2p6S0p3NlJ5RmdwQlB3Z1VVSjRMWlJGUDM1SllOM0JYU1g2VExtSVg5ME5nUzlrWDRjUkFldGxWcGt2OTJWbnNRVWYybDlkeXo5QWpQRWc5eGtXZWd1TVhNdk5nTGx0MFFVLUZoZWpRX2E5Qkc1MDk2d0d0YlVZdkZNc29zcTZQTVFoMERyTGRIREVBWmprQkVaODlKNlhrN3NmMEhTTHhFWWZmMGRiMGZsbWYtWmNRME5ZOF9WQ1hqMUFFN29QYzhaYw?oc=5",
-   "published": "2026-12-16T11:26:00+00:00"
+   "title": "Tesla Applies For California Robotaxi Permit. The EV Giant Will Have To Do This.",
+   "source": "Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb3laODdKNWJPeDk4ellRcm56c3MyWFhGZWdhQmNHenVmNFkyaFQ3Z3Bvc3NmanFjdlRoMlVsZm82cFc3NFhhOXgwaFlLM2xINWdfcTNfYWZwVGZYTWNDQ1ZjVUdRZVoyYWtXaUpWUjJPX3lwOHhKRmowUXJXZVdGTU9iUFZSOGt3WUhQX3poRW15Z0pPTkFmZ3A3QkV5X0NUc29vLVRZM3NYbXc2eEExTA?oc=5",
+   "published": "2026-12-16T18:49:00+00:00"
   },
   {
-   "title": "Tesla's next big bet after SpaceX is self-driving software for the cars already in customers' driveways",
-   "source": "Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPV2dNTFFwemRtaHFkNkx0a0ZJNW1LcV85OG13c1FzZlM4R2ZjSE9jTWtqakVQREpqX3llNVRPS0U4OEYxdlloLTg1aTIzQWJmZHVuN3BGSS1SZjVib3BvVW8wN2wzRm1fTFRYNGVsTThWV0JQbXp2WHRLaVF0dmU4dUxwWExKX092Y3EwNERYMV9WZlUxdUk5OVJEY2NCZTMxV0xLd3dLMkN1VVNGTTUxYQ?oc=5",
-   "published": "2026-12-16T10:50:00+00:00"
+   "title": "Elon Musk Once Laughed At BYD. Now It Could Outsell Tesla 2-To-1 This Quarter",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZ0l3UkwzNWtHZEhkejc0QUhJSTVDODc4TU42bnBhNGJFdi1HNjd3enRVdG13SzZTd2FuakdzUUR2U1IwMHpwdi0zQm40WVM1dDBKUEhEU1lka2VJNVJIckxMb2Itc0RZNTBOc19kU2lSUVVvU2NnLXBFVkJIam1RYjdZUzhEcWZvMjE0S1dyYkcwZmw4LUE?oc=5",
+   "published": "2026-12-16T18:35:50+00:00"
   },
   {
-   "title": "Tesla Jumps as EU States Approve Its Assisted Driving System, Formerly FSD. \u201cThe Software Is Ready to Go\u201d",
-   "source": "TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOUUM2eXJtYlZkYWFUVDl5el9CajNGb3ZTWkVON1Q3YnRBc1BweXZyc2VGUklHU3E4T3RRT0w0RUJncHpDRXJucmtmQ3VKN3AwTDVla3NGeE11VTczYXdWOVJ0TmZMMkUtM1czZHpyOUc1WWVaRnNxR1Z3ZmJpbkJ0YklwYVF6ZHdTT2VCNGNobVY4Uzh3Sy02dXljNVJ0bHR3cG9ET1JNWHItZm80dzI5UzcwRXlqV2x0d2FNczFCeTR6OFdPV0ZvZlJQWlJhcWJkTGN0UUlwc0ZNeVJfWnhKNVQ5U094TUlqUW5KTGZucXpFTTBQc3JsZTFOYmQ?oc=5",
-   "published": "2026-12-16T10:46:43+00:00"
-  },
-  {
-   "title": "Lithium: Elon Musk and Tesla need it, Argentina has it",
-   "source": "RTE.ie",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNVZQY0s3eE1fSDlxQl9CM1c4TWROVlktMG1yZTJnMWlQWC1od1d1X2k3dEhrdThPWWxsZlhtTjhRRkYyMXUwejljMVlyZzdkOVJFN3dXanJSRWYzc0xsbndyRVh2c1hvenJFam5nLUFZdjFCcUNtYldGZS1RdlAyaFlYUGZ6LVp0d2hN?oc=5",
-   "published": "2026-12-16T10:09:25+00:00"
-  },
-  {
-   "title": "Tesla: Shares Rise on EU Approval of Autonomous Driving Software",
-   "source": "Morningstar",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNkNHNjhXV3FPSExBdy1yRnVDVDZMZjhGMG04N3N0a19oMndGM010bWlOVXBqa2ZQdk1jVnAwRC1mRk9WbzRkQlhjYktycU42aVpHZmFxRVhZZnk2WGl6MmE1cWx4WGgzOWp3T3V5NFQ1QnAxeG1CVFRmYTllTWMxcWpFNzBVNXg0MzJmT0J4N0tjSDl4emc4ZFFhTER4RWxwMWNF?oc=5",
-   "published": "2026-12-16T10:02:42+00:00"
+   "title": "Tesla Files for California DMV Permit to Put Self-Driving Robotaxis on Public Roads Without Safety Drivers",
+   "source": "TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM0ZhZndMTzhKRnRrc19fTWNXN3FjN3k0bGMwRG04WnpDaFdQMVVUdFk5cFFiT2VjVmNJcmVMRjkybnJnUTN4ZUM2dTdlOEM0MjZuandDaVVWNWUxRktkbEY4a3ZISjFGbF9XdjhBa2dtTGc3N0Y4RjZWTFM3cGZiVDN4T1l6RzVZZkhpbU1aTEZNWmczWEpLal9kZTVNVFRieDVYOEI4ektCeDlRdlh5bzg4aDVEU0V2RUxtRVlrWk1OdWl6eGlRWmIxWnM3WUZxTnc?oc=5",
+   "published": "2026-12-16T18:13:22+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-16T12:19:36+00:00",
+  "run_at": "2026-12-16T20:10:31+00:00",
   "session": {
-   "date": "2026-12-14",
-   "bar": "final"
+   "date": "2026-12-16",
+   "bar": "provisional"
   },
   "sources": {
    "calendar:CPI": {
@@ -1365,7 +1365,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-16T12:01:31+00:00"
+    "as_of": "2026-12-16T20:05:27+00:00"
    },
    "earnings:TSLA": {
     "ok": true,
@@ -1377,7 +1377,7 @@
    "fred:BAMLH0A0HYM2": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-14"
+    "as_of": "2026-12-15"
    },
    "fred:DGS3MO": {
     "ok": true,
@@ -1388,72 +1388,72 @@
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-16T12:13:31+00:00"
+    "as_of": "2026-12-16T19:58:00+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-16T11:18:51+00:00"
+    "as_of": "2026-12-16T19:58:18+00:00"
    },
    "news:TSLA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-16T11:53:21+00:00"
+    "as_of": "2026-12-16T19:46:43+00:00"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-16"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-16"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-16T12:19Z"
+    "as_of": "2026-12-16T20:10Z"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-16"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-16"
    },
    "yahoo:TSLA": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-16"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "prior_close",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-16"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-16"
    },
    "yahoo:^VXN": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-14"
+    "bar": "provisional",
+    "as_of": "2026-12-16"
    }
   },
   "degraded": [
