@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-16T21:25:33+00:00",
+ "generated_at": "2026-12-17T12:00:29+00:00",
  "rules_version": 4,
  "ticker": "GPIX",
  "verdict": {
   "label": "Better-than-usual entry",
   "summary": "Heavily-weighted rare conditions aligned today - the kind of setup that has historically rewarded buyers. If you have cash earmarked for GPIX, this is a sensible day to deploy it.",
   "tone": "good",
-  "score": 7.0,
-  "score100": 94,
+  "score": 4.5,
+  "score100": 78,
   "weights_max": 8.0
  },
  "meter": {
@@ -17,13 +17,13 @@
  "signals": [
   {
    "name": "VIX vs its own past year",
-   "value": "25.4 (p91)",
-   "score": 1.5,
+   "value": "23.8 (p86)",
+   "score": 0.0,
    "weight": 1.5,
    "lean": "good",
-   "note": "S&P 500 volatility in the top decile of its past year - the one vol band two independent backtests found reliably positive (about +1pt over the next month, so it carries a 1.5 weight).",
+   "note": "S&P 500 volatility elevated vs the past year - option premiums are rich, so the call-selling engine is well paid. Only the top decile scores, but the read is good.",
    "viz": {
-    "pos": 91.3,
+    "pos": 86.2,
     "labels": [
      "calm year",
      "p90+ scores"
@@ -40,13 +40,13 @@
   },
   {
    "name": "VIX term structure (1mo/3mo)",
-   "value": "1.04",
-   "score": 1.0,
+   "value": "0.97",
+   "score": 0.0,
    "weight": 1.0,
    "lean": "good",
-   "note": "VIX curve inverted - genuine panic. The backtest evidence on this band is mixed, but it fires rarely and coincides with real panics, so it keeps a modest 1.0 weight.",
+   "note": "VIX curve flattening - near-term stress building toward the inversions that mark genuine panics. Reads good for a contrarian buyer; points only come at full inversion (1.00+).",
    "viz": {
-    "pos": 84.4,
+    "pos": 67.5,
     "labels": [
      "0.70 calm",
      "1.10 panic"
@@ -63,13 +63,13 @@
   },
   {
    "name": "Are call-sellers overpaid?",
-   "value": "-2.4 pts",
+   "value": "-4.0 pts",
    "score": 0,
    "weight": 0,
    "lean": "bad",
    "note": "Realized S&P 500 swings exceed what options are pricing - call selling underpaid in this tape. A read only: the scored versions of this gap era-flipped in the audits.",
    "viz": {
-    "pos": 13.7,
+    "pos": 0.1,
     "labels": [
      "underpaid \u22124",
      "overpaid +8"
@@ -222,7 +222,7 @@
   },
   {
    "name": "Event calendar",
-   "value": "FOMC in 42d",
+   "value": "FOMC in 41d",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -1317,11 +1317,21 @@
     "d": "2026-12-16",
     "c": 50.53,
     "t": "good",
-    "s": 94
+    "s": 78
    }
   ]
  },
  "flips": [
+  {
+   "label": "VIX curve inversion",
+   "direction": 1,
+   "text": "VIX/VIX3M ratio at 1.00 (now 0.97) = inverted vol curve, genuine panic (+6 pts)"
+  },
+  {
+   "label": "Top-decile premiums",
+   "direction": 1,
+   "text": "VIX above 24.9 (now 23.8) = top decile of its past year (+9 pts)"
+  },
   {
    "label": "Extreme credit stress",
    "direction": 1,
@@ -1334,7 +1344,7 @@
   "end": "2026-12-16",
   "days_total": 787,
   "backfilled_days": 706,
-  "fg_coverage_start": "2025-12-16",
+  "fg_coverage_start": "2025-12-17",
   "baseline": {
    "n": 766,
    "avg_pct": 1.4,
@@ -1369,8 +1379,8 @@
   "tbill_3mo": 4.39
  },
  "fx": {
-  "usd_krw": 1355.04,
-  "as_of": "2026-12-16T21:25Z"
+  "usd_krw": 1346.48,
+  "as_of": "2026-12-17T12:00Z"
  },
  "distributions": {
   "history": [
@@ -1499,11 +1509,11 @@
  },
  "vol": {
   "index": "VIX",
-  "level": 25.4
+  "level": 23.77
  },
  "fomc": {
   "next": "2027-01-27",
-  "days_until": 42,
+  "days_until": 41,
   "imminent": false
  },
  "cpi": {
@@ -1526,44 +1536,44 @@
  },
  "headlines": [
   {
-   "title": "The Fed\u2019s Biggest Dove Makes Her Case: This Is Not a Healthy Economy",
-   "source": "Barron's",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSERBbWJuM1Y3OGsxSVh1UGNlcE45SktHY2xqRnFsT2gxSWlMejMyN3RibFRJQ1huNXNWYmZ0aG1YUFY4LWxMM0pTdUJMbUNzaG1zOVhCNU9sNE5UMl95MXdvWGpLZTJGZlFnVUoyNC1CTndpWW8xQlktc21rdUptaHBpMlFyOV93cGlIbU5n?oc=5",
-   "published": "2026-12-16T20:46:00+00:00"
+   "title": "Low-Income Americans Are Tapping Home Equity Faster Than The Wealthy",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcFR4Z3lUaVNxWVgtdGhQcTFaYjVjVXN4YUR1QlVaYlhWS1ZFakRoYmxnZ1d6MERBakdyNHdlRTYxdjQ3R3FpdUpaMml5OUFzbkE2UGd0WUpQeERjZUpuU1NpUHVaNWtQYmFvMmhSZ1hDaVl5QjRTZkFzX0ZlWS1PMGROWHRUdG5YSWFoUU13VG9PeEhEVm0wM3J0NkduZGhGN2FBZWgyRUJuMWFPbURuQnlVbDFBZXFZcEE?oc=5",
+   "published": "2026-12-17T11:30:00+00:00"
   },
   {
-   "title": "Dollar tops 162 yen, hits 21-month high on Fed rate outlook - Honolulu Star-Advertiser",
-   "source": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZ1VIMlZvNEtFYmVEUHU2Q25SbnJRb0ZiYVJhbGJxSS1Bd3ZyRHpfdnBSNnJoMEFMZ0FsVWJldDVNZi1XM3lZbXNZbWRLYkp0THVpVkVldXFqeEFheE0xU0FoWWFBU1l1aU5tT3JSX2h5TmllTUhLTlFZc3EwTnNkMlpGX3o5UUpOdjYtMjFzaFpKd0hJcVEyREdiVDBORm9XRi1fSVY3THVEOGU2WTdmLW02QmhyQQ?oc=5",
-   "published": "2026-12-16T20:41:58+00:00"
+   "title": "Fed Rate Hike Leaves Inflation and Interest Rate Questions Unresolved",
+   "source": "LinkedIn",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTDU3WW9qcnpTS3lqMThnTmNHTW45ajlSWnBGYUFTTEdtM2xscjVFdnh5Ty1IcWQ4c004R2FraElDWFk1M0xPNTFfc1JtNU1xZ09EZU45WFVWRUpEeFVVZWVCd1JZQzN2LXJOUVpVb245dTVUcDFyUXZRRkdQdmhTcVNKY01BdkhmWGlpdEJrY0NVV2c3Z2wwMEVDa1RRUQ?oc=5",
+   "published": "2026-12-17T11:00:59+00:00"
   },
   {
-   "title": "ODU report: Virginia\u2019s economic growth expected to slow in 2026 as inflation, interest rates set to rise early 2027",
-   "source": "13newsnow.com",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPT0lwRE8wd1VHNjZtcjAxOHMtX3NZVDBWMmV4MS1VbnJXYXRUQWwwUnFzQXZUYk5xWmFUX0FBOGM2NDJ5VS1hOWxVV3NhTHdmU0NpYjhiaDJINDVqREV4SGVzM1U2M0w0Zm5fS2RrQ2dVdEhBN01kTW9yNXA3cDBxbG5YVW9KNElSRmtxYXF1ZEE5Zzdaa3dFRHhrQjUybV95YlNOVzlKREhDWE1PMEE2SlJfZjZRWW5QdlZzbEg4NUk2ZlZUbENNZkF1VG5xbTJrZko0dDZlRmNqNVFEb2VnVVRac1VjYWR3ejBmcGV4OEVIbGJqWm4wSHlSOFFpZW9WRDV5SjlfSk5zTG9jdXBIM2IyMXRyR2hLOGc?oc=5",
-   "published": "2026-12-16T20:29:00+00:00"
+   "title": "When Will the AI Stock Sell-Off End? Morgan Stanley, Bank of America and UBS Reveal Their Official Timelines",
+   "source": "eu.36kr.com",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zVThlc2dzWC1DT2JKbm1yeEE3Y3UzTVRuZFRuMU1DdV9LYUwyWWFEaXNXdG9tZ0VHak9JbWl0blMwczNwbURjbm5pOHBOTEJmcU1r?oc=5",
+   "published": "2026-12-17T10:33:19+00:00"
   },
   {
-   "title": "Lower gasoline prices curb US retail sales, but consumer spending remains resilient",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUV1UlhjSkVJem13WHpjY0JNY1VhR2RqaUw3RmNYT1lwVDRrSlpSaDNCV3k4c1ZwUVo4elhxaUN3eHh0azdDZnh4dFBicGY5Y0RlU3Jua1dVRl9xLTgwWXNBazBWUzBBWGZqWFk3ejVBMHB6am9BcWJwYXVHY29GS0lJVmNJZ3FEcVhCSjQyZjJCdw?oc=5",
-   "published": "2026-12-16T20:22:45+00:00"
+   "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlR3TUNwdVh5RFlObGJRM296UXZNbDNwV0N0UkRSZzRyNDl1azVEb3BRcVVzSlJqcVF3YldzWG1iM2tWazM5Nll5RF9aTjMyVWozWG5RREN1WHQ4eHZ3RU5RbkxIbTNGejJFbWFDRXB1Z1hIV0stTF9ISGVIcnlWV2JkckJJcDcyUk55SVV2N3FhLWV1WFVMLTFlRUxTOFVfSFlfR0JVdFNUa1JHXzc0dFB0eVRfaEV4VVN1RA?oc=5",
+   "published": "2026-12-17T10:30:00+00:00"
   },
   {
-   "title": "Trump touts $625B in G20 commitments; former WH advisor doubts all will materialize",
-   "source": "KATU",
-   "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxNMjhwR2laaTlYT2w5SXRfXzhnV3h6OEh1LTA3U1FkVXgxRHFucnpOZmRGczloNXkxMUxjODJ0V0dWMWx5NFFZdkhNQ3hwS2VCcExSb1lPTXBDUFpPMVpWREplc3ZXRXRzLUp0N2ZqNmNlb1ZYSENVdktPWjFJdUhGTFhJYlg5QnIxVVhWZVRxRXpYekdhaGlYVnd1VFlJSzFlR3Rza3l2Wlp1OE1WWDNfYlpEVlNhNUZ3c20wanlpbFlKcEJ2bzJkYU5rb215MUdiUkFWVkpLZXp0Sl9QYjJTRUxJZWZCRk45em5MVjdvWUstXzBnVDEtNURlMkRGMl83dDJ1UGViamlua011eFpjanpRVHRFaHZETF9ka2UwYkRDbk51X0ZfZDJjV1JtbmNIazFHMXloX0FrTlVoV1p6ZGFXU3FpandQX19hTVdDdUNwTG41aGN1MGVBNW16ajF5bi0zTnJyc2FIWjdwb1o3Q0VHLXhpS2VrY0hBTzlTUkZwMjdmZVE?oc=5",
-   "published": "2026-12-16T20:22:38+00:00"
+   "title": "Schroder\u2019s Rees: Why markets are overlooking \u2018alarming\u2019 US inflation",
+   "source": "Portfolio Adviser",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYnhLbTB5dXZZMVZRYWpKLVVnQVZ2TVNtaWdFQTYyZDlHeWJCN29tX21KcE1yemVMemRBYnFsSzRNb3EyY3FhTjFXcDA5RDc0MG9yZHpIUzBzOEhQeUdfN2lDYUducTBQM1UxRk51UTJzRVhfR1JfWXA3a05HWUh4dHFRSmRuUjlrSlNFY2lLMHQ2WDB6bElWdTFsdw?oc=5",
+   "published": "2026-12-17T10:14:28+00:00"
   },
   {
-   "title": "Bessent Says Fed Looking Backwards, Signals It\u2019s Hitting Stocks",
-   "source": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQV1hLWWVfVk5lV3dwczBHdmIwd2t5aGtWTUxWLWNJX1lkVUFwNG1wNmtkRzcxQk05OU9UN056eFprTzVJbkZLTXNXTzdFd3p2dXVTZ0tIN2dDMmZYSXlPdDdZUk1lY2J3LV9FTjRDbUh3OGRaWEJlWWdqX0JhcE5FNmJnemdwcXVzUGNfXy0tc2lYQXh4T1R3R2w2d2Y4eV9YSHhrcTljN1JZUTZGMV9SVVJRYw?oc=5",
-   "published": "2026-12-16T20:16:47+00:00"
+   "title": "The Stock Market Has Done This Only 14 Times in the Last 50 Years, and History Is Clear About What Comes Next in 2027",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS3hYWjlkdGx3WExOcW9DbmUybmtleC01eEFTbDRPUVkwYlJGa28yTVc1ZkpGT3k4cTRpMTZXaHlJU2VRVTNoZ2FxMFZweExPZEc4YUkxUTZiWnplcUJEVW14YXkxVWJ4bFI0OXlEX3pHUnVtb2VjMGRiWUJGOVNicEY2REhyTjJmVmw1Mi15dU1NS0dsdGgxVjRsVno2cFdtdk1Penp0Um9XWi11UFR0NEtyZFdvZzFoc1NMYmRB?oc=5",
+   "published": "2026-12-17T10:13:00+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-16T21:25:33+00:00",
+  "run_at": "2026-12-17T12:00:29+00:00",
   "session": {
    "date": "2026-12-16",
    "bar": "final"
@@ -1582,7 +1592,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-16T21:12:16+00:00"
+    "as_of": "2026-12-17T11:43:16+00:00"
    },
    "fred:BAMLH0A0HYM2": {
     "ok": true,
@@ -1598,7 +1608,7 @@
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-16T20:46:00+00:00"
+    "as_of": "2026-12-17T11:30:00+00:00"
    },
    "yahoo:GPIX": {
     "ok": true,
@@ -1609,7 +1619,7 @@
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-16T21:25Z"
+    "as_of": "2026-12-17T12:00Z"
    },
    "yahoo:SPY": {
     "ok": true,
@@ -1621,7 +1631,7 @@
     "ok": true,
     "core": true,
     "bar": "prior_close",
-    "as_of": "2026-12-15"
+    "as_of": "2026-12-16"
    },
    "yahoo:^VIX3M": {
     "ok": true,
