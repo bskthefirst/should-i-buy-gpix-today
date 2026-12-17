@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-17T12:00:29+00:00",
+ "generated_at": "2026-12-17T20:10:29+00:00",
  "rules_version": 4,
  "ticker": "GPIX",
  "verdict": {
-  "label": "Better-than-usual entry",
-  "summary": "Heavily-weighted rare conditions aligned today - the kind of setup that has historically rewarded buyers. If you have cash earmarked for GPIX, this is a sensible day to deploy it.",
-  "tone": "good",
-  "score": 4.5,
-  "score100": 78,
+  "label": "Mild tailwind - fine day to buy",
+  "summary": "A validated rare condition is in your favor today. Nothing dramatic, but no reason to wait either.",
+  "tone": "ok",
+  "score": 1.5,
+  "score100": 59,
   "weights_max": 8.0
  },
  "meter": {
@@ -17,13 +17,13 @@
  "signals": [
   {
    "name": "VIX vs its own past year",
-   "value": "23.8 (p86)",
+   "value": "20.2 (p76)",
    "score": 0.0,
    "weight": 1.5,
    "lean": "good",
    "note": "S&P 500 volatility elevated vs the past year - option premiums are rich, so the call-selling engine is well paid. Only the top decile scores, but the read is good.",
    "viz": {
-    "pos": 86.2,
+    "pos": 75.7,
     "labels": [
      "calm year",
      "p90+ scores"
@@ -40,13 +40,13 @@
   },
   {
    "name": "VIX term structure (1mo/3mo)",
-   "value": "0.97",
+   "value": "0.92",
    "score": 0.0,
    "weight": 1.0,
-   "lean": "good",
-   "note": "VIX curve flattening - near-term stress building toward the inversions that mark genuine panics. Reads good for a contrarian buyer; points only come at full inversion (1.00+).",
+   "lean": "neutral",
+   "note": "Normal upward-sloping VIX curve. No unusual near-term fear.",
    "viz": {
-    "pos": 67.5,
+    "pos": 53.8,
     "labels": [
      "0.70 calm",
      "1.10 panic"
@@ -63,13 +63,13 @@
   },
   {
    "name": "Are call-sellers overpaid?",
-   "value": "-4.0 pts",
+   "value": "-10.0 pts",
    "score": 0,
    "weight": 0,
    "lean": "bad",
    "note": "Realized S&P 500 swings exceed what options are pricing - call selling underpaid in this tape. A read only: the scored versions of this gap era-flipped in the audits.",
    "viz": {
-    "pos": 0.1,
+    "pos": 0.0,
     "labels": [
      "underpaid \u22124",
      "overpaid +8"
@@ -90,13 +90,13 @@
   },
   {
    "name": "Discount from 52-week high",
-   "value": "9.2%",
+   "value": "6.5%",
    "score": 1.5,
    "weight": 1.5,
    "lean": "good",
    "note": "A real 3%+ discount from the 52-week high - measured with distributions reinvested, so payouts don't masquerade as discounts. The one discount band that held up in both audits (+0.7-0.9pt over the next month, hence its 1.5 weight).",
    "viz": {
-    "pos": 92.0,
+    "pos": 65.0,
     "labels": [
      "at the high",
      "\u221210%"
@@ -113,21 +113,21 @@
   },
   {
    "name": "Short-term pullback (reversal)",
-   "value": "-3.9% in 5 sessions",
-   "score": 2.0,
+   "value": "no pullback",
+   "score": 0.0,
    "weight": 2.0,
-   "lean": "good",
-   "note": "SPY is down 3.9% over the last 5 sessions. Sharp week-scale pullbacks like this have reliably bounced - the market pays whoever provides liquidity into them. Validated era-robust in our backtest (+0.21% next-day excess (t=3.6) after the signal fires) - the strongest edge this tool has, hence its top weight of 2.0."
+   "lean": "neutral",
+   "note": "No short-term pullback in SPY - this check pays only after 3 straight down closes or a 3%+ five-session drop, roughly 25-35 days a year. When it fires, next days averaged +0.21% next-day excess (t=3.6) in our validation, positive in every era - the strongest edge this tool has, hence its top weight of 2.0."
   },
   {
    "name": "GPIX vs 50-day average",
-   "value": "-5.7%",
+   "value": "-2.8%",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
    "note": "Below its 50-day average (distributions reinvested). Shown for the curious - the audits found no predictive value either way in this line, so the read is a firm neutral.",
    "viz": {
-    "pos": 2.5,
+    "pos": 26.7,
     "labels": [
      "\u22126%",
      "+6%"
@@ -144,13 +144,13 @@
   },
   {
    "name": "Credit stress (junk-bond spreads)",
-   "value": "3.91% (+0.57 1mo)",
+   "value": "3.89% (+0.46 1mo)",
    "score": 0.0,
    "weight": 1.0,
-   "lean": "bad",
-   "note": "Credit spreads widening fast - stress building under the surface. The audit couldn't validate a score on this (those days actually rebounded), but as a plain read of conditions it leans bad.",
+   "lean": "neutral",
+   "note": "Credit spreads moderately elevated but well short of the 5% panic band.",
    "viz": {
-    "pos": 47.8,
+    "pos": 47.2,
     "labels": [
      "2% calm",
      "6% crisis"
@@ -167,13 +167,13 @@
   },
   {
    "name": "Payout vs safe cash",
-   "value": "9.1% vs 4.4% cash",
+   "value": "8.8% vs 4.4% cash",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
    "note": "GPIX yields comfortably more than cash - the normal state of affairs.",
    "viz": {
-    "pos": 47.2,
+    "pos": 44.6,
     "labels": [
      "no edge over cash",
      "+10 pts"
@@ -194,13 +194,13 @@
   },
   {
    "name": "Fear & Greed index",
-   "value": "23 (extreme fear)",
-   "score": 1.0,
+   "value": "32 (fear)",
+   "score": 0.0,
    "weight": 1.0,
    "lean": "good",
-   "note": "Extreme fear across market internals - a contrarian extreme. Honesty note: CNN publishes only ~1 year of testable history, so its 1.0 weight rests mostly on principle.",
+   "note": "Fear is the dominant mood - a mild contrarian positive, though short of the <=25 extreme that scores.",
    "viz": {
-    "pos": 22.6,
+    "pos": 31.7,
     "labels": [
      "extreme fear",
      "extreme greed"
@@ -230,21 +230,15 @@
   }
  ],
  "fund": {
-  "price": 50.53,
-  "as_of": "2026-12-16",
-  "bar": "final",
-  "day_change_pct": 1.06,
-  "sma50": 54.01,
+  "price": 52.01,
+  "as_of": "2026-12-17",
+  "bar": "provisional",
+  "day_change_pct": 2.93,
+  "sma50": 53.92,
   "sma200": 54.33,
   "high52w": 56.67,
-  "drawdown_pct": 10.8,
+  "drawdown_pct": 8.2,
   "series": [
-   {
-    "d": "2026-04-01",
-    "c": 50.0,
-    "t": "ok",
-    "s": 66
-   },
    {
     "d": "2026-04-02",
     "c": 50.12,
@@ -1317,25 +1311,36 @@
     "d": "2026-12-16",
     "c": 50.53,
     "t": "good",
-    "s": 78
+    "s": 72
+   },
+   {
+    "d": "2026-12-17",
+    "c": 52.01,
+    "t": "ok",
+    "s": 59
    }
   ]
  },
  "flips": [
   {
+   "label": "Extreme fear",
+   "direction": 1,
+   "text": "Fear & Greed at 25 or below (now 32) = extreme fear, a contrarian buy zone (+6 pts)"
+  },
+  {
    "label": "VIX curve inversion",
    "direction": 1,
-   "text": "VIX/VIX3M ratio at 1.00 (now 0.97) = inverted vol curve, genuine panic (+6 pts)"
+   "text": "VIX/VIX3M ratio at 1.00 (now 0.92) = inverted vol curve, genuine panic (+6 pts)"
   },
   {
    "label": "Top-decile premiums",
    "direction": 1,
-   "text": "VIX above 24.9 (now 23.8) = top decile of its past year (+9 pts)"
+   "text": "VIX above 24.9 (now 20.2) = top decile of its past year (+9 pts)"
   },
   {
    "label": "Extreme credit stress",
    "direction": 1,
-   "text": "Junk-bond spreads at 5.00% (now 3.91%) = extreme credit stress (+6 pts)"
+   "text": "Junk-bond spreads at 5.00% (now 3.89%) = extreme credit stress (+6 pts)"
   }
  ],
  "report_card": {
@@ -1375,12 +1380,12 @@
   ]
  },
  "income": {
-  "ttm_yield_pct": 9.11,
+  "ttm_yield_pct": 8.85,
   "tbill_3mo": 4.39
  },
  "fx": {
-  "usd_krw": 1346.48,
-  "as_of": "2026-12-17T12:00Z"
+  "usd_krw": 1340.53,
+  "as_of": "2026-12-17T20:10Z"
  },
  "distributions": {
   "history": [
@@ -1503,13 +1508,13 @@
  },
  "underlying": {
   "symbol": "SPY",
-  "price": 696.15,
-  "sma200": 735.48,
+  "price": 718.0,
+  "sma200": 735.65,
   "above_200d": false
  },
  "vol": {
   "index": "VIX",
-  "level": 23.77
+  "level": 20.2
  },
  "fomc": {
   "next": "2027-01-27",
@@ -1522,61 +1527,61 @@
  },
  "backtest": {
   "start": "2023-10-27",
-  "end": "2026-12-16",
+  "end": "2026-12-17",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 16500.0,
-  "dca_value": 19444.74,
-  "dca_return_pct": 17.85,
-  "dip_value": 19305.4,
-  "dip_return_pct": 17.0,
+  "dca_value": 20014.27,
+  "dca_return_pct": 21.3,
+  "dip_value": 19870.85,
+  "dip_return_pct": 20.43,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 38,
   "winner": "dca"
  },
  "headlines": [
   {
-   "title": "Low-Income Americans Are Tapping Home Equity Faster Than The Wealthy",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcFR4Z3lUaVNxWVgtdGhQcTFaYjVjVXN4YUR1QlVaYlhWS1ZFakRoYmxnZ1d6MERBakdyNHdlRTYxdjQ3R3FpdUpaMml5OUFzbkE2UGd0WUpQeERjZUpuU1NpUHVaNWtQYmFvMmhSZ1hDaVl5QjRTZkFzX0ZlWS1PMGROWHRUdG5YSWFoUU13VG9PeEhEVm0wM3J0NkduZGhGN2FBZWgyRUJuMWFPbURuQnlVbDFBZXFZcEE?oc=5",
-   "published": "2026-12-17T11:30:00+00:00"
+   "title": "Fed's Goolsbee: Rate Path Hinges on Returning Inflation to 2%",
+   "source": "Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZFdQa3JtX3NoX1A0dDhpVWhMZ3pwYkNvSVVBWUJoWkY1TXl2SzVLblEwTlNYMVNOdlEyODlPTDRlRE1NVVd3bXhmVi1CdWo5WU1YYUp2Q0lDNmRSeTVBM1p3SFZoMjVGYUxuM1pkaHF4dXJhTHUwWmVvWDlYQnNWNndicXg4UU9rXzNkYVR0VjI?oc=5",
+   "published": "2026-12-17T18:54:00+00:00"
   },
   {
-   "title": "Fed Rate Hike Leaves Inflation and Interest Rate Questions Unresolved",
-   "source": "LinkedIn",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTDU3WW9qcnpTS3lqMThnTmNHTW45ajlSWnBGYUFTTEdtM2xscjVFdnh5Ty1IcWQ4c004R2FraElDWFk1M0xPNTFfc1JtNU1xZ09EZU45WFVWRUpEeFVVZWVCd1JZQzN2LXJOUVpVb245dTVUcDFyUXZRRkdQdmhTcVNKY01BdkhmWGlpdEJrY0NVV2c3Z2wwMEVDa1RRUQ?oc=5",
-   "published": "2026-12-17T11:00:59+00:00"
+   "title": "3 Worrying Signs For Stock Market Bulls",
+   "source": "Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUS05NGZaQzVocEpPUS1rak05UG1TM0NfajhmdzYzMHFfakZRaEZQaVc3d2Zjb0dWTVpTWmF5cU9DcFBoSFRHSnpCTTltbFJJdGpCWnlhX2ZQT0ZncHhBZHFXTzV2Si11eW5CVTNYWS1xdzBKcU5sTm5ORGdhVnM0UGNsYjFJUHM?oc=5",
+   "published": "2026-12-17T18:23:34+00:00"
   },
   {
-   "title": "When Will the AI Stock Sell-Off End? Morgan Stanley, Bank of America and UBS Reveal Their Official Timelines",
-   "source": "eu.36kr.com",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zVThlc2dzWC1DT2JKbm1yeEE3Y3UzTVRuZFRuMU1DdV9LYUwyWWFEaXNXdG9tZ0VHak9JbWl0blMwczNwbURjbm5pOHBOTEJmcU1r?oc=5",
-   "published": "2026-12-17T10:33:19+00:00"
+   "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war - ABC News",
+   "source": "Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb05VX0trRmdTaXdXdUFZWngwS2N5RXl3YWlDdVY3U1hGT0ctdE1kX19oRXUyNDRfNFhtODk1LXVWSHpiY2VCUUpwTUdlRFpycmRfNmpoak0tTnltRWFadnFBY28tZC05WlBXeko4NlFyWVFnalM0ZmpnNFBDVkRBYjQ5cGNPNG9sUjZzWXJkQk81V0dNbEpaM3Q1R3BRUF9FdldhZE1vY3ZtSmRLdXBROEVn0gG3AUFVX3lxTE9TYWdmeHZIZEtZUDJGeUNkNk5mRU9vNXJuZDFscF9fME1zTkhHcjNuN09NZ0ZZX1kwQUZ5ZjRGdnJTUC1uMlQzOWZuekZUUlZvVGFfSXlDckJCQV9wMThtWmowUk9lY0U4NE0yUUR5NzZUM2pKaDFiWWdqcjhVQzlhNVU2Wm9mWnFsd0tKUFh6ZXhpTUItXzVGRlYySDlaLV9YMW1ITHRVNlJXNjJHemlqX0lqREhuVQ?oc=5",
+   "published": "2026-12-17T18:22:30+00:00"
   },
   {
-   "title": "The Investment Bargain for Those Who Think the Fed Will Fail on Inflation",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlR3TUNwdVh5RFlObGJRM296UXZNbDNwV0N0UkRSZzRyNDl1azVEb3BRcVVzSlJqcVF3YldzWG1iM2tWazM5Nll5RF9aTjMyVWozWG5RREN1WHQ4eHZ3RU5RbkxIbTNGejJFbWFDRXB1Z1hIV0stTF9ISGVIcnlWV2JkckJJcDcyUk55SVV2N3FhLWV1WFVMLTFlRUxTOFVfSFlfR0JVdFNUa1JHXzc0dFB0eVRfaEV4VVN1RA?oc=5",
-   "published": "2026-12-17T10:30:00+00:00"
+   "title": "Charts of the Week: Six risks to the consensus view on 2027",
+   "source": "Haver Analytics",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb3BaTFFRa1NEeXRNTWxzYk9vcWFQRjhYVEM4QkxXMlJJOXc1SjBfUnUtakU2bDljQUlLQ1NCWXlibHQyQVQ2Zy1rZTdMYk1UbFZlN1owNV9WSkRWZlhtM3p4cDJfck1tbjBHYjhaZEVGT1dWVTd6ME0zWHd6WmRfLXFwd295elJDbVdXd0xYTHdvUDg?oc=5",
+   "published": "2026-12-17T18:14:44+00:00"
   },
   {
-   "title": "Schroder\u2019s Rees: Why markets are overlooking \u2018alarming\u2019 US inflation",
-   "source": "Portfolio Adviser",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYnhLbTB5dXZZMVZRYWpKLVVnQVZ2TVNtaWdFQTYyZDlHeWJCN29tX21KcE1yemVMemRBYnFsSzRNb3EyY3FhTjFXcDA5RDc0MG9yZHpIUzBzOEhQeUdfN2lDYUducTBQM1UxRk51UTJzRVhfR1JfWXA3a05HWUh4dHFRSmRuUjlrSlNFY2lLMHQ2WDB6bElWdTFsdw?oc=5",
-   "published": "2026-12-17T10:14:28+00:00"
+   "title": "Fed officials united on inflation fight, but keeping rate view cards close",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemV5WG1uN21pcm03bXpqUkxVeUw0N2hCLUtGaFEwSmtVWFFld253YmFhaXBuRy1haVF4VVl2V05Qd2lQN1VXUXpta0E2MmhfdGtJci1LaG9KdTFRVW5ETVplOFpfS2E1cUZObWdQdEdtOWR5UGV6am1qWVZrV3FPakQyeGNiaVQybVpJWlc1V0ctWkljbWwxSA?oc=5",
+   "published": "2026-12-17T17:56:45+00:00"
   },
   {
-   "title": "The Stock Market Has Done This Only 14 Times in the Last 50 Years, and History Is Clear About What Comes Next in 2027",
-   "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS3hYWjlkdGx3WExOcW9DbmUybmtleC01eEFTbDRPUVkwYlJGa28yTVc1ZkpGT3k4cTRpMTZXaHlJU2VRVTNoZ2FxMFZweExPZEc4YUkxUTZiWnplcUJEVW14YXkxVWJ4bFI0OXlEX3pHUnVtb2VjMGRiWUJGOVNicEY2REhyTjJmVmw1Mi15dU1NS0dsdGgxVjRsVno2cFdtdk1Penp0Um9XWi11UFR0NEtyZFdvZzFoc1NMYmRB?oc=5",
-   "published": "2026-12-17T10:13:00+00:00"
+   "title": "AI-enabled attacks top of mind for the Fed: Bowman",
+   "source": "Banking Dive",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXVyQkJuakF0c1V4STRwRURxdHZlSlppZk1NSmJiWEEwaFFzR2pBcVltSy1xTUxQWXo3NlpfaWVWLXJyaDJ5QldweDJncVF1UVZMaHJvdnBvNmlFZXg1TlNSR3U0MW5PSlNFc2ZTZkFkVHdGLTlnbU9RVmt6b2lhaDN4dk0xeWhXckhub1Nnb0JGRENY?oc=5",
+   "published": "2026-12-17T17:42:05+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-17T12:00:29+00:00",
+  "run_at": "2026-12-17T20:10:29+00:00",
   "session": {
-   "date": "2026-12-16",
-   "bar": "final"
+   "date": "2026-12-17",
+   "bar": "provisional"
   },
   "sources": {
    "calendar:CPI": {
@@ -1592,12 +1597,12 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-17T11:43:16+00:00"
+    "as_of": "2026-12-17T20:09:02+00:00"
    },
    "fred:BAMLH0A0HYM2": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-15"
+    "as_of": "2026-12-16"
    },
    "fred:DGS3MO": {
     "ok": true,
@@ -1608,36 +1613,36 @@
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-17T11:30:00+00:00"
+    "as_of": "2026-12-17T18:54:00+00:00"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-17T12:00Z"
+    "as_of": "2026-12-17T20:10Z"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "prior_close",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    }
   },
   "degraded": [

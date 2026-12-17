@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-17T12:00:49+00:00",
+ "generated_at": "2026-12-17T20:10:45+00:00",
  "rules_version": 4,
  "ticker": "SPCX",
  "asset": {
   "kind": "stock",
   "name": "SpaceX",
   "ipo": "2026-06-12",
-  "sessions": 130,
+  "sessions": 131,
   "too_young": true,
   "validated": false,
   "evidence": null
  },
  "verdict": {
   "label": "Too young to score - context only",
-  "summary": "SpaceX has ~130 sessions of trading history. Nothing can be validated on that, so nothing scores and the buy score pins at 50. This page is context, not signal, until enough history accumulates to test (percentile signals arrive mid-2027). For a single company, position sizing matters far more than timing anyway.",
+  "summary": "SpaceX has ~131 sessions of trading history. Nothing can be validated on that, so nothing scores and the buy score pins at 50. This page is context, not signal, until enough history accumulates to test (percentile signals arrive mid-2027). For a single company, position sizing matters far more than timing anyway.",
   "tone": "neutral",
   "score": 0.0,
   "score100": 50,
@@ -30,7 +30,7 @@
    "score": 0.0,
    "weight": 0,
    "lean": "neutral",
-   "note": "SPCX has traded for 130 sessions - far too few to validate anything. On TSLA (16 years of history) sharp pullbacks reliably bounced, but single names differ and nothing may be assumed to transfer. Context only until enough history exists to test.",
+   "note": "SPCX has traded for 131 sessions - far too few to validate anything. On TSLA (16 years of history) sharp pullbacks reliably bounced, but single names differ and nothing may be assumed to transfer. Context only until enough history exists to test.",
    "viz": {
     "pos": 100.0,
     "labels": [
@@ -41,7 +41,7 @@
   },
   {
    "name": "Realized volatility vs its past year",
-   "value": "58% ann.",
+   "value": "59% ann.",
    "score": 0.0,
    "weight": 0,
    "lean": "neutral",
@@ -49,13 +49,13 @@
   },
   {
    "name": "Distance from high since IPO",
-   "value": "30.4%",
+   "value": "28.1%",
    "score": 0.0,
    "weight": 0,
    "lean": "neutral",
-   "note": "SPCX is 30.4% below its high since the June 2026 IPO. A real 52-week high won't exist until June 2027, and no drawdown band has been validated on this stock. Context only.",
+   "note": "SPCX is 28.1% below its high since the June 2026 IPO. A real 52-week high won't exist until June 2027, and no drawdown band has been validated on this stock. Context only.",
    "viz": {
-    "pos": 60.8,
+    "pos": 56.2,
     "labels": [
      "at the high",
      "\u221250%"
@@ -64,15 +64,15 @@
   },
   {
    "name": "Trading history",
-   "value": "130 sessions",
+   "value": "131 sessions",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
-   "note": "SpaceX has traded 130 sessions since its 2026-06-12 IPO. What unlocks as history accumulates: 200-day average arrives ~March 2027; 1-year signals (52-week high, vol percentile) arrive June 2027. Until then this page is context, not signal."
+   "note": "SpaceX has traded 131 sessions since its 2026-06-12 IPO. What unlocks as history accumulates: 200-day average arrives ~March 2027; 1-year signals (52-week high, vol percentile) arrive June 2027. Until then this page is context, not signal."
   },
   {
    "name": "Market backdrop (VIX & fear)",
-   "value": "VIX 23.8 (p86), F&G 23",
+   "value": "VIX 20.2 (p76), F&G 32",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -80,23 +80,23 @@
   },
   {
    "name": "Event calendar",
-   "value": "earnings in 33d",
+   "value": "FOMC in 41d",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
-   "note": "No event risk in the next few days (earnings 2027-01-19 est., FOMC 2027-01-27)."
+   "note": "No event risk in the next few days (FOMC 2027-01-27). (Earnings date unavailable today - neither Yahoo nor Nasdaq answered.)"
   }
  ],
  "fund": {
-  "price": 147.21,
-  "as_of": "2026-12-16",
-  "bar": "final",
-  "day_change_pct": -1.37,
-  "sma50": 142.47,
+  "price": 151.965,
+  "as_of": "2026-12-17",
+  "bar": "provisional",
+  "day_change_pct": 3.23,
+  "sma50": 142.15,
   "sma200": null,
   "high52w": 211.39,
   "high_label": "high since IPO",
-  "drawdown_pct": 30.4,
+  "drawdown_pct": 28.1,
   "series": [
    {
     "d": "2026-06-12",
@@ -877,6 +877,12 @@
     "c": 147.21,
     "t": "neutral",
     "s": 50
+   },
+   {
+    "d": "2026-12-17",
+    "c": 151.965,
+    "t": "neutral",
+    "s": 50
    }
   ]
  },
@@ -924,13 +930,13 @@
  "distributions": null,
  "underlying": {
   "symbol": "SPCX",
-  "price": 147.21,
+  "price": 151.965,
   "sma200": null,
   "above_200d": false
  },
  "vol": {
   "index": "20d realized",
-  "level": 58.2
+  "level": 59.1
  },
  "fomc": {
   "next": "2027-01-27",
@@ -942,67 +948,67 @@
   "days_until": null
  },
  "earnings": {
-  "next": "2027-01-19",
-  "days_until": 33,
-  "estimate": true
+  "next": null,
+  "days_until": null,
+  "estimate": false
  },
  "backtest": {
   "start": "2026-06-12",
-  "end": "2026-12-16",
+  "end": "2026-12-17",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 2800.0,
-  "dca_value": 2869.84,
-  "dca_return_pct": 2.49,
-  "dip_value": 2855.39,
-  "dip_return_pct": 1.98,
+  "dca_value": 2962.54,
+  "dca_return_pct": 5.8,
+  "dip_value": 2947.62,
+  "dip_return_pct": 5.27,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 27,
   "winner": "dca"
  },
  "headlines": [
   {
-   "title": "Elon Musk Denies the SpaceX and Broadcom Chip Report but Broadcom Stock Is Rising Anyway",
-   "source": "24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaS1tR2poV3RtbUVmZEwxdVV3QlhMTEF4X2dLWXFTLU9heENEb3VsU2RMNDdNdDMwbk13cjhXSEhxUGxSX1NGNnkwMXdJWElTdXpxRkxENDJKS01EY1V1WXg4c0tWNTFPYkJ5QkdQSVZZNnI3NlJ6emNjVElLZVRwVlI2dHFNYUYwV1BIYmpVY0RMR0FWVjJadkVvaFFVUklCQUJ3SVVUWEFDeDVtNmhHZFFEcm9CYXo1SXRsNTBvY2wtRHNoVkJCdXMyUzY?oc=5",
-   "published": "2026-12-17T11:48:00+00:00"
+   "title": "Family Sues SpaceX, Says Grok Fueled Gambling, Suicide",
+   "source": "Newser",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM2ZVRG9IOWpoU2dudmxyMGFYN1FWVmZLSXFqaTR3WXNIN2VnQ2xrRHlTVVI5S2ViRU1uZHM2U2pTanNGZklXVjFZYTlJeFFLVVp0TWNXWFU4S0syejhiRGs5akZPUXVTdkFUb0NGYkVjczZSbUJ5NWM4QldJM0tQZHo4MFNFNUNXSGc2Ry0zSXVTNF80c3kzdg?oc=5",
+   "published": "2026-12-17T19:23:00+00:00"
   },
   {
-   "title": "Reuters Reports SpaceX Working With Broadcom on In-House AI Chips",
-   "source": "bloomingbit",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iR2tSNUJGT2RkWUJ2WE1JMEdsZFdDRmhRTWY0SGdVRHhDQ0g5aXktWmstVDVLcjdGN193UXZTZVhfYl9PQXE2NnMzTXFLemg5eWZ6dg?oc=5",
-   "published": "2026-12-17T11:43:44+00:00"
+   "title": "SpaceX moves its first Florida Starship booster onto pad 39A for a historic test",
+   "source": "Teslarati",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lRXFMenQ3SWN6SEF0Y3p2REtDakZiMEl5Q1V5MnJOQWk4X1NHT0g2OGthMzlReXB5TE9LeTUzSWtBZjB3d2JwdlpoMUtuUUU4R3hVZDljUndQblVfYzh2VGRfNE1NUE8weUxMTlMxb1RydEE?oc=5",
+   "published": "2026-12-17T19:14:25+00:00"
   },
   {
-   "title": "SpaceX Announces Waiver of Musk\u2019s Share Lock-Up Condition for Trump Account Stock Distribution",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWkVSb1kyWkVKaUhRTkxkbVpBSERSNDE1U1lFNkpJcTJGSWxEem0wNlV4NHAxWTBtSU4yRE9JLW5VNWh4M1M5cW1vOElEOTRWdjZNWkFBLUhORy1hUFc5dll3ZGl2WV9jMGFaaF9RV1VWYnZKdzFDSjlEZHRaQjdSRjVVb1Q5NlBISEVFSWNvc2lyUEZjZGxpM3pzbzNkQjRG?oc=5",
-   "published": "2026-12-17T11:19:29+00:00"
+   "title": "SpaceX: A Potential $10 Billion Trump Account Giveaway Changes Little (NASDAQ:SPCX)",
+   "source": "Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNjdjcVUwbnlWbldfWFZhTjJILXhES2U1RXdWamEtQTdIaU5PRXFKQXR1YlZLMlJTNE54NmdpeUVZd0h1aDRYa3MwR3JzcUNlaVE1Ylhjb0hfUHRjSXhYazNCYkJPeEdnUUNRQWJONkJaR0t1TDFmdXVGZzRfMk9UeGJ5endleFIxZm5veXpTdFpfYlM0d2x0cmJnemNQWWlUQ1MwaVFfb2pZQlpX?oc=5",
+   "published": "2026-12-17T19:07:42+00:00"
   },
   {
-   "title": "\u2018Focused Like a Laser\u2019: Elon Musk Spent 2 Hours on SpaceX\u2019s Raptor Heat Shield as Twitter Approved His $4",
+   "title": "Vandenberg marks 85th launch of 2026 as SpaceX rocket lights up California sky",
+   "source": "KTLA",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hNHhPbEgtRXgtWXlwek5DcFh6cERiRHNpUC0zSjM1TTgzOWxvaG1nSDNlNmFFb2JINE93RmZXX051VHF1LXFoY0dfVE5FanE5ZnhncUVSOGwxQ3pWbWljb3dmZWlmWU1oNFRIWFVvelF2VzV3QWFN0gF8QVVfeXFMTUlEN0ZoN2FyUGtCNE1PZjdkMXlGMUk2WEpzc0JRS19zSEwyTDI2bENTX3hnQ0dHVlNLcHRxV1l4M2t5bl9FLTFwb21QREVmYnF3OHNQZVNwTzR0RmVlazZfckJqVUJpNjZ1RGUxc216bTdnc1BCRzBDZl9lNA?oc=5",
+   "published": "2026-12-17T19:06:05+00:00"
+  },
+  {
+   "title": "ARK\u2019s $46T SpaceX Vision Puts AI Data Center ETFs In Focus - ARK Space & Defense Innovation ETF (BATS:ARK",
    "source": "Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOYXhBUFUzTFNmMUwxRFlXRW1WQ1NCUGN3RjV3V2x3SHBOV01XNHVzRGJ2WXN1ODJnRXhCNGl2OEo2TU9WYUFtblVBLTNqUERoYkplTy1yTVlYVnpGckkxYUNRTEpQWVBmUVhYckxpRVo3dWx6U2w5TUR3YnR4Qjg1Vk9iUTlKTlBuNWUwbk9memozNVRFbVJma3UtRmxsbHliekI1QWJDLV9rZjdCVXQxbXRtSE1nZW9hQXV1TUdrRFBSNEhaQUxvRHVGcF9RaG9TRTd2T05adk9VcFBJRHV3RzlabzNxdXE1WTBiN19WdW9ZeHZUSFVQYUdQeG1oVkJja0JFa2U4aEo3aGZwSzRmNXJKVVdKSlI5M3U3RA?oc=5",
-   "published": "2026-12-17T11:15:07+00:00"
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTnZURU5YcGlDVlFUWVBMOFNfMXcyMUtNdWpDOVptX3pRT1V2ZDhCS1oyTDcxQmxYOFJGT2pxMEZEVjI0UVppU2s3eWpXUEhBMjlrRGN1SXBySGd1dG9qZkhMaGtQQk82eDZWZ0htSExzZklXT1VuU0wzNXItOVVpZEtJcUxjeGFUSHF1TV9xUnphS3U5cDB0YmlWVXNFOXhYd1N5bDFISFJzc28?oc=5",
+   "published": "2026-12-17T19:05:27+00:00"
   },
   {
-   "title": "SpaceX launched a rocket on a classified mission for the U.S. Space Force: what is known about it",
-   "source": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVUxXckw0Uzdsb3JCVGttblc0VTZxSUFFN1ZXTG5FODJ2cVBYcUFCZGFXdGplNnVYVERjRG5zdGNYaW92Q0otZ19UakFaaDFxLWw3VjF4cndWREE5OVV1MG45elc0ak5tSGNKZDJSQzBHdFliaTZkZ1dya1dKaUNmTkFEZG9xUjFwckdybjlZSTljTHRPMjFZLVBBVXdvcEQtS3dkaVEzSUVKcVBQRE5raGtMbEN0RTA40gG3AUFVX3lxTE54c1pGaW9NY1ExcmFSVlNzVFZQYWtvQzVqbGdiaW1xSDhpQ3hPaGZlZUt0NUhkUHQ1MThfSTVhdkZmeEJrQWd0MXZfM2Z0Zk0wbE4wb1VmUlhic2lLTVl3bTV2MXpvX1RoNk5MRmJ6OE42eUVYNnJvUWRqUWd4U3FGclBFRzhDNnFOOHVPbGNLWld5LU1CeXFxSDdwY2RCSW5LUG4zMHVRZVA1eWNscDZmbkNqY2o0aw?oc=5",
-   "published": "2026-12-17T11:13:53+00:00"
-  },
-  {
-   "title": "Starlink\u2019s Services Disruption in the Ukraine War: Direct Responsibility or Complicity of the State?",
-   "source": "Opinio Juris",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQjJIU2ROZW53VFRzcjJyRm5kQ3F6VXF2WmVreFlCOUt3ZWVud0lrSnJfYU1RMG9zZXREY3dseGRUSGNvSW5HLW1KZTlqY1pHU2kzVE1wa0VaTS1ESWU1bE14eTMxdUZ6SXk1OWpiN1VoLVdGMUVYajdmVDlUelRWY1JpNmNkX0hzRTBHSWMtdjdLZEdwTGNNUVdBU0VMRkRfbUM0NmRmaHdJbVAySWJUZjlpYzlHOEI3WnBabjFHVk5vNktYTzB6bFF1NTRfdw?oc=5",
-   "published": "2026-12-17T11:02:27+00:00"
+   "title": "SpaceX wastes little time, rolls Starship Super Heavy booster to KSC pad",
+   "source": "Orlando Sentinel",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMmxoVF85TmdDUHpWckZtcGY3WUdta1VrMHFYcFVqckxNWm13Yk9SdU9sRzJQNnIyN04wc3hDc2ZzX0hvQ0w5Wm5zcVoxWFlKTjVWQUVuWDFZQ1Q3M2tmZmxQYWE4YVlFY0U5Q2lQRFJmbWVvQW1MeDJra2xya0Z5aVktWnRTcV9sZUhZZ3kyZ3NRcEVsT045YnNoNlJYOFlqNTkxdGdyLWktRmJ5UXQzT1dCMmFNdw?oc=5",
+   "published": "2026-12-17T19:04:05+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-17T12:00:50+00:00",
+  "run_at": "2026-12-17T20:10:45+00:00",
   "session": {
-   "date": "2026-12-16",
-   "bar": "final"
+   "date": "2026-12-17",
+   "bar": "provisional"
   },
   "sources": {
    "calendar:CPI": {
@@ -1018,26 +1024,22 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-17T11:43:16+00:00"
+    "as_of": "2026-12-17T20:09:02+00:00"
    },
    "earnings:SPCX": {
-    "ok": true,
+    "ok": false,
     "core": false,
-    "source": "nasdaq",
-    "first_source_error": "yahoo: curl: (22) The requested URL returned error: 429",
-    "as_of": "2027-01-19"
+    "error": "yahoo: curl: (22) The requested URL returned error: 429; nasdaq: curl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)"
    },
    "earnings:TSLA": {
-    "ok": true,
+    "ok": false,
     "core": false,
-    "source": "nasdaq",
-    "first_source_error": "yahoo: curl: (22) The requested URL returned error: 429",
-    "as_of": "2027-01-27"
+    "error": "yahoo: curl: (22) The requested URL returned error: 429; nasdaq: curl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)"
    },
    "fred:BAMLH0A0HYM2": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-15"
+    "as_of": "2026-12-16"
    },
    "fred:DGS3MO": {
     "ok": true,
@@ -1048,88 +1050,90 @@
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-17T11:44:00+00:00"
+    "as_of": "2026-12-17T19:58:21+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-17T11:30:00+00:00"
+    "as_of": "2026-12-17T18:54:00+00:00"
    },
    "news:SPCX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-17T11:48:00+00:00"
+    "as_of": "2026-12-17T19:23:00+00:00"
    },
    "news:TSLA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-17T11:50:00+00:00"
+    "as_of": "2026-12-17T19:33:00+00:00"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-17T12:00Z"
+    "as_of": "2026-12-17T20:10Z"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    },
    "yahoo:SPCX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    },
    "yahoo:TSLA": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "prior_close",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    },
    "yahoo:^VXN": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    }
   },
   "degraded": [
-   "calendar:CPI"
+   "calendar:CPI",
+   "earnings:SPCX",
+   "earnings:TSLA"
   ],
   "degraded_core": []
  }

@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-17T12:01:08+00:00",
+ "generated_at": "2026-12-17T20:10:59+00:00",
  "rules_version": 4,
  "ticker": "GOOG",
  "asset": {
   "kind": "stock",
   "name": "Alphabet",
   "ipo": null,
-  "sessions": 1002,
+  "sessions": 1003,
   "too_young": false,
   "validated": true,
   "evidence": "tsla_framework"
@@ -26,13 +26,13 @@
  "signals": [
   {
    "name": "Short-term pullback (reversal)",
-   "value": "-6.0% in 5 sessions",
+   "value": "no pullback",
    "score": 0.0,
    "weight": 2.0,
    "lean": "neutral",
    "note": "No qualifying pullback. Scores after 3 straight down closes (+1.0) or a 12%+ five-session drop (+2.0) \u2014 thresholds from the TSLA validation (high-vol single name), applied here provisionally. The index's milder \u22123% band is not used.",
    "viz": {
-    "pos": 60.2,
+    "pos": 100.0,
     "labels": [
      "\u221215% in 5d",
      "flat"
@@ -49,13 +49,13 @@
   },
   {
    "name": "Realized volatility vs its past year",
-   "value": "43% ann. (p81)",
+   "value": "47% ann. (p88)",
    "score": 0.0,
    "weight": 1.5,
    "lean": "good",
    "note": "Realized volatility elevated vs GOOG's own past year. Only the top decile scores, but the direction of the evidence says turbulent tapes have been better entries.",
    "viz": {
-    "pos": 81.3,
+    "pos": 88.1,
     "labels": [
      "quiet year",
      "p90+ scores"
@@ -72,13 +72,13 @@
   },
   {
    "name": "Distance from 52-week high",
-   "value": "34.2%",
+   "value": "30.7%",
    "score": 0.0,
    "weight": 1.0,
    "lean": "neutral",
    "note": "A 20-35% drawdown - past the falling-knife band, short of deep value. 16 years of history show no reliable edge either way in this no-man's-land.",
    "viz": {
-    "pos": 68.4,
+    "pos": 61.4,
     "labels": [
      "at the high",
      "\u221250%"
@@ -112,7 +112,7 @@
   },
   {
    "name": "Market backdrop (VIX & fear)",
-   "value": "VIX 23.8 (p86), F&G 23",
+   "value": "VIX 20.2 (p76), F&G 32",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -124,26 +124,20 @@
    "score": 0,
    "weight": 0,
    "lean": "neutral",
-   "note": "No event risk in the next few days (earnings 2027-02-03 est., FOMC 2027-01-27)."
+   "note": "No event risk in the next few days (FOMC 2027-01-27). (Earnings date unavailable today - neither Yahoo nor Nasdaq answered.)"
   }
  ],
  "fund": {
-  "price": 261.96,
-  "as_of": "2026-12-16",
-  "bar": "final",
-  "day_change_pct": 1.17,
-  "sma50": 297.21,
-  "sma200": 331.95,
+  "price": 276.0,
+  "as_of": "2026-12-17",
+  "bar": "provisional",
+  "day_change_pct": 5.36,
+  "sma50": 295.78,
+  "sma200": 331.81,
   "high52w": 399.04,
   "high_label": "52-week high",
-  "drawdown_pct": 34.4,
+  "drawdown_pct": 30.8,
   "series": [
-   {
-    "d": "2026-04-01",
-    "c": 294.9,
-    "t": "caution",
-    "s": 41
-   },
    {
     "d": "2026-04-02",
     "c": 294.46,
@@ -1217,6 +1211,12 @@
     "c": 261.96,
     "t": "neutral",
     "s": 50
+   },
+   {
+    "d": "2026-12-17",
+    "c": 276.0,
+    "t": "neutral",
+    "s": 50
    }
   ]
  },
@@ -1224,7 +1224,7 @@
   {
    "label": "Top-decile volatility",
    "direction": 1,
-   "text": "20-day realized vol above 49% annualized (now 43%) = top decile of its year (+9 pts)"
+   "text": "20-day realized vol above 49% annualized (now 47%) = top decile of its year (+9 pts)"
   }
  ],
  "report_card": {
@@ -1271,7 +1271,7 @@
   ]
  },
  "income": {
-  "ttm_yield_pct": 0.4123,
+  "ttm_yield_pct": 0.3913,
   "tbill_3mo": 4.39
  },
  "distributions": {
@@ -1335,13 +1335,13 @@
  },
  "underlying": {
   "symbol": "GOOG",
-  "price": 261.96,
-  "sma200": 331.95,
+  "price": 276.0,
+  "sma200": 331.81,
   "above_200d": false
  },
  "vol": {
   "index": "20d realized",
-  "level": 42.7
+  "level": 46.9
  },
  "fomc": {
   "next": "2027-01-27",
@@ -1353,67 +1353,67 @@
   "days_until": null
  },
  "earnings": {
-  "next": "2027-02-03",
-  "days_until": 48,
-  "estimate": true
+  "next": null,
+  "days_until": null,
+  "estimate": false
  },
  "backtest": {
   "start": "2022-12-19",
-  "end": "2026-12-16",
+  "end": "2026-12-17",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 20900.0,
-  "dca_value": 31743.45,
-  "dca_return_pct": 51.88,
-  "dip_value": 31777.64,
-  "dip_return_pct": 52.05,
+  "dca_value": 33444.77,
+  "dca_return_pct": 60.02,
+  "dip_value": 33480.8,
+  "dip_return_pct": 60.2,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 161,
   "winner": "dip"
  },
  "headlines": [
   {
-   "title": "Google Quantum AI\u2019s Contextuality Tests Are A New Quantum Hardware Benchmark",
-   "source": "Quantum Zeitgeist",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rdHVDdkpMaXlucjNsLXdGRTUwbFVBVXpfR1FaRDBiS1JLdUs3T2NWZ1gzTXFPSnNESVBhVVVua0xUTEJvS20tZjRLUDlnaFVvUy1iSG9FXzFVYUhHRUpxbFRrcGlDZ3RjVUtvM3FqNU91UnJSRk1UcS11eWRndw?oc=5",
-   "published": "2026-12-17T11:48:16+00:00"
-  },
-  {
-   "title": "Alphabet Stock Is Down 30% From Its High. Here's What I'm Doing Before 2027.",
-   "source": "The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdkh3QWdyVEJlVGRrM29CMHkyNm11dzlJQ29aRTBBbzR6SFIwUEVWVEVhWWdUcm9YZ1prQ1pmVGJ0Y1pxWWpNNWstREkzNGh0OVEtRkRhTGVJT3hSRXhlRkdhLVk1WnJUVGt3blZpNnluc1BuYS1nR2lsejdjWEV3WGFnR19pT0poRXJQWGJwWXR4dUFCQ3dkaGRmZnIxMHBuakJ6eA?oc=5",
-   "published": "2026-12-17T11:45:02+00:00"
+   "title": "Meet the new Gemini agent, built to stay steps ahead",
+   "source": "blog.google",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
+   "published": "2026-12-17T20:04:45+00:00"
   },
   {
    "title": "The biggest upgrade to Gemini Live yet",
    "source": "blog.google",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
-   "published": "2026-12-17T11:41:17+00:00"
+   "published": "2026-12-17T19:50:55+00:00"
   },
   {
-   "title": "Meet the new Gemini agent, built to stay steps ahead",
-   "source": "blog.google",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
-   "published": "2026-12-17T11:39:47+00:00"
+   "title": "Charleston County Schools to limit YouTube access for certain students, launch parent portal",
+   "source": "Post and Courier",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOejNZSTIyQUNoMm4tNlZFNlBTbWROYU9SdnVSZzJJNHdhdHBmN2JabGp2WEk2Q0FoZDZuTWtRMGNmYW9NODRRR1UxemhwejlFbFNOVUplVzdIWHFhRUU4LTZmMTY3MTFHM3dUSE9JQXZQeWMxV0RWak1yQnE3aHhrYVJpR21GWHl4aGZzYng0ZWYtQ2ZjSG85YkF4RW5wTVlUdElFaTA5ZmhHem5VLTV6MjVMNktiNzdDeWZXM3NoUkFUdDY2ZWJJUl9RMmFHYmx5NGw4?oc=5",
+   "published": "2026-12-17T19:43:00+00:00"
   },
   {
-   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-   "source": "The Hacker News",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUy16X1RwSnVsZXM4cXF4OFVzWlJZZGdGQzBRbU51WWNuWFg5ZmpORk5OSE92eHQxR05Zd0hqUzczX0dwZWplYld2c0s4eXExeERoUnFFU2VzdVFZMlF5b1ROZ1BnbE1vRVVNWFNFZzUxcnlCeGM1RVRjejJpUWpHQU5R?oc=5",
-   "published": "2026-12-17T11:30:00+00:00"
+   "title": "Google Introduces Gemini Titanium for Cyber Defense",
+   "source": "Virtualization Review",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUk5tVW9WRzFaYTdKaUhZcnFuQTAwZ01qSG1CMmlPQUVyazFCWEZlSTVVWWczcC1zOWNqQW1wZWNDMmI5MndTczRqSFlxZEZEQVRRTmdiSk1QMHNCZ2tkWFgxZ01EOHRjSlJscXFwOW1Hbkw4a0tiTXZqbkpVRVAzWGtXM21yb1VERUliR05rOFZpOV9IOGpwTXF1a2NtdmpoaUVtVmJibFdYV09mUFE?oc=5",
+   "published": "2026-12-17T19:39:16+00:00"
   },
   {
-   "title": "Google agrees to $1 billion settlement over children\u2019s access to Gemini, FTC says",
-   "source": "Mahomet Daily",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUVBiQTVFSERLSFJFcEhVMl9fT3VpdUpMd2JYSWc0dGl4cTcwQndBaW03WnNRXzNxaTBDRm1JU1VFNnNOMGdZckVldU14V2xZdEFWY2ZhMjAzbC0wQVBFYjY0RHNwNkpCS1ZfR0t5cjRZVm9YQkg1QVN4Q2JvMUxmSHp3cE54WkJEMVlWVVhWQkdtZWRrRmQwY1lyZ1RpQVhuQVNWUWxZNA?oc=5",
-   "published": "2026-12-17T11:27:06+00:00"
+   "title": "3rd-Party Launchers Losing Access to Google Feed",
+   "source": "Droid Life",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZlVaSkNCX2xSXzA3OTlyTzlnWjJWZ18yYkg5RW9QaUFlM3Q5SmFhaGJtZkMzZWpURlRuRVFlN1FIN3ByWWFuc3pINjhPTGpqdUZHdHlqbTJZNGVwLWVrdlBYLWpRamo0anotb3F4ZjNrdm9xQmxub3Rqel9JaUpGcFBSR3VXc052RTFTR3d3dlQ?oc=5",
+   "published": "2026-12-17T19:34:48+00:00"
+  },
+  {
+   "title": "Google Summer of Code (2005\u20132026): Two decades of open source impact",
+   "source": "Google Open Source Blog",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNi1pRWxTbVZ1MW5yWFZEb2hDcHU1aTY1SnI0dnIwMEYtZmdnQXNUVDNUZXpPV05nZHNDZmp2OFlNdnpnenlFOUlxekx0NDdxR2JsM1hCeDY0S0VNN0ExY2ZpY3NhTXgxWkJFLXlWM0FIMDNZYTE5YmFCcnVfSjZtNEFsNUpTMlVMWUo0eDQzMERJUk1TTXZUTWxhOVFIdW9HNGxzZ0F3NlRPMjY5cDE1X25n?oc=5",
+   "published": "2026-12-17T19:31:47+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-17T12:01:09+00:00",
+  "run_at": "2026-12-17T20:11:00+00:00",
   "session": {
-   "date": "2026-12-16",
-   "bar": "final"
+   "date": "2026-12-17",
+   "bar": "provisional"
   },
   "sources": {
    "calendar:CPI": {
@@ -1429,38 +1429,32 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-17T11:43:16+00:00"
+    "as_of": "2026-12-17T20:09:02+00:00"
    },
    "earnings:GOOG": {
-    "ok": true,
+    "ok": false,
     "core": false,
-    "source": "nasdaq",
-    "first_source_error": "yahoo: curl: (22) The requested URL returned error: 429",
-    "as_of": "2027-02-03"
+    "error": "yahoo: curl: (22) The requested URL returned error: 429; nasdaq: curl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)"
    },
    "earnings:NVDA": {
     "ok": false,
     "core": false,
-    "error": "yahoo: curl: (22) The requested URL returned error: 429"
+    "error": "yahoo: curl: (22) The requested URL returned error: 429; nasdaq: curl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)"
    },
    "earnings:SPCX": {
-    "ok": true,
+    "ok": false,
     "core": false,
-    "source": "nasdaq",
-    "first_source_error": "yahoo: curl: (22) The requested URL returned error: 429",
-    "as_of": "2027-01-19"
+    "error": "yahoo: curl: (22) The requested URL returned error: 429; nasdaq: curl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)"
    },
    "earnings:TSLA": {
-    "ok": true,
+    "ok": false,
     "core": false,
-    "source": "nasdaq",
-    "first_source_error": "yahoo: curl: (22) The requested URL returned error: 429",
-    "as_of": "2027-01-27"
+    "error": "yahoo: curl: (22) The requested URL returned error: 429; nasdaq: curl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)"
    },
    "fred:BAMLH0A0HYM2": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-15"
+    "as_of": "2026-12-16"
    },
    "fred:DGS3MO": {
     "ok": true,
@@ -1471,113 +1465,116 @@
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-17T11:48:16+00:00"
+    "as_of": "2026-12-17T20:04:45+00:00"
    },
    "news:GPIQ": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-17T11:44:00+00:00"
+    "as_of": "2026-12-17T19:58:21+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-17T11:30:00+00:00"
+    "as_of": "2026-12-17T18:54:00+00:00"
    },
    "news:NVDA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-17T11:52:00+00:00"
+    "as_of": "2026-12-17T19:55:04+00:00"
    },
    "news:SPCX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-17T11:48:00+00:00"
+    "as_of": "2026-12-17T19:23:00+00:00"
    },
    "news:TSLA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-17T11:50:00+00:00"
+    "as_of": "2026-12-17T19:33:00+00:00"
    },
    "yahoo:GOOG": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-17T12:00Z"
+    "as_of": "2026-12-17T20:10Z"
    },
    "yahoo:NVDA": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    },
    "yahoo:SPCX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    },
    "yahoo:TSLA": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "prior_close",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    },
    "yahoo:^VXN": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-16"
+    "bar": "provisional",
+    "as_of": "2026-12-17"
    }
   },
   "degraded": [
    "calendar:CPI",
-   "earnings:NVDA"
+   "earnings:GOOG",
+   "earnings:NVDA",
+   "earnings:SPCX",
+   "earnings:TSLA"
   ],
   "degraded_core": []
  }
