@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-21T20:15:25+00:00",
+ "generated_at": "2026-12-21T21:25:33+00:00",
  "rules_version": 4,
  "ticker": "TSLA",
  "asset": {
   "kind": "stock",
   "name": "Tesla",
   "ipo": null,
-  "sessions": 1003,
+  "sessions": 1002,
   "too_young": false,
   "validated": true,
   "evidence": "own"
@@ -49,7 +49,7 @@
   },
   {
    "name": "Realized volatility vs its past year",
-   "value": "68% ann. (p90)",
+   "value": "69% ann. (p90)",
    "score": 0.0,
    "weight": 1.5,
    "lean": "good",
@@ -72,13 +72,13 @@
   },
   {
    "name": "Distance from 52-week high",
-   "value": "19.1%",
+   "value": "19.9%",
    "score": -1.5,
    "weight": -1.5,
    "lean": "bad",
-   "note": "TSLA sits 19.1% below its 52-week high - the falling-knife band (10-20% down). The one zone in this entire project with era-robust evidence of BELOW-average forward returns (negative in every era, t=-2.6 next-day, t=-1.9 monthly). Single names in mid-drawdown lean momentum, not mean-reversion. Weight -1.5.",
+   "note": "TSLA sits 19.9% below its 52-week high - the falling-knife band (10-20% down). The one zone in this entire project with era-robust evidence of BELOW-average forward returns (negative in every era, t=-2.6 next-day, t=-1.9 monthly). Single names in mid-drawdown lean momentum, not mean-reversion. Weight -1.5.",
    "viz": {
-    "pos": 38.2,
+    "pos": 39.8,
     "labels": [
      "at the high",
      "\u221250%"
@@ -112,7 +112,7 @@
   },
   {
    "name": "Market backdrop (VIX & fear)",
-   "value": "VIX 17.0 (p43), F&G 40",
+   "value": "VIX 17.4 (p48), F&G 40",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -128,15 +128,15 @@
   }
  ],
  "fund": {
-  "price": 395.285,
+  "price": 391.54,
   "as_of": "2026-12-21",
-  "bar": "provisional",
-  "day_change_pct": 0.5,
-  "sma50": 381.86,
-  "sma200": 379.07,
+  "bar": "final",
+  "day_change_pct": -0.46,
+  "sma50": 381.78,
+  "sma200": 379.05,
   "high52w": 488.73,
   "high_label": "52-week high",
-  "drawdown_pct": 19.1,
+  "drawdown_pct": 19.9,
   "series": [
    {
     "d": "2026-04-07",
@@ -1214,7 +1214,7 @@
    },
    {
     "d": "2026-12-21",
-    "c": 395.285,
+    "c": 391.54,
     "t": "caution",
     "s": 41
    }
@@ -1224,25 +1224,25 @@
   {
    "label": "Top-decile volatility",
    "direction": 1,
-   "text": "20-day realized vol above 68% annualized (now 68%) = top decile of its year (+9 pts)"
+   "text": "20-day realized vol above 69% annualized (now 69%) = top decile of its year (+9 pts)"
   },
   {
    "label": "Exiting the knife zone",
    "direction": 1,
-   "text": "TSLA at $439.86 (+11.3% from here) climbs out of the falling-knife band (+9 pts)"
+   "text": "TSLA at $439.86 (+12.3% from here) climbs out of the falling-knife band (+9 pts)"
   }
  ],
  "report_card": {
   "horizon_days": 21,
   "start": "2023-10-27",
-  "end": "2026-12-18",
-  "days_total": 789,
+  "end": "2026-12-21",
+  "days_total": 790,
   "backfilled_days": 707,
   "fg_coverage_start": "2025-12-22",
   "baseline": {
-   "n": 768,
+   "n": 769,
    "avg_pct": 2.69,
-   "median_pct": 0.94
+   "median_pct": 0.95
   },
   "bands": [
    {
@@ -1262,9 +1262,9 @@
    {
     "tone": "neutral",
     "label": "No edge either way (score ~50)",
-    "n": 403,
+    "n": 404,
     "avg_pct": 2.48,
-    "median_pct": 0.93
+    "median_pct": 0.96
    },
    {
     "tone": "caution",
@@ -1277,18 +1277,18 @@
  },
  "income": {
   "ttm_yield_pct": null,
-  "tbill_3mo": null
+  "tbill_3mo": 4.42
  },
  "distributions": null,
  "underlying": {
   "symbol": "TSLA",
-  "price": 395.285,
-  "sma200": 379.07,
+  "price": 391.54,
+  "sma200": 379.05,
   "above_200d": true
  },
  "vol": {
   "index": "20d realized",
-  "level": 68.4
+  "level": 68.5
  },
  "fomc": {
   "next": "2027-01-27",
@@ -1305,62 +1305,25 @@
   "estimate": false
  },
  "backtest": {
-  "start": "2022-12-21",
+  "start": "2022-12-22",
   "end": "2026-12-21",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 21000.0,
-  "dca_value": 31505.27,
-  "dca_return_pct": 50.03,
-  "dip_value": 31476.49,
-  "dip_return_pct": 49.89,
+  "dca_value": 31235.47,
+  "dca_return_pct": 48.74,
+  "dip_value": 31235.86,
+  "dip_return_pct": 48.74,
   "dip_cash_uninvested": 0.0,
-  "dip_buy_days": 203,
-  "winner": "dca"
+  "dip_buy_days": 202,
+  "winner": "dip"
  },
- "headlines": [
-  {
-   "title": "Should I Buy Tesla Stock Now: How a Multi-Billion Dollar Software Opportunity is Emerging for TSLA",
-   "source": "Foreign Policy Journal",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdXVIcWZjVVZnM1cwdlhwNDU2enZBaVBfUy1RdXhBNF9kU1ljd1dnSTV4UmdpRzdwTm5PdlBZT3NTSE81ejJ1YkxFS1NId1p6NUxtRDhDQkEzVl9XekZSZFh3WnBhU2JKQlZXaGY4RXFGdE1UYTZLUnVPT2hZQmZLRlg0ZGQyN0J6S0xWWE9uaTEwQXAtenNNd21veHNIb0NZamllUlljUkNPVnlVaW55TUxEOU1qeVFHOVZIUGdPMUFyQ2VQZmp5SlJwLVRMYi1KaTBONjdTNTRlTjNYQ2xJ?oc=5",
-   "published": "2026-12-21T20:03:00+00:00"
-  },
-  {
-   "title": "Tesla Is Up 13% in a Week as FSD Wins in Europe and Draws a New Review in South Korea. What Will It Take to Get TSLA Stock Back to $450?",
-   "source": "The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOX2hnaTJnRzlBT25Wd2FsWVhGVTV5VkZCMDA1ZXR3M2FFT3ZubEdEajl0ai14emZyWXl3RFczZ05XMk92SWF6TTczclozNFN4ajk3OWZYd1BYZGZwTjVVVzVtM1VZdzVDRDFocWdlYnotMjFpY1ZYcmo4UTBVcVdCQktKTklMX2tRYnRQeEdoOFdHNTJ2NVEzN3Q4emJmWG1EcE5uZ21GaVpXdU9nVmt2bk1adXlwc1ZWVUp3UDNuN3QzYm00S2dKTHBpbHQ5RXZUdTFmRVN1eVFCOGUyUXJVV2ZuODVWVWpTODJEYUVYTGxpaUVJblh2eUhfNV9vUGxOaXFfRXBRSlVZRmF5NDFHSmFGNjlObTNnTDV6Nm8wM3d3WXA0RUNlaEZlcER3clJBSmpyemFwSmlaUQ?oc=5",
-   "published": "2026-12-21T19:35:12+00:00"
-  },
-  {
-   "title": "SpaceX and Elon Musk Donate Shares to 9.2 Million U.S. Kids",
-   "source": "Not a Tesla App",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb2VheURfWlUtVzNJOGdIUlpRdUY2N3RfUzNzdFpqRlhqNjFXVFVIbGRheHhUazRhd2pvRHVUckw3M1Q5cHVfNUlDcWl4YzhiUElnbV9GeklwbnAyLWthbU14TEV1TU1wc3dyRjc2Rll5blB3ZVJ3Tlo0LWNTWDNDNmcwbUdDcnZMNmVwS1Blb3VzT3B5Y2FBVGgxOA?oc=5",
-   "published": "2026-12-21T19:34:00+00:00"
-  },
-  {
-   "title": "Tesla: Even A Breakthrough In Autonomy May Not Be Enough (NASDAQ:TSLA)",
-   "source": "Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMzhtaU9aaEtfdGw5bHRpVHNXaU9vRGhwNll6T0RBaHpnVXV3ZkJ4T3F1MmVKOTM1cVUwM2JXbmtyWDgxNlh4dUlmVjUzdXFheWh1a25fSXV4QnRzWDJoOHhxLVcwNFdET2N3aXdxeHlVRk9IM25ucW5hUTZMcEQ2cE1XODM5V2lqMlZQUmxiQU9teE1XTElqMVAyRmk?oc=5",
-   "published": "2026-12-21T19:01:32+00:00"
-  },
-  {
-   "title": "Tesla Investor Ross Gerber Upgrades FSD Verdict: \u2018Pretty Good\u2019 Becomes \u2018Very Good\u2019",
-   "source": "Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZU1idEF1Z2d2T3AyU3RXSnBJWjFoRDV5a2RxNEdINUtVc0FzWUVqMkFVd2xlMU5PdHI0Z2tJVHROSVIycTM2MzhOR0lnUHpyS0FlSUItcl96aHcwWFFZT0pSVEhrcTZrS3ZIWERLMEQyQ0RNdUVuZExSWUpRNTFuOWpWR25fNmxjSUViSlFCeEstRHo1UGR1ODBjZDI2Z3FzSzE3RTVhcWd3ME82ZUtQUV9HcDlVdDhqZ1lGV3d3eF92QWRmdFpGODRfZi00VHhESjV2dGFyUmg?oc=5",
-   "published": "2026-12-21T18:45:44+00:00"
-  },
-  {
-   "title": "Let's See How Much Tesla Is Really Worth After The Failed SpaceX Merger (NASDAQ:TSLA)",
-   "source": "Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZVd0Um1BY09YSEpQOWZkSC1qSlBBS1B6dXAtVWNEYzc3NktIMFRWNFNNME5FQld0UTV1WTY3cFhpcDhsZjZKNl9IZEE1Z29hVmdfeHZWNFUwSFgySTE3WERuWDNxd25qVXRCOWpyVERFOW5nVjR0VldHaFZfSUh1WWNjU0o4c2FoNXgzOWRBdE9PTDkxZGZqckxhUWV5SmxrZHRRR0pXMTR6a3FoQzZDWg?oc=5",
-   "published": "2026-12-21T18:38:54+00:00"
-  }
- ],
+ "headlines": [],
  "health": {
-  "run_at": "2026-12-21T20:15:25+00:00",
+  "run_at": "2026-12-21T21:25:39+00:00",
   "session": {
    "date": "2026-12-21",
-   "bar": "provisional"
+   "bar": "final"
   },
   "sources": {
    "calendar:CPI": {
@@ -1376,7 +1339,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-21T20:08:21+00:00"
+    "as_of": "2026-12-21T21:14:01+00:00"
    },
    "earnings:TSLA": {
     "ok": false,
@@ -1384,124 +1347,91 @@
     "error": "yahoo: curl: (22) The requested URL returned error: 429; nasdaq: curl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)"
    },
    "fred:BAMLH0A0HYM2": {
-    "ok": false,
+    "ok": true,
     "core": true,
-    "error": "curl: (22) The requested URL returned error: 403"
+    "as_of": "2026-12-18"
    },
    "fred:DGS3MO": {
-    "ok": false,
+    "ok": true,
     "core": true,
-    "error": "curl: (22) The requested URL returned error: 403"
-   },
-   "history:GPIQ": {
-    "ok": false,
-    "core": true,
-    "error": "a context series was empty, so stored rows were not re-scored"
-   },
-   "history:GPIX": {
-    "ok": false,
-    "core": true,
-    "error": "a context series was empty, so stored rows were not re-scored"
+    "as_of": "2026-12-18"
    },
    "news:GPIQ": {
-    "ok": true,
+    "ok": false,
     "core": false,
-    "items": 6,
-    "as_of": "2026-12-21T19:52:33+00:00"
+    "error": "HTTPError: HTTP Error 503: Service Unavailable"
    },
    "news:GPIX": {
-    "ok": true,
+    "ok": false,
     "core": false,
-    "items": 6,
-    "as_of": "2026-12-21T20:02:45+00:00"
+    "error": "HTTPError: HTTP Error 503: Service Unavailable"
    },
    "news:TSLA": {
-    "ok": true,
+    "ok": false,
     "core": false,
-    "items": 6,
-    "as_of": "2026-12-21T20:03:00+00:00"
-   },
-   "signal:Credit stress (junk-bond spreads)": {
-    "ok": false,
-    "core": true,
-    "error": "curl: (22) The requested URL returned error: 403"
-   },
-   "signal:Payout vs safe cash": {
-    "ok": false,
-    "core": true,
-    "error": "ValueError: missing yield inputs"
+    "error": "HTTPError: HTTP Error 503: Service Unavailable"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-21"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-21"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-21T20:12Z"
+    "as_of": "2026-12-21T21:24Z"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-21"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-21"
    },
    "yahoo:TSLA": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-21"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
-    "as_of": "2026-12-21"
+    "bar": "prior_close",
+    "as_of": "2026-12-18"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-21"
    },
    "yahoo:^VXN": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-21"
    }
   },
   "degraded": [
    "calendar:CPI",
    "earnings:TSLA",
-   "fred:BAMLH0A0HYM2",
-   "fred:DGS3MO",
-   "history:GPIQ",
-   "history:GPIX",
-   "signal:Credit stress (junk-bond spreads)",
-   "signal:Payout vs safe cash"
+   "news:GPIQ",
+   "news:GPIX",
+   "news:TSLA"
   ],
-  "degraded_core": [
-   "fred:BAMLH0A0HYM2",
-   "fred:DGS3MO",
-   "history:GPIQ",
-   "history:GPIX",
-   "signal:Credit stress (junk-bond spreads)",
-   "signal:Payout vs safe cash"
-  ]
+  "degraded_core": []
  }
 }
