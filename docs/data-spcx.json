@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T21:25:45+00:00",
+ "generated_at": "2026-12-22T12:00:27+00:00",
  "rules_version": 4,
  "ticker": "SPCX",
  "asset": {
@@ -72,7 +72,7 @@
   },
   {
    "name": "Market backdrop (VIX & fear)",
-   "value": "VIX 17.4 (p48), F&G 40",
+   "value": "VIX 17.0 (p42), F&G 42",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -80,7 +80,7 @@
   },
   {
    "name": "Event calendar",
-   "value": "FOMC in 37d",
+   "value": "FOMC in 36d",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -952,7 +952,7 @@
  },
  "fomc": {
   "next": "2027-01-27",
-  "days_until": 37,
+  "days_until": 36,
   "imminent": false
  },
  "cpi": {
@@ -980,7 +980,7 @@
  },
  "headlines": [],
  "health": {
-  "run_at": "2026-12-21T21:25:54+00:00",
+  "run_at": "2026-12-22T12:00:27+00:00",
   "session": {
    "date": "2026-12-21",
    "bar": "final"
@@ -999,7 +999,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-21T21:14:01+00:00"
+    "as_of": "2026-12-22T11:40:31+00:00"
    },
    "earnings:SPCX": {
     "ok": false,
@@ -1022,24 +1022,27 @@
     "as_of": "2026-12-18"
    },
    "news:GPIQ": {
-    "ok": false,
+    "ok": true,
     "core": false,
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    "items": 6,
+    "as_of": "2026-12-22T11:35:00+00:00"
    },
    "news:GPIX": {
-    "ok": false,
+    "ok": true,
     "core": false,
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    "items": 6,
+    "as_of": "2026-12-22T11:25:56+00:00"
    },
    "news:SPCX": {
     "ok": false,
     "core": false,
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    "error": "no headlines returned"
    },
    "news:TSLA": {
-    "ok": false,
+    "ok": true,
     "core": false,
-    "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    "items": 6,
+    "as_of": "2026-12-22T11:53:34+00:00"
    },
    "yahoo:GPIQ": {
     "ok": true,
@@ -1056,7 +1059,7 @@
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-21T21:24Z"
+    "as_of": "2026-12-22T12:00Z"
    },
    "yahoo:QQQ": {
     "ok": true,
@@ -1086,7 +1089,7 @@
     "ok": true,
     "core": true,
     "bar": "prior_close",
-    "as_of": "2026-12-18"
+    "as_of": "2026-12-21"
    },
    "yahoo:^VIX3M": {
     "ok": true,
@@ -1105,10 +1108,7 @@
    "calendar:CPI",
    "earnings:SPCX",
    "earnings:TSLA",
-   "news:GPIQ",
-   "news:GPIX",
-   "news:SPCX",
-   "news:TSLA"
+   "news:SPCX"
   ],
   "degraded_core": []
  }
