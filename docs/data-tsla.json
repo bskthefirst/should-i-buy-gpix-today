@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-22T20:10:22+00:00",
+ "generated_at": "2026-12-22T22:30:39+00:00",
  "rules_version": 4,
  "ticker": "TSLA",
  "asset": {
   "kind": "stock",
   "name": "Tesla",
   "ipo": null,
-  "sessions": 1003,
+  "sessions": 1002,
   "too_young": false,
   "validated": true,
   "evidence": "own"
  },
  "verdict": {
-  "label": "No edge either way",
-  "summary": "None of the scored TSLA conditions are present. Unlike the index funds, this page can't add \"any day is fine\": that logic was proven on diversified indexes, not single companies.",
-  "tone": "neutral",
-  "score": 0.0,
-  "score100": 50,
+  "label": "Worse-than-average zone",
+  "summary": "TSLA sits in its 10-20% drawdown band - the falling knife. This is the one zone in this whole project with era-robust evidence of below-average forward returns: single names in mid-drawdown tend to keep drifting, not bounce. Nothing here says sell; it says this specific dip has historically kept dipping.",
+  "tone": "caution",
+  "score": -1.5,
+  "score100": 41,
   "weights_max": 4.5
  },
  "meter": {
@@ -72,13 +72,13 @@
   },
   {
    "name": "Distance from 52-week high",
-   "value": "20.0%",
-   "score": 0.0,
-   "weight": 1.0,
-   "lean": "neutral",
-   "note": "A 20-35% drawdown - past the falling-knife band, short of deep value. 16 years of history show no reliable edge either way in this no-man's-land.",
+   "value": "19.8%",
+   "score": -1.5,
+   "weight": -1.5,
+   "lean": "bad",
+   "note": "TSLA sits 19.8% below its 52-week high - the falling-knife band (10-20% down). The one zone in this entire project with era-robust evidence of BELOW-average forward returns (negative in every era, t=-2.6 next-day, t=-1.9 monthly). Single names in mid-drawdown lean momentum, not mean-reversion. Weight -1.5.",
    "viz": {
-    "pos": 40.0,
+    "pos": 39.6,
     "labels": [
      "at the high",
      "\u221250%"
@@ -112,7 +112,7 @@
   },
   {
    "name": "Market backdrop (VIX & fear)",
-   "value": "VIX 17.6 (p51), F&G 43",
+   "value": "VIX 17.4 (p47), F&G 44",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -128,15 +128,15 @@
   }
  ],
  "fund": {
-  "price": 390.785,
+  "price": 392.16,
   "as_of": "2026-12-22",
-  "bar": "provisional",
-  "day_change_pct": -0.19,
-  "sma50": 382.04,
-  "sma200": 379.01,
+  "bar": "final",
+  "day_change_pct": 0.16,
+  "sma50": 382.07,
+  "sma200": 379.02,
   "high52w": 488.73,
   "high_label": "52-week high",
-  "drawdown_pct": 20.0,
+  "drawdown_pct": 19.8,
   "series": [
    {
     "d": "2026-04-08",
@@ -1214,17 +1214,17 @@
    },
    {
     "d": "2026-12-22",
-    "c": 390.785,
-    "t": "neutral",
-    "s": 50
+    "c": 392.16,
+    "t": "caution",
+    "s": 41
    }
   ]
  },
  "flips": [
   {
-   "label": "Short-term pullback",
+   "label": "Exiting the knife zone",
    "direction": 1,
-   "text": "TSLA has fallen 2 straight sessions - one more down close = pullback signal (+6 pts)"
+   "text": "TSLA at $439.86 (+12.2% from here) climbs out of the falling-knife band (+9 pts)"
   },
   {
    "label": "Top-decile volatility",
@@ -1235,14 +1235,14 @@
  "report_card": {
   "horizon_days": 21,
   "start": "2023-10-27",
-  "end": "2026-12-21",
-  "days_total": 790,
+  "end": "2026-12-22",
+  "days_total": 791,
   "backfilled_days": 707,
   "fg_coverage_start": "2025-12-22",
   "baseline": {
-   "n": 769,
-   "avg_pct": 2.69,
-   "median_pct": 0.95
+   "n": 770,
+   "avg_pct": 2.7,
+   "median_pct": 0.97
   },
   "bands": [
    {
@@ -1255,9 +1255,9 @@
    {
     "tone": "ok",
     "label": "Mild tailwind (score 56\u201368)",
-    "n": 181,
-    "avg_pct": 9.01,
-    "median_pct": 5.53
+    "n": 182,
+    "avg_pct": 9.03,
+    "median_pct": 5.56
    },
    {
     "tone": "neutral",
@@ -1277,13 +1277,13 @@
  },
  "income": {
   "ttm_yield_pct": null,
-  "tbill_3mo": 4.42
+  "tbill_3mo": 4.45
  },
  "distributions": null,
  "underlying": {
   "symbol": "TSLA",
-  "price": 390.785,
-  "sma200": 379.01,
+  "price": 392.16,
+  "sma200": 379.02,
   "above_200d": true
  },
  "vol": {
@@ -1305,62 +1305,62 @@
   "estimate": false
  },
  "backtest": {
-  "start": "2022-12-22",
+  "start": "2022-12-23",
   "end": "2026-12-22",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 21000.0,
-  "dca_value": 31175.24,
-  "dca_return_pct": 48.45,
-  "dip_value": 31175.63,
-  "dip_return_pct": 48.46,
+  "dca_value": 31290.52,
+  "dca_return_pct": 49.0,
+  "dip_value": 31287.86,
+  "dip_return_pct": 48.99,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 202,
-  "winner": "dip"
+  "winner": "dca"
  },
  "headlines": [
+  {
+   "title": "Tesla, Inc. : Buy rating from RBC",
+   "source": "www.marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdTBQZXMwWG1vcXJzeG9UOVpDQzMwZUwtb1JGSjJlYWZoNC10eVo2SEdoYm0zMFlGYW5VWnctNHB4NldNaHlVUTlqWVIxakgtVkMteFhGMkdFVE40d3lVdVRwZjBiMFpDMERsWE4wYzBPRjMzaHZLTTdJcTM4NURQM3A5T3FrVGlBWlE?oc=5",
+   "published": "2026-12-22T22:03:30+00:00"
+  },
+  {
+   "title": "Is Rivian the Next Tesla -- or the Next Lucid? 1 Number Will Decide.",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaEhDNDlXeFRlcFE1anRhNU5Mcy0yckdRYWw0S2cxWFFkWTVuSVRvcU0xWlhPYWNjdHBSXzUyWUZFUlNDUmpYUnZ3X2JCNFRCUjVhUkw1aEZtNk5QU3FYSkJWZHlkeDBtRHgyNk9obmdwcHpsWHhwQW55ekFQQUNlN2FIT0xFX0NfbjZtdQ?oc=5",
+   "published": "2026-12-22T21:50:00+00:00"
+  },
+  {
+   "title": "Former Hedge Fund Manager Removes Tesla Stock From \u2018Stinky Six\u2019 List After Robotaxi Ride: \u2018I Felt Like I",
+   "source": "Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOdzBMa1RuUWlFZDM5eW1sb2RmYmgxeDFxTUdqZTNPbHFKczRzYVNEVmtjam5zWldNQl9wX0NmMWJVa2RFQXFYaDFaM3hmVVRKNEozY0pfak1DUkZKWllNNkh3UHNuNnRaTjZmYzNMNUt5QlJIRU5XdDFPQ0F3ajB0WTBKQzgteTBRQkkycGJRc3YyX0wwMlYyLWp2eHNxbFVFbmJZa00wVm4wU3haWmVoamxlSnluOXVlLVhYT0NlNXBmeTIyTVVZYlRKaDRwZUt4dXQwTXZmNGRMTG54RUM3dXdyTF81c0dMNUN6R010RGJhbHNRbWdsYkREZ0c?oc=5",
+   "published": "2026-12-22T20:52:11+00:00"
+  },
+  {
+   "title": "Former Hedge Fund Manager Removes Tesla Stock From \u2018Stinky Six\u2019 List After Robotaxi Ride: \u2018I Felt Like I Saw the Future\u2019",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNUm1fektjSG5oeF9RS0RUblFQaUdnbGdoWXNGNTdVXzZLSzN3T1h1YXZyRmZnZnFyNjNBRTdlbEF0TVU0SC05QUVIamNPZ2JhdkVNRFR1ZExDaEhxMEppU293VEttTUZOU2M0SlYwZmdSeE01RFkwd2o0VC13eGotNlZNaFVPVGJxSVl0ZGUydUh1c1hOZjFiUFcxXzZhUnVZYTVFSHdidkFJN081Q2ljSnk1TlJnTWdiV1BMT1VWYzZNVUwzNGh2RzRkUVdfV2R1NnZMSV9ZNjZtdGFCRUdPTko5aGtYZWVNdVc1eHBLMGdCMERNSjRkNlRZb3ZBaTdVcXEwUg?oc=5",
+   "published": "2026-12-22T20:52:11+00:00"
+  },
+  {
+   "title": "Tesla Stock (TSLA) Price Target Raised at Piper Sandler. Here\u2019s What\u2019s Driving the Optimism",
+   "source": "TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUTlJLXJMNWdUMmNqaGpuSW5Ta0kyTFR0dlY3S1NvMWw5bzZTQ2N0WnFfMEVkSHNNaFFYTF9MU2FhSVJ3NE9iY2pUTEw1S2RYVnlQYzQ1QmE0MlVuSnJyeGt0bW5ySENBV0hfYVFObG1IU2RkV1BjRVNicENVRkM1QXdpMmt5NTFKU3k5clBCX0otMEpUQlkxdlNMOTkycTFSMzZiOFZNd2lhX2thRnVEd01qWEtVZDg?oc=5",
+   "published": "2026-12-22T20:25:58+00:00"
+  },
   {
    "title": "Prediction: These Will Be SpaceX's and Tesla's Stock Prices by Year-End 2027 (Hint: Only 1 Is a Buy)",
    "source": "The Motley Fool",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOblZpaURtTEd0empUVXBacXkxbGZyNEp2M3pPZjV5cExPVDQ1LWN3bWZTTERiV1RKVG0xVGkyWDJFVzhDeWNCQUU0WkdCeTNwSnlyN2FVUlBOMmk1QVlNTG51T0RKUmdKNUtaUHZMVTZ1T0pSNmR1R3l3SVU5dzJQaEpiYTdtSlZoaVZfNFpjY0tFcmZfWDZGNWREWGd3UUh4Z3ZSRy1iLWNXZW1lMktOV2pyWVd2allHS2lSOTVoelhJYXlUU0N4M1BqMk5BWFFGZnpn?oc=5",
    "published": "2026-12-22T19:22:01+00:00"
-  },
-  {
-   "title": "Flight 16 Starship Catch: Live Updates and Live Streams",
-   "source": "Tesla Oracle",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV0Vqak9JNFJrMTFYMjhLOHBRdlRYTk1TWHB2MVZ1QXlsdlR3MGNfcWhFWUN5U1g2eFJtZFR0VG51a0dBUEFwdE9GR0xtOVp1X2FSYkxWLXdJWHBJbnJPSnVrZ1pDOFY0VzF0Rzh0V1RtQnYwamJLTFR0U3kzQmEzVzVVWWxmUkhMcExLMFV1NHJBSUE1MzZ5ckZB?oc=5",
-   "published": "2026-12-22T19:20:52+00:00"
-  },
-  {
-   "title": "Is Tesla stock drawing the attention of more traders and investors?",
-   "source": "Tifton Gazette",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOblNDSHRMajFqUVFib0l4eU9jVkFOQzVRd3E5Y25PMWh0cDlkaDBLZ0RBQXJ2LU9KalFteVlhZHJjWlpHa2cyWU9QWmNRSVhqMko2TXBOWmFQSl8yTDRhUGN2alhGUzlMeEhHdGdLNkJqWFRsVjdhRDJwN2g1bzhlV0NMUWltRk1wVjdoejZBM0JsM0pvNEVpRWxZY0dBWU1iWFQ0R0Y2NnE5T00xMEpV?oc=5",
-   "published": "2026-12-22T19:18:25+00:00"
-  },
-  {
-   "title": "Tesla exclusion from Manitoba EV rebate driven by anger toward Elon Musk, company lawyer tells court",
-   "source": "CBC",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVjFxZzFpMTZrVy1kaU9yTWpMMkRBY2ZMdGs2SUxPMGdKUHlBamxEUk1adkZ0RFVPZDUwaDF3OEF0b29yWHJSZ0R0aDFkbERlRWIwVHRFemRnR2l4VlI3R1VQN3N2SWhZNk5KdUFyYVJXOU1FZmI4Wi1iSGdSYXBvXw?oc=5",
-   "published": "2026-12-22T19:10:06+00:00"
-  },
-  {
-   "title": "In 2026, Elon Musk Made More Than Anyone In The World",
-   "source": "24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLUMzaXFDR1RsY3Z2ejhyYnh1bF9OaDZ1Y2ltNDk2MTc3MjByVjVTWEp3TDJSakg1azFnVkJpUjNkb3NEYlVJOWNCaFExTC03U0VpTG1Gc3J6dmM1aHBxYnd4a0Mwb3NxRHAwRlRLeUdFRWxnT0VaU0xaektnNGhMNVFJemlaWTc4SndPNDdqSy1XTlBaUzJmdnZuVUY?oc=5",
-   "published": "2026-12-22T18:13:00+00:00"
-  },
-  {
-   "title": "Tesla strengthens its global presence and Musk confirms the Model Y's sales leadership",
-   "source": "\u0627\u0644\u0645\u062a\u062f\u0627\u0648\u0644 \u0627\u0644\u0639\u0631\u0628\u064a",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSk5wWGNheklxWW1rWnQ2anRJWk9nQkFYNXJoWHhlZFpIcWRRalVhN1Y5M1Atc1ktTzJHRTZzMFVaZGNTbmVZdkF6NjBKdWpnZUJwT05Bdk0tVDl3OXp5ODVpOHlVVElfSllLNkkxMmgwa3Q4WW54bzV1aXk4SkRuZkpwa3JTTm5vSHpBMERoSWdhZFdLekVjaHEyRDllUmNUSHlZcWctS3RCc2x5ZklMdnRNcWpNSUhLVjhnZTNwXzFMYllYd21kWDgzOERwMEQwdDZLRXlDdzFUZw?oc=5",
-   "published": "2026-12-22T18:08:50+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-22T20:10:22+00:00",
+  "run_at": "2026-12-22T22:30:40+00:00",
   "session": {
    "date": "2026-12-22",
-   "bar": "provisional"
+   "bar": "final"
   },
   "sources": {
    "calendar:CPI": {
@@ -1376,7 +1376,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-22T20:06:21+00:00"
+    "as_of": "2026-12-22T22:11:31+00:00"
    },
    "earnings:TSLA": {
     "ok": false,
@@ -1391,78 +1391,78 @@
    "fred:DGS3MO": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-18"
+    "as_of": "2026-12-21"
    },
    "news:GPIQ": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-22T20:04:11+00:00"
+    "as_of": "2026-12-22T22:20:01+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-22T20:00:03+00:00"
+    "as_of": "2026-12-22T22:25:56+00:00"
    },
    "news:TSLA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-22T19:22:01+00:00"
+    "as_of": "2026-12-22T22:03:30+00:00"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-22"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-22"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-22T20:10Z"
+    "as_of": "2026-12-22T22:30Z"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-22"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-22"
    },
    "yahoo:TSLA": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-22"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-21"
+    "as_of": "2026-12-22"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-21"
+    "as_of": "2026-12-22"
    },
    "yahoo:^VXN": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-21"
+    "as_of": "2026-12-22"
    }
   },
   "degraded": [
