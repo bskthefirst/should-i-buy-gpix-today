@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-22T22:31:00+00:00",
+ "generated_at": "2026-12-23T12:00:44+00:00",
  "rules_version": 4,
  "ticker": "GOOG",
  "asset": {
   "kind": "stock",
   "name": "Alphabet",
   "ipo": null,
-  "sessions": 1002,
+  "sessions": 1001,
   "too_young": false,
   "validated": true,
   "evidence": "tsla_framework"
@@ -49,13 +49,13 @@
   },
   {
    "name": "Realized volatility vs its past year",
-   "value": "40% ann. (p74)",
+   "value": "45% ann. (p85)",
    "score": 0.0,
    "weight": 1.5,
    "lean": "good",
    "note": "Realized volatility elevated vs GOOG's own past year. Only the top decile scores, but the direction of the evidence says turbulent tapes have been better entries.",
    "viz": {
-    "pos": 74.2,
+    "pos": 85.3,
     "labels": [
      "quiet year",
      "p90+ scores"
@@ -112,7 +112,7 @@
   },
   {
    "name": "Market backdrop (VIX & fear)",
-   "value": "VIX 17.4 (p47), F&G 44",
+   "value": "VIX 17.0 (p42), F&G 44",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -120,7 +120,7 @@
   },
   {
    "name": "Event calendar",
-   "value": "FOMC in 36d",
+   "value": "FOMC in 35d",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -128,16 +128,22 @@
   }
  ],
  "fund": {
-  "price": 286.02,
-  "as_of": "2026-12-22",
+  "price": 285.87,
+  "as_of": "2026-12-21",
   "bar": "final",
-  "day_change_pct": 0.05,
-  "sma50": 291.94,
-  "sma200": 331.54,
+  "day_change_pct": 2.61,
+  "sma50": 293.2,
+  "sma200": 331.64,
   "high52w": 399.04,
   "high_label": "52-week high",
-  "drawdown_pct": 28.3,
+  "drawdown_pct": 28.4,
   "series": [
+   {
+    "d": "2026-04-07",
+    "c": 303.93,
+    "t": "caution",
+    "s": 41
+   },
    {
     "d": "2026-04-08",
     "c": 314.74,
@@ -1211,12 +1217,6 @@
     "c": 285.87,
     "t": "neutral",
     "s": 50
-   },
-   {
-    "d": "2026-12-22",
-    "c": 286.02,
-    "t": "neutral",
-    "s": 50
    }
   ]
  },
@@ -1224,7 +1224,7 @@
   {
    "label": "Top-decile volatility",
    "direction": 1,
-   "text": "20-day realized vol above 49% annualized (now 40%) = top decile of its year (+9 pts)"
+   "text": "20-day realized vol above 49% annualized (now 45%) = top decile of its year (+9 pts)"
   }
  ],
  "report_card": {
@@ -1233,7 +1233,7 @@
   "end": "2026-12-22",
   "days_total": 791,
   "backfilled_days": 711,
-  "fg_coverage_start": "2025-12-22",
+  "fg_coverage_start": "2025-12-23",
   "baseline": {
    "n": 770,
    "avg_pct": 2.45,
@@ -1271,7 +1271,7 @@
   ]
  },
  "income": {
-  "ttm_yield_pct": 0.3776,
+  "ttm_yield_pct": 0.3043,
   "tbill_3mo": 4.45
  },
  "distributions": {
@@ -1321,7 +1321,7 @@
     "amount": 0.22
    }
   ],
-  "ttm_sum": 1.08,
+  "ttm_sum": 0.87,
   "last_ex": "2026-12-07",
   "last_amount": 0.22,
   "next_ex_estimate": "2027-03-08",
@@ -1335,17 +1335,17 @@
  },
  "underlying": {
   "symbol": "GOOG",
-  "price": 286.02,
-  "sma200": 331.54,
+  "price": 285.87,
+  "sma200": 331.64,
   "above_200d": false
  },
  "vol": {
   "index": "20d realized",
-  "level": 40.4
+  "level": 45.0
  },
  "fomc": {
   "next": "2027-01-27",
-  "days_until": 36,
+  "days_until": 35,
   "imminent": false
  },
  "cpi": {
@@ -1359,23 +1359,60 @@
  },
  "backtest": {
   "start": "2022-12-23",
-  "end": "2026-12-22",
+  "end": "2026-12-21",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 21000.0,
-  "dca_value": 34756.63,
-  "dca_return_pct": 65.51,
-  "dip_value": 34796.35,
-  "dip_return_pct": 65.7,
+  "dca_value": 34738.4,
+  "dca_return_pct": 65.42,
+  "dip_value": 34778.1,
+  "dip_return_pct": 65.61,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 162,
   "winner": "dip"
  },
- "headlines": [],
+ "headlines": [
+  {
+   "title": "When is Santa landing in Delaware? NORAD, Google, Life360 are tracking",
+   "source": "Delawareonline.com",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOaXBEUUlxX19TYklzVHJSZ1Nucjh6aTVzWUVObHExUUp6SndMTFFoYnR3NWYtWS1aNG1qY0U5Zk12SVNHeTQxX1VBOGdMNjkwUjJ3b1o5LVFmMzdYNXlmMzZELVRMeThvZnNKMXNxMEJrS1BjQzNzTFZkZXdtWnVpY010NG9kU1Q0UFNPTDNOMk1XM1ZlTzZSVlRWWG5vaFpBUHRUalVqY0tLakNIUXBzM3h1LXZuc0FsOElwZ0Jfdzd3NG5iYVBlU3ZVcVJwdEtWbnFxUkhXdU0?oc=5",
+   "published": "2026-12-23T11:45:00+00:00"
+  },
+  {
+   "title": "Gemini\u2019s new Google Messages integration can search and summarize your texts",
+   "source": "Android Authority",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObHMtVmlIT3ViNkRseU5fdXNpanE5TFZTeDhnUzcxOFozNDlLODBBd2l0UXlBY1RZSGtHdTI5MHRHMWJYVTRDTjBELXVycDhiRDNIVEREVVF5Ty03WGt1TkgtUkVxTFN0N21KTmJUWUpGUEpxQlRKMWVtbkpVNkVsU1RCSk1lSGY5VEVVc1ljWWo0RUZONEE?oc=5",
+   "published": "2026-12-23T11:32:00+00:00"
+  },
+  {
+   "title": "Google's most boring phone is suddenly its most exciting - How-To Geek",
+   "source": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVnZIT3l2ZjNKNmRZTE1vdDJNNlJGZzI4MUtFNmhOUjRlZHVtTzU5dGticVhxM0J1R0tENHdzNzRoM1NteEEwcEFXMjBvM05wM252YVJZLTM0ZTFuVkJ1YV9QQ0pxT0NNSkV3ZTd6ckY2bEszRFZnLWk2NE1KLUtXa3lyWjBaTTU3OHc?oc=5",
+   "published": "2026-12-23T11:30:15+00:00"
+  },
+  {
+   "title": "Italian Competition Authority investigates Google and Microsoft",
+   "source": "Digital Watch Observatory",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBQU2RKZWl4R1l4eVZOLW5kSlJsN0tIZEpEdzZPYWo4MHk1VTdKZU5OZ216SHEyVWFRdnJ5aExnSXppbmhIbFUxMEdMWkNFbmoyTTU1b3gyVWJVSU9SSVdRY1NuSEdmOTAyQUVyYU90d3Q4U2x0aVE?oc=5",
+   "published": "2026-12-23T11:29:04+00:00"
+  },
+  {
+   "title": "ETFs Are Net Sellers of Alphabet (GOOG) on Dec. 21",
+   "source": "GuruFocus",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbE90S2oyOS01d3FSdGFxbzcyY2hEc3Q1LTZiZ0tBR01EZ0VBeWFXb211S3NsVThRVkwtSFdjbUlDNFU1VFZzTlZsdnlpYWpMM2NhZ1JEdG40Nzd4MjZ4ejktcGdQRFBvRFlMVFdqV0hCTVpQSVZOeDM0dEk2cjZKT2FpazYzSkgwaXZWWnFtbw?oc=5",
+   "published": "2026-12-23T11:26:11+00:00"
+  },
+  {
+   "title": "ETFs Are Net Sellers of Alphabet (GOOGL) on Monday",
+   "source": "GuruFocus",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbjRsTjRUYUtnaVF2SzA1azZLUTlvWlIyNnczdVhuejVRQTBDX1FIOGJkVlRkSFlsbTNPTFM0WjVJcUF1M1lBalA2ampQQmJ4cm12LUJ2MDk4RXhfVTlQRG9KajBIVk9ybmJ6M2ZtUk9USmFJY0JfX0p6REdRbmdheWlVMnNWUUZNTGhwbkJQVDI?oc=5",
+   "published": "2026-12-23T11:26:11+00:00"
+  }
+ ],
  "health": {
-  "run_at": "2026-12-22T22:31:01+00:00",
+  "run_at": "2026-12-23T12:00:45+00:00",
   "session": {
-   "date": "2026-12-22",
+   "date": "2026-12-21",
    "bar": "final"
   },
   "sources": {
@@ -1392,7 +1429,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-22T22:11:31+00:00"
+    "as_of": "2026-12-23T11:43:16+00:00"
    },
    "earnings:GOOG": {
     "ok": false,
@@ -1425,110 +1462,111 @@
     "as_of": "2026-12-21"
    },
    "news:GOOG": {
-    "ok": false,
+    "ok": true,
     "core": false,
-    "error": "HTTPError: HTTP Error 429: Too Many Requests"
+    "items": 6,
+    "as_of": "2026-12-23T11:45:00+00:00"
    },
    "news:GPIQ": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-22T22:20:01+00:00"
+    "as_of": "2026-12-23T11:42:48+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-22T22:25:56+00:00"
+    "as_of": "2026-12-23T11:41:36+00:00"
    },
    "news:NVDA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-22T22:20:02+00:00"
+    "as_of": "2026-12-23T11:46:05+00:00"
    },
    "news:SPCX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-22T22:18:00+00:00"
+    "as_of": "2026-12-23T11:45:02+00:00"
    },
    "news:TSLA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-22T22:03:30+00:00"
+    "as_of": "2026-12-23T11:17:43+00:00"
    },
    "yahoo:GOOG": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-22"
+    "as_of": "2026-12-21"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-22"
+    "as_of": "2026-12-21"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-22"
+    "as_of": "2026-12-21"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-22T22:30Z"
+    "as_of": "2026-12-23T12:00Z"
    },
    "yahoo:NVDA": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-22"
+    "as_of": "2026-12-21"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-22"
+    "as_of": "2026-12-21"
    },
    "yahoo:SPCX": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-22"
+    "as_of": "2026-12-21"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-22"
+    "as_of": "2026-12-21"
    },
    "yahoo:TSLA": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-22"
+    "as_of": "2026-12-21"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-22"
+    "bar": "prior_close",
+    "as_of": "2026-12-21"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-22"
+    "as_of": "2026-12-21"
    },
    "yahoo:^VXN": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-22"
+    "as_of": "2026-12-21"
    }
   },
   "degraded": [
@@ -1536,8 +1574,7 @@
    "earnings:GOOG",
    "earnings:NVDA",
    "earnings:SPCX",
-   "earnings:TSLA",
-   "news:GOOG"
+   "earnings:TSLA"
   ],
   "degraded_core": []
  }

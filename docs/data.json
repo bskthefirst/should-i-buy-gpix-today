@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:30:31+00:00",
+ "generated_at": "2026-12-23T12:00:15+00:00",
  "rules_version": 4,
  "ticker": "GPIX",
  "verdict": {
@@ -17,13 +17,13 @@
  "signals": [
   {
    "name": "VIX vs its own past year",
-   "value": "17.4 (p47)",
+   "value": "17.0 (p42)",
    "score": 0.0,
    "weight": 1.5,
    "lean": "neutral",
    "note": "S&P 500 volatility mid-range for the past year. Premiums ordinary.",
    "viz": {
-    "pos": 47.1,
+    "pos": 41.9,
     "labels": [
      "calm year",
      "p90+ scores"
@@ -40,13 +40,13 @@
   },
   {
    "name": "VIX term structure (1mo/3mo)",
-   "value": "0.86",
+   "value": "0.85",
    "score": 0.0,
    "weight": 1.0,
    "lean": "neutral",
    "note": "Normal upward-sloping VIX curve. No unusual near-term fear.",
    "viz": {
-    "pos": 40.5,
+    "pos": 38.7,
     "labels": [
      "0.70 calm",
      "1.10 panic"
@@ -63,13 +63,13 @@
   },
   {
    "name": "Are call-sellers overpaid?",
-   "value": "-3.5 pts",
+   "value": "-9.3 pts",
    "score": 0,
    "weight": 0,
    "lean": "bad",
    "note": "Realized S&P 500 swings exceed what options are pricing - call selling underpaid in this tape. A read only: the scored versions of this gap era-flipped in the audits.",
    "viz": {
-    "pos": 4.4,
+    "pos": 0.0,
     "labels": [
      "underpaid \u22124",
      "overpaid +8"
@@ -90,13 +90,13 @@
   },
   {
    "name": "Discount from 52-week high",
-   "value": "5.0%",
+   "value": "4.6%",
    "score": 1.5,
    "weight": 1.5,
    "lean": "good",
    "note": "A real 3%+ discount from the 52-week high - measured with distributions reinvested, so payouts don't masquerade as discounts. The one discount band that held up in both audits (+0.7-0.9pt over the next month, hence its 1.5 weight).",
    "viz": {
-    "pos": 50.0,
+    "pos": 46.0,
     "labels": [
      "at the high",
      "\u221210%"
@@ -121,13 +121,13 @@
   },
   {
    "name": "GPIX vs 50-day average",
-   "value": "-0.9%",
+   "value": "-0.6%",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
    "note": "Below its 50-day average (distributions reinvested). Shown for the curious - the audits found no predictive value either way in this line, so the read is a firm neutral.",
    "viz": {
-    "pos": 42.5,
+    "pos": 45.0,
     "labels": [
      "\u22126%",
      "+6%"
@@ -173,7 +173,7 @@
    "lean": "neutral",
    "note": "GPIX yields comfortably more than cash - the normal state of affairs.",
    "viz": {
-    "pos": 42.5,
+    "pos": 42.2,
     "labels": [
      "no edge over cash",
      "+10 pts"
@@ -200,7 +200,7 @@
    "lean": "good",
    "note": "Fear is the dominant mood - a mild contrarian positive, though short of the <=25 extreme that scores.",
    "viz": {
-    "pos": 44.1,
+    "pos": 44.0,
     "labels": [
      "extreme fear",
      "extreme greed"
@@ -222,7 +222,7 @@
   },
   {
    "name": "Event calendar",
-   "value": "FOMC in 36d",
+   "value": "FOMC in 35d",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -230,15 +230,21 @@
   }
  ],
  "fund": {
-  "price": 52.88,
-  "as_of": "2026-12-22",
+  "price": 53.07,
+  "as_of": "2026-12-21",
   "bar": "final",
-  "day_change_pct": -0.36,
-  "sma50": 53.72,
-  "sma200": 54.35,
+  "day_change_pct": 0.57,
+  "sma50": 53.79,
+  "sma200": 54.34,
   "high52w": 56.67,
-  "drawdown_pct": 6.7,
+  "drawdown_pct": 6.4,
   "series": [
+   {
+    "d": "2026-04-07",
+    "c": 50.32,
+    "t": "good",
+    "s": 81
+   },
    {
     "d": "2026-04-08",
     "c": 51.44,
@@ -1312,12 +1318,6 @@
     "c": 53.07,
     "t": "ok",
     "s": 59
-   },
-   {
-    "d": "2026-12-22",
-    "c": 52.88,
-    "t": "ok",
-    "s": 59
    }
   ]
  },
@@ -1325,7 +1325,7 @@
   {
    "label": "VIX curve inversion",
    "direction": 1,
-   "text": "VIX/VIX3M ratio at 1.00 (now 0.86) = inverted vol curve, genuine panic (+6 pts)"
+   "text": "VIX/VIX3M ratio at 1.00 (now 0.85) = inverted vol curve, genuine panic (+6 pts)"
   },
   {
    "label": "Extreme fear",
@@ -1340,7 +1340,7 @@
   {
    "label": "Top-decile premiums",
    "direction": 1,
-   "text": "VIX above 24.9 (now 17.4) = top decile of its past year (+9 pts)"
+   "text": "VIX above 24.9 (now 17.0) = top decile of its past year (+9 pts)"
   }
  ],
  "report_card": {
@@ -1349,10 +1349,10 @@
   "end": "2026-12-22",
   "days_total": 791,
   "backfilled_days": 706,
-  "fg_coverage_start": "2025-12-22",
+  "fg_coverage_start": "2025-12-23",
   "baseline": {
    "n": 770,
-   "avg_pct": 1.41,
+   "avg_pct": 1.4,
    "median_pct": 1.83
   },
   "bands": [
@@ -1360,7 +1360,7 @@
     "tone": "good",
     "label": "Better-than-usual entry (score \u2265 69)",
     "n": 79,
-    "avg_pct": 3.39,
+    "avg_pct": 3.38,
     "median_pct": 4.04
    },
    {
@@ -1380,12 +1380,12 @@
   ]
  },
  "income": {
-  "ttm_yield_pct": 8.7,
+  "ttm_yield_pct": 8.67,
   "tbill_3mo": 4.45
  },
  "fx": {
-  "usd_krw": 1336.79,
-  "as_of": "2026-12-22T22:30Z"
+  "usd_krw": 1338.71,
+  "as_of": "2026-12-23T12:00Z"
  },
  "distributions": {
   "history": [
@@ -1508,17 +1508,17 @@
  },
  "underlying": {
   "symbol": "SPY",
-  "price": 728.7,
-  "sma200": 736.43,
+  "price": 731.48,
+  "sma200": 736.18,
   "above_200d": false
  },
  "vol": {
   "index": "VIX",
-  "level": 17.35
+  "level": 17.0
  },
  "fomc": {
   "next": "2027-01-27",
-  "days_until": 36,
+  "days_until": 35,
   "imminent": false
  },
  "cpi": {
@@ -1527,60 +1527,60 @@
  },
  "backtest": {
   "start": "2023-10-27",
-  "end": "2026-12-22",
+  "end": "2026-12-21",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 16600.0,
-  "dca_value": 20448.7,
-  "dca_return_pct": 23.18,
-  "dip_value": 20302.88,
-  "dip_return_pct": 22.31,
+  "dca_value": 20522.17,
+  "dca_return_pct": 23.63,
+  "dip_value": 20375.83,
+  "dip_return_pct": 22.75,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 39,
   "winner": "dca"
  },
  "headlines": [
   {
-   "title": "Euro barely moves ahead of US inflation and Christmas",
+   "title": "United States Dollar Index regains ground ahead of US PCE inflation data",
    "source": "FXStreet",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdFlsUGJ2bHhsb05sQnQwYlFCQ2hCblVFdWJOTm5TTDRaWnl0MGo5WmJuWTd2WWRUSHJDN1hlMDlpOUV4WVE2c3lWQnZKRjBLLW9rQ1k1SEpnMzEyR3YtYzZfU0NPVVZTeWk0MHdpcTZEQWZmZHlBWmFWb3BjcVZuU0JYdzdYc3E5a0VVeEctMEhJT3dFNVVyNm5Tdko?oc=5",
-   "published": "2026-12-22T22:25:56+00:00"
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaUdKZlNSUGZmdFp4YXc5c2w3R2dGWnN2cDJlQ1JnTnRwTmU1VDNDNWRBSVhIOGVKbW9Xa1ZvM1NZeVNiTkZ4R1YtZzFKdkJGdHlvLVUzYVBBYXdoc1g4bkJOYzNJUWVvWk5jeWhmWm9SaUNHOE5JTjZjcGVHODJ6QVhKdWpNTzE4Y0JWSDk1VHhka2IwYW9mQ2xRbElsNVhiaFRMMDllbnpIdThEMkxBU1dZS296Zw?oc=5",
+   "published": "2026-12-23T11:41:36+00:00"
   },
   {
-   "title": "Gold News: Oil-Driven Inflation Fears Keep Spot Gold Under Pressure Ahead of PCE",
-   "source": "FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbUhRZEtncE44aEtBU054V0RCakU5UDdfdW9lRXBIaTNWcUpocjZxUTkwM2ZQRmZNWWpUX0ZQLUpxNkV1Nzl0RjRMVVRram1xNUhkN3NjdE5HLTBsMXV4T0dSQ1NKOVBVekU3MGpZNmU0WmVDYUNRTFhxQVJsVGtEZWlnOEYtS010YmxNVmwtQ2llVXl3Um1rYzk4aGc0cWluLVJBSk14TEJTVGhaSFFaME02VmVaMVhndWprV3FyMHR3bGdneUJBeVB3?oc=5",
-   "published": "2026-12-22T22:15:21+00:00"
+   "title": "Australian Dollar hits pause after a rally, US PCE Inflation takes centre stage",
+   "source": "FXStreet",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOX0dlekg1Z2NmV0tOX0txdVVXWlhYRUlOVmwtQmJpR2o0MWFvMDZNaEQwb3kxUDhGZlpOdlRuNm1Wc1h1WEdiMmZQOXRRNElrYkhJSHp2X1lPUmpKeDlHbW5rYkt0Z2xUNVlSd2JJSmRRUDBLQjlkbEpHQUhxcEJ1ZlRuanR5dl9vTDUtbzVKWV9xNFBPeXhDcnUzeENTZWIwWjcxUXBFaUNBYmt4Nmc5bDdCZE14YnZ3aC1BbXNB?oc=5",
+   "published": "2026-12-23T11:39:11+00:00"
   },
   {
-   "title": "Consumer Confidence Retreated In December Amid Persistent Inflation, Higher Interest Rates: Survey",
-   "source": "International Business Times",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMHF4ZV8teG81MXR3TjZGWHRDWlBKUlZqbHVRR3RtbG9kWTlTdEFmSjI5QTJYd2J6cTBsWVJvWWlGd0R0WjJLT2tJVTFWUW1PcHptR0dnTXJoem53M1h6ZDVUeFgyNDhqSWRRX1Z0bkFfUTQ1YlRiSnZ4b2djZjNDLWJMQndKZmVDcGdEbXVDUFdwMWc?oc=5",
-   "published": "2026-12-22T22:12:20+00:00"
-  },
-  {
-   "title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap",
+   "title": "Treasuries Steady as Traders Await Release of PCE Inflation Data",
    "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWc1WnY5a3FMNGZQYWFWendwY3FXY21ZOW1UUG5yV1JFNWI0LUFpWVJ2bndSN2szRnpoTzVDY2o0RUppall0U2VlOVA2d3J1cXk5LWJxSUpJWk5BUzBMeV9Lek9ld2Vkdi1nSUNLN3JPRE0yVmt4S0RTcGN5Y1JPTjVsc1dNQjlhei1VUHhDOXd1eFcw?oc=5",
-   "published": "2026-12-22T22:05:38+00:00"
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQzlNMGxoOU9qWVFlWWR1NU5LYTVBaXNRcnpLNnc5YmdZci0xM3hKWWNlMU84UXhPa0lEX05lTnRrUE5FS3c3S2RBVHV3dGZqVWxhOFI4dGJIVlQyTlc1UFhHV1JwQWhwNGp4b0RsTUZidlNMQTNPQmN3T0FVUFZkYldaMTZYRVh1T2RORmk3bFVvVmNNUE15amZTcDJuSzV2YktlOHUyNExabE9XY1dSeWk3MWtDdw?oc=5",
+   "published": "2026-12-23T11:33:12+00:00"
   },
   {
-   "title": "Dow Jones Futures: Market Falls From Key Levels As Nvidia, Anthropic, AI Stocks Tumble; Fed Inflation Data Due",
-   "source": "Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMmViZEVYNDA2WlRlWVdFbURhbFJ1NUEzSjlTU2xRellqVG9KYTFaQW5OSXUybHlIbVVmMm9uOXhsQTViTTlMSmlLMlZ6WmhKUFdrbVhyT2dZWGp3bU1ZSElxVnZTQmVoSFpkVmxvRndfYUc1RUhzV3VibXR6ZGhHMVg4M2FaTnlackZTSjBmWEdLT1dtQmNVNUFPdzR2ci1pU1JVQ2EwaEJVZVNTc2xya2JSOG5NaDBTLXREU1JRaEpiLXl5dFh3RHd5YVhEOUhVWlp3ejFCdnNFdw?oc=5",
-   "published": "2026-12-22T21:43:00+00:00"
+   "title": "U.S. Futures Steady With PCE Inflation Data in Focus",
+   "source": "Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOXzZNLXM4S01YaW5uVUU2TmNqa0JSUHdPSjhLM3duRnJVckNiVnJHYVJsSlBGOFJmV1JVc3l3WjF2bTlaaUtfUk9aOGtvRUhxd1dqeXRXZzV3TGNyaXhUQjFURV9mM3ZOa1J4U18tT1l2N2kxUWI0WTBXMEcyYUdLMnJEYzY0OG5JUTFQV0w2R1kyalZsZHJIZ2Nwcw?oc=5",
+   "published": "2026-12-23T11:29:38+00:00"
   },
   {
-   "title": "Consumer confidence slumps amid stock market setback: Conference Board",
-   "source": "CFO Dive",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZS15cmdfQTRfNFZCSUtvTEVtNU11bVduckY0bnJFY21FbkdvMjN2UGRTZ3RrVzVKc0E2eDFvLXVqcjRKYmdPN0s1d01UWW44Q3oyTl9hc2FtR0d4MW9KbEVnMWFZMjd4YTlaN011dFBJM3RTa3QyVU1VOFNGQmFkQW9TNjQ4UzhKaW5KS0pmTWZaNi12NlZCbXR4ckZ5WlFiMTc1aFk5OGg?oc=5",
-   "published": "2026-12-22T21:36:47+00:00"
+   "title": "Abu Dhabi And Dubai Stocks Slip Ahead Of US Inflation Data",
+   "source": "Finimize",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR3RoOUlyTE9yVmduY25XOUxPTnI3QVFEempEMmNoTHV1Y3NicFNhdEk4ajBaamNlUF9jbk9XZGhGcDM0ZGZZcl9EYU5zbVA5T0hKWTRtS004TlF6TDR6U1JVeEFSbTFYa3A3M1Q0QlZmYzFDMG5qYWpSMURQbWpDd2RnV1BsSzViZEFGLWxqbEw?oc=5",
+   "published": "2026-12-23T11:28:56+00:00"
+  },
+  {
+   "title": "The Inflation Numbers Are Wrong. Here\u2019s What They\u2019re Hiding.",
+   "source": "The Daily Economy",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOXBPaXhyMFZWZUlOeGI1ano5WXdZZjRVWV8xenluWmc3YlNRVWNlWjFOdjNvZUtGbF9MMXJRSnVLRnRpWDhiUFFCbkVscVdxd2E0SmJKWDFIOC1aOVZLMVlid2RYdTNZZWZqX0tDbk9Xb3B0bk9HcVdDVkpBelRTZGRpaG1UQ1FILVRVVkQ1cDMwZ01CUk9HUg?oc=5",
+   "published": "2026-12-23T11:22:00+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-22T22:30:32+00:00",
+  "run_at": "2026-12-23T12:00:16+00:00",
   "session": {
-   "date": "2026-12-22",
+   "date": "2026-12-21",
    "bar": "final"
   },
   "sources": {
@@ -1597,7 +1597,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-22T22:11:31+00:00"
+    "as_of": "2026-12-23T11:43:16+00:00"
    },
    "fred:BAMLH0A0HYM2": {
     "ok": true,
@@ -1613,36 +1613,36 @@
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-22T22:25:56+00:00"
+    "as_of": "2026-12-23T11:41:36+00:00"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-22"
+    "as_of": "2026-12-21"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-22T22:30Z"
+    "as_of": "2026-12-23T12:00Z"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-22"
+    "as_of": "2026-12-21"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-22"
+    "bar": "prior_close",
+    "as_of": "2026-12-21"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
     "bar": "final",
-    "as_of": "2026-12-22"
+    "as_of": "2026-12-21"
    }
   },
   "degraded": [
