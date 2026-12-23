@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T12:00:16+00:00",
+ "generated_at": "2026-12-23T20:10:12+00:00",
  "rules_version": 4,
  "ticker": "GPIQ",
  "verdict": {
@@ -17,13 +17,13 @@
  "signals": [
   {
    "name": "VXN vs its own past year",
-   "value": "22.7 (p31)",
+   "value": "21.4 (p19)",
    "score": 0.0,
    "weight": 1.5,
-   "lean": "neutral",
-   "note": "Nasdaq-100 volatility mid-range for the past year. Premiums ordinary.",
+   "lean": "bad",
+   "note": "Nasdaq-100 volatility near the bottom of its 1-year range - thin option premiums mean the income engine is earning less than usual. A lean, not a score: the old low-vol penalty didn't survive the audit.",
    "viz": {
-    "pos": 31.2,
+    "pos": 18.7,
     "labels": [
      "calm year",
      "p90+ scores"
@@ -40,13 +40,13 @@
   },
   {
    "name": "VIX term structure (1mo/3mo)",
-   "value": "0.85",
+   "value": "0.82",
    "score": 0.0,
    "weight": 1.0,
    "lean": "neutral",
    "note": "Normal upward-sloping VIX curve. No unusual near-term fear.",
    "viz": {
-    "pos": 38.7,
+    "pos": 29.9,
     "labels": [
      "0.70 calm",
      "1.10 panic"
@@ -63,13 +63,13 @@
   },
   {
    "name": "Tech fear premium (VXN/VIX)",
-   "value": "1.34x (p41)",
+   "value": "1.35x (p44)",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
    "note": "Tech vol priced normally relative to the broad market. The audits found rich tech premiums preceded weaker returns, so this only turns interesting at the extremes.",
    "viz": {
-    "pos": 41.2,
+    "pos": 43.8,
     "labels": [
      "cheap tech vol",
      "rich tech vol"
@@ -90,7 +90,7 @@
   },
   {
    "name": "Are call-sellers overpaid?",
-   "value": "-15.1 pts",
+   "value": "-8.5 pts",
    "score": 0,
    "weight": 0,
    "lean": "bad",
@@ -117,13 +117,13 @@
   },
   {
    "name": "Discount from 52-week high",
-   "value": "8.7%",
+   "value": "9.0%",
    "score": 1.5,
    "weight": 1.5,
    "lean": "good",
    "note": "A real 3%+ discount from the 52-week high - measured with distributions reinvested, so payouts don't masquerade as discounts. The one discount band that held up in both audits (+0.7-0.9pt over the next month, hence its 1.5 weight).",
    "viz": {
-    "pos": 87.0,
+    "pos": 90.0,
     "labels": [
      "at the high",
      "\u221210%"
@@ -148,13 +148,13 @@
   },
   {
    "name": "GPIQ vs 50-day average",
-   "value": "+0.5%",
+   "value": "+0.4%",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
    "note": "Close to its 50-day average (distributions reinvested). No predictive value either way per the audits - a firm neutral.",
    "viz": {
-    "pos": 54.2,
+    "pos": 53.3,
     "labels": [
      "\u22126%",
      "+6%"
@@ -171,13 +171,13 @@
   },
   {
    "name": "Credit stress (junk-bond spreads)",
-   "value": "3.57% (-0.19 1mo)",
+   "value": "3.58% (-0.05 1mo)",
    "score": 0.0,
    "weight": 1.0,
    "lean": "neutral",
    "note": "Credit spreads moderately elevated but well short of the 5% panic band.",
    "viz": {
-    "pos": 39.2,
+    "pos": 39.5,
     "labels": [
      "2% calm",
      "6% crisis"
@@ -194,13 +194,13 @@
   },
   {
    "name": "Payout vs safe cash",
-   "value": "10.9% vs 4.5% cash",
+   "value": "11.0% vs 4.5% cash",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
    "note": "GPIQ yields comfortably more than cash - the normal state of affairs.",
    "viz": {
-    "pos": 64.8,
+    "pos": 65.1,
     "labels": [
      "no edge over cash",
      "+10 pts"
@@ -221,13 +221,13 @@
   },
   {
    "name": "Fear & Greed index",
-   "value": "44 (fear)",
+   "value": "49 (neutral)",
    "score": 0.0,
    "weight": 1.0,
-   "lean": "good",
-   "note": "Fear is the dominant mood - a mild contrarian positive, though short of the <=25 extreme that scores.",
+   "lean": "neutral",
+   "note": "Sentiment in the normal range - no contrarian edge either way.",
    "viz": {
-    "pos": 44.0,
+    "pos": 49.5,
     "labels": [
      "extreme fear",
      "extreme greed"
@@ -257,21 +257,15 @@
   }
  ],
  "fund": {
-  "price": 52.62,
-  "as_of": "2026-12-21",
-  "bar": "final",
-  "day_change_pct": 0.23,
-  "sma50": 52.82,
-  "sma200": 55.1,
+  "price": 52.4701,
+  "as_of": "2026-12-23",
+  "bar": "provisional",
+  "day_change_pct": -0.28,
+  "sma50": 52.71,
+  "sma200": 55.11,
   "high52w": 59.52,
-  "drawdown_pct": 11.6,
+  "drawdown_pct": 11.8,
   "series": [
-   {
-    "d": "2026-04-07",
-    "c": 49.94,
-    "t": "good",
-    "s": 72
-   },
    {
     "d": "2026-04-08",
     "c": 51.18,
@@ -1345,6 +1339,12 @@
     "c": 52.62,
     "t": "ok",
     "s": 59
+   },
+   {
+    "d": "2026-12-23",
+    "c": 52.4701,
+    "t": "ok",
+    "s": 59
    }
   ]
  },
@@ -1352,22 +1352,22 @@
   {
    "label": "VIX curve inversion",
    "direction": 1,
-   "text": "VIX/VIX3M ratio at 1.00 (now 0.85) = inverted vol curve, genuine panic (+6 pts)"
+   "text": "VIX/VIX3M ratio at 1.00 (now 0.82) = inverted vol curve, genuine panic (+6 pts)"
   },
   {
    "label": "Extreme fear",
    "direction": 1,
-   "text": "Fear & Greed at 25 or below (now 44) = extreme fear, a contrarian buy zone (+6 pts)"
-  },
-  {
-   "label": "Top-decile premiums",
-   "direction": 1,
-   "text": "VXN above 30.8 (now 22.7) = top decile of its past year (+9 pts)"
+   "text": "Fear & Greed at 25 or below (now 49) = extreme fear, a contrarian buy zone (+6 pts)"
   },
   {
    "label": "Extreme credit stress",
    "direction": 1,
-   "text": "Junk-bond spreads at 5.00% (now 3.57%) = extreme credit stress (+6 pts)"
+   "text": "Junk-bond spreads at 5.00% (now 3.58%) = extreme credit stress (+6 pts)"
+  },
+  {
+   "label": "Top-decile premiums",
+   "direction": 1,
+   "text": "VXN above 30.5 (now 21.4) = top decile of its past year (+9 pts)"
   }
  ],
  "report_card": {
@@ -1407,12 +1407,12 @@
   ]
  },
  "income": {
-  "ttm_yield_pct": 10.93,
+  "ttm_yield_pct": 10.96,
   "tbill_3mo": 4.45
  },
  "fx": {
-  "usd_krw": 1338.71,
-  "as_of": "2026-12-23T12:00Z"
+  "usd_krw": 1337.78,
+  "as_of": "2026-12-23T20:10Z"
  },
  "distributions": {
   "history": [
@@ -1535,13 +1535,13 @@
  },
  "underlying": {
   "symbol": "QQQ",
-  "price": 677.99,
-  "sma200": 687.53,
+  "price": 675.3,
+  "sma200": 687.87,
   "above_200d": false
  },
  "vol": {
   "index": "VXN",
-  "level": 22.7
+  "level": 21.39
  },
  "fomc": {
   "next": "2027-01-27",
@@ -1554,61 +1554,61 @@
  },
  "backtest": {
   "start": "2023-10-27",
-  "end": "2026-12-21",
+  "end": "2026-12-23",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 16600.0,
-  "dca_value": 21148.83,
-  "dca_return_pct": 27.4,
-  "dip_value": 20933.59,
-  "dip_return_pct": 26.11,
+  "dca_value": 21088.58,
+  "dca_return_pct": 27.04,
+  "dip_value": 20873.95,
+  "dip_return_pct": 25.75,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 72,
   "winner": "dca"
  },
  "headlines": [
   {
-   "title": "Holiday shopping: AI vs. creators",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXWVNYcnQ2aXN2R0hPQ1NuR0ZpNUQ5RUVqNVZ6T2tUUUs0dGlJVGVCNHJXbS00R1ctY0dUdzVBSzhBWWY1OTVpeno5emdhLTRtZl9zOU1XdW9Dd3UtM2ZpYVJpd1VDbE1XNlV5VUE1UmwxeUpiOU5SMTNLX0c0N0k?oc=5",
-   "published": "2026-12-23T11:42:48+00:00"
+   "title": "The Science of Sound: How Humans and AI Work Together to Support Bird Conservation Across Conserva Aves Reserves",
+   "source": "National Audubon Society",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRlp2UEQ1MklnUkpwWnBXQmpKREJPODgwdjZ1bm4xNG43akxidnFiQ2tNZ0RUNTJqOTZEdV93V1c0S2ozcDlTQTVuWTkySm00Si1ETXpEY25qaktOdjE3NENqQklaM3R2UERpajFyN1dyWGlVMTBqZGc2WTM0eUVKSHNfS19DSVlJSGFnTnRpNE03cktPSGFqT2ZZcFhzVDB4VGxWSjdNdXc4Z1N0M1d3VktHUnJ2UDM4NE00?oc=5",
+   "published": "2026-12-23T20:07:23+00:00"
   },
   {
-   "title": "In the Media: Thomas Renard on Risks Posed by AI to European Security - International Centre for Counter-Terrorism",
-   "source": "ICCT",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZ0RQMEZ0aXNYN0tSRjRBSVk0ZVlUaGtOTE9nNnZqeEl1ZGx6Y1g1UG9Xel9Yd1hzanpfTlZKYy15TWx1d1FmSlNDOW0xZnRtOV8zU3liMWtkRndyekswbEpuOXJTTnJRcmFSUXNYMl80bHJORy1pVVF5Q3NaUXEtbWo4dW1zZw?oc=5",
-   "published": "2026-12-23T11:37:30+00:00"
+   "title": "White House Outlines Federal Enforcement Strategy for AI-Related Threats",
+   "source": "MeriTalk",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTEk5SzdxeGtYQlozN2xoUmZ1dF9QWE5tbzBJVmtmV3VBa29VZXVmZC16el9Tbk9VTzI3WXliNXRRNFY5anBmWVdfcGhNYnhfMjQ2QUVwZ1FFM0Y5WGJ5YkpkaUladHJJb3FKVDMxbDNRU2xQS0E3QWtIWGlUa2I4M1Y2U28wSnVMckc4dER1WUUxNHJnQlBfMWo1OVRwRzN1MWRyaFdzV3o1SlU?oc=5",
+   "published": "2026-12-23T20:03:51+00:00"
   },
   {
-   "title": "As AI aids scammers, NJ governments struggle to keep pace",
-   "source": "New Jersey Monitor",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5neHJQa1V6STN6cGJCRGMtS1gzOVZkMFNzZ2h0OXdqRkUwQmZBY0EtdnJ6MVBXZl9hLUQ1VXZjRFFpYkh6bWJfYUJWTTlfbThIZlphU2NnQVJiSnl2OUdoaEd5QTNmM3dPTkFmUzRhbmg4Z3dIeXc?oc=5",
-   "published": "2026-12-23T11:37:05+00:00"
+   "title": "Cross River Bank Teams With Preql to Advance AI Initiatives",
+   "source": "PYMNTS.com",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVThvbXlRYlhhSVhYLUNUaVhYeVlPOURxNXlQWHhzbUd5YktzZkw3Y0V3S0Q4eVFrYkx0cXhBNS1wNk1lcmRjcGVsSW9rSW9UdnN6d2NIUVhoSXRIMFhGQVFobjFQcDF2cTViUGpGRDRMMkJ3TEdTTWRiVWpwd08tRlVtSHJFeDVoX2V2cVY5QWNmRFB0Q2lnRHRzX2d0dTJUNlBR?oc=5",
+   "published": "2026-12-23T20:03:43+00:00"
   },
   {
-   "title": "AI copyright battles head into 2027 with key court rulings looming",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ1d5SlVlYlFfazBDRXMxNGFGZkJZZC1HVjJuZi1CVXJnSWZwWUhmQjRSWEhEamR3LUVoNWVWWWtLTWZvbzFseHZ3X0hKRTdoQjl0QmRhX1VqOUpuUEstV09LR1ZrMy1wVXVpTnMwUFVvdUd4ZjRGOWlxa01RQnlaMlcwQV9ZalM2WThJd2loTGFFU2FCNkNKeUdyUjZ2QWY5UUlMX3J4akVZMThnTlpMQTR6RVpyRnlwOGE4?oc=5",
-   "published": "2026-12-23T11:35:43+00:00"
+   "title": "UH, MIT team up to offer four AI courses in spring 2027",
+   "source": "University of Hawaii System",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fVnRtdlkzVkwxbkFPcHpXdDZ0LVhVLTJGMUVkNjZQbHRyblBHQUVrX1lJanl5RVo1d05rbGxmaFFhaWQ1RDZnRTRsWXVYRnVOS1dpMkUyRWFWSXRsaEdsMnpnX091eTVV?oc=5",
+   "published": "2026-12-23T19:55:40+00:00"
   },
   {
-   "title": "AI solves the Beal conjecture, a difficult generalization of Fermat\u2019s last theorem",
-   "source": "Scientific American",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRFFYeFZiVjF5X3R6UFZNYjNSbmVEZFVhUGtLR05Na013UWJvMmYzZlVCdkxYeTAxYzV3aXRfSmhkaGdsMExoRWRqWTdpSjllamVqS3MxRWdCUk1XbS1INmRCUWRkQ0oxOFItbG1pUk51U1A4R1BJYTNHaTZTbXk0QXlXQ2hMaVNKeU5EUnhRaFJqcGkwWWZPOGdqaXgxdnN3ZmI3M2pGZnJ5ejJ5eGs0ZmMxYWZqejJ2SWFrQ1hpbzR1Zw?oc=5",
-   "published": "2026-12-23T11:30:00+00:00"
+   "title": "Soybeans Posting Midday Wednesday Gains",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vLXY0OHpyVVotWUgtc2ZZRFppcG10dEVDMXhfOXhLcU9IRXpCY190bGJlaEdOUm1IWXRUT2xBZy0yUmhKb3dpVmdZZGl4MHphcmg3eXZiYTQ0REFINGRQOEFDVGtCS0lNZkdiVHdDV0FDUGdUR1dtMlBENA?oc=5",
+   "published": "2026-12-23T19:50:00+00:00"
   },
   {
-   "title": "Oracle\u2019s Debt-Fueled AI Bets Have Wiped $86 Billion From Larry Ellison\u2019s Fortune In 2026",
-   "source": "Forbes",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWUphdUdTZG53VFVXSGhKSjFpTGtxNWZQSlFfejhnNUZ3UWhUUW5XWE5hN0JKTlJSb3NfdVhWYzBYVkRGMm14YjNDMjItQmZ4T21ITDBvR2dQTWw3OVQyNlIybWIyenR4cml0S2ZZTmk5QTY1bTdTOFlpRnNxbDYtbko2Y05vZnJCaHVjeDdBeUJaSGY5VWNQUw?oc=5",
-   "published": "2026-12-23T11:30:00+00:00"
+   "title": "Corn Posting Midday Gains",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sLXVoVDU5SVFfN2dFaWdDWUlrWmlXTE1MeGRRMnFkcTZELUV5S2FCUy03QUhZRXhPQjltbmR4Y2VQMENORUNwVFcyRlFLSzk1dlNqa0tlWjlnZ2R5VGlpWVhONEEtWk0yeFlF?oc=5",
+   "published": "2026-12-23T19:50:00+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-23T12:00:17+00:00",
+  "run_at": "2026-12-23T20:10:12+00:00",
   "session": {
-   "date": "2026-12-21",
-   "bar": "final"
+   "date": "2026-12-23",
+   "bar": "provisional"
   },
   "sources": {
    "calendar:CPI": {
@@ -1624,12 +1624,12 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-23T11:43:16+00:00"
+    "as_of": "2026-12-23T20:08:40+00:00"
    },
    "fred:BAMLH0A0HYM2": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-21"
+    "as_of": "2026-12-22"
    },
    "fred:DGS3MO": {
     "ok": true,
@@ -1640,60 +1640,60 @@
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-23T11:42:48+00:00"
+    "as_of": "2026-12-23T20:07:23+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-23T11:41:36+00:00"
+    "as_of": "2026-12-23T20:04:54+00:00"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-21"
+    "bar": "provisional",
+    "as_of": "2026-12-23"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-21"
+    "bar": "provisional",
+    "as_of": "2026-12-23"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-23T12:00Z"
+    "as_of": "2026-12-23T20:10Z"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-21"
+    "bar": "provisional",
+    "as_of": "2026-12-23"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-21"
+    "bar": "provisional",
+    "as_of": "2026-12-23"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "prior_close",
-    "as_of": "2026-12-21"
+    "bar": "provisional",
+    "as_of": "2026-12-23"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-21"
+    "bar": "provisional",
+    "as_of": "2026-12-23"
    },
    "yahoo:^VXN": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-21"
+    "bar": "provisional",
+    "as_of": "2026-12-23"
    }
   },
   "degraded": [
