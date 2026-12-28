@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:10:18+00:00",
+ "generated_at": "2026-12-28T22:15:21+00:00",
  "rules_version": 4,
  "ticker": "GPIQ",
  "verdict": {
@@ -17,13 +17,13 @@
  "signals": [
   {
    "name": "VXN vs its own past year",
-   "value": "21.4 (p18)",
+   "value": "21.0 (p14)",
    "score": 0.0,
    "weight": 1.5,
    "lean": "bad",
    "note": "Nasdaq-100 volatility near the bottom of its 1-year range - thin option premiums mean the income engine is earning less than usual. A lean, not a score: the old low-vol penalty didn't survive the audit.",
    "viz": {
-    "pos": 18.3,
+    "pos": 14.3,
     "labels": [
      "calm year",
      "p90+ scores"
@@ -46,7 +46,7 @@
    "lean": "neutral",
    "note": "Normal upward-sloping VIX curve. No unusual near-term fear.",
    "viz": {
-    "pos": 36.8,
+    "pos": 36.4,
     "labels": [
      "0.70 calm",
      "1.10 panic"
@@ -63,13 +63,13 @@
   },
   {
    "name": "Tech fear premium (VXN/VIX)",
-   "value": "1.37x (p51)",
+   "value": "1.36x (p50)",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
    "note": "Tech vol priced normally relative to the broad market. The audits found rich tech premiums preceded weaker returns, so this only turns interesting at the extremes.",
    "viz": {
-    "pos": 51.4,
+    "pos": 49.8,
     "labels": [
      "cheap tech vol",
      "rich tech vol"
@@ -90,7 +90,7 @@
   },
   {
    "name": "Are call-sellers overpaid?",
-   "value": "-6.6 pts",
+   "value": "-7.0 pts",
    "score": 0,
    "weight": 0,
    "lean": "bad",
@@ -117,13 +117,13 @@
   },
   {
    "name": "Discount from 52-week high",
-   "value": "8.6%",
+   "value": "8.5%",
    "score": 1.5,
    "weight": 1.5,
    "lean": "good",
    "note": "A real 3%+ discount from the 52-week high - measured with distributions reinvested, so payouts don't masquerade as discounts. The one discount band that held up in both audits (+0.7-0.9pt over the next month, hence its 1.5 weight).",
    "viz": {
-    "pos": 86.0,
+    "pos": 85.0,
     "labels": [
      "at the high",
      "\u221210%"
@@ -148,13 +148,13 @@
   },
   {
    "name": "GPIQ vs 50-day average",
-   "value": "+1.2%",
+   "value": "+1.3%",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
    "note": "Close to its 50-day average (distributions reinvested). No predictive value either way per the audits - a firm neutral.",
    "viz": {
-    "pos": 60.0,
+    "pos": 60.8,
     "labels": [
      "\u22126%",
      "+6%"
@@ -200,7 +200,7 @@
    "lean": "neutral",
    "note": "GPIQ yields comfortably more than cash - the normal state of affairs.",
    "viz": {
-    "pos": 64.7,
+    "pos": 64.4,
     "labels": [
      "no edge over cash",
      "+10 pts"
@@ -227,7 +227,7 @@
    "lean": "neutral",
    "note": "Sentiment in the normal range - no contrarian edge either way.",
    "viz": {
-    "pos": 52.4,
+    "pos": 52.3,
     "labels": [
      "extreme fear",
      "extreme greed"
@@ -257,14 +257,14 @@
   }
  ],
  "fund": {
-  "price": 52.669,
+  "price": 52.73,
   "as_of": "2026-12-28",
-  "bar": "provisional",
-  "day_change_pct": -0.32,
+  "bar": "final",
+  "day_change_pct": -0.21,
   "sma50": 52.43,
   "sma200": 55.12,
   "high52w": 59.52,
-  "drawdown_pct": 11.5,
+  "drawdown_pct": 11.4,
   "series": [
    {
     "d": "2026-04-13",
@@ -1342,7 +1342,7 @@
    },
    {
     "d": "2026-12-28",
-    "c": 52.669,
+    "c": 52.73,
     "t": "ok",
     "s": 59
    }
@@ -1367,28 +1367,28 @@
   {
    "label": "Top-decile premiums",
    "direction": 1,
-   "text": "VXN above 30.5 (now 21.4) = top decile of its past year (+9 pts)"
+   "text": "VXN above 30.5 (now 21.0) = top decile of its past year (+9 pts)"
   }
  ],
  "report_card": {
   "horizon_days": 21,
   "start": "2023-10-27",
-  "end": "2026-12-24",
-  "days_total": 793,
+  "end": "2026-12-28",
+  "days_total": 794,
   "backfilled_days": 706,
   "fg_coverage_start": "2025-12-29",
   "baseline": {
-   "n": 772,
-   "avg_pct": 1.55,
+   "n": 773,
+   "avg_pct": 1.56,
    "median_pct": 1.91
   },
   "bands": [
    {
     "tone": "good",
     "label": "Better-than-usual entry (score \u2265 69)",
-    "n": 127,
-    "avg_pct": 2.94,
-    "median_pct": 2.98
+    "n": 128,
+    "avg_pct": 2.97,
+    "median_pct": 3.01
    },
    {
     "tone": "ok",
@@ -1407,12 +1407,12 @@
   ]
  },
  "income": {
-  "ttm_yield_pct": 10.92,
-  "tbill_3mo": 4.45
+  "ttm_yield_pct": 10.9,
+  "tbill_3mo": 4.46
  },
  "fx": {
-  "usd_krw": 1337.85,
-  "as_of": "2026-12-28T20:10Z"
+  "usd_krw": 1338.84,
+  "as_of": "2026-12-28T22:15Z"
  },
  "distributions": {
   "history": [
@@ -1535,13 +1535,13 @@
  },
  "underlying": {
   "symbol": "QQQ",
-  "price": 677.9099,
+  "price": 678.67,
   "sma200": 688.96,
   "above_200d": false
  },
  "vol": {
   "index": "VXN",
-  "level": 21.4
+  "level": 21.02
  },
  "fomc": {
   "next": "2027-01-27",
@@ -1558,57 +1558,57 @@
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 16700.0,
-  "dca_value": 21268.52,
-  "dca_return_pct": 27.36,
-  "dip_value": 21053.08,
-  "dip_return_pct": 26.07,
+  "dca_value": 21293.04,
+  "dca_return_pct": 27.5,
+  "dip_value": 21077.35,
+  "dip_return_pct": 26.21,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 73,
   "winner": "dca"
  },
  "headlines": [
   {
-   "title": "Hogs Facing Monday Pressure",
+   "title": "Dollar Pushes Higher on Geopolitical Risks",
    "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE02cU02MWlaMjRaZElwd1AzM3E1RHN5RnlqMDF4UnAyRkZBcUdUcDNqYU91RmJLOXRjUVMzT1NZdmctTXpocHJqSEt0Um95SzFiQmVTc3lWbDFqdHhnbG94LWxyeGlZTG9kbEpv?oc=5",
-   "published": "2026-12-28T20:00:00+00:00"
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE12cmNPLVNTSTR3UGhoaHhtQWlXTllnX1JheENZYjJpZ0ptT0FDTnpwQVFtSkRjXzJHWk15b016T3ZQS0FINUQ3QVRyWHBRNHpvaFRGZzF5NW5tZzk3V1BvSU5KOUlFa25JZWNLMXlZSTBBU0dtUE9FTjhBYw?oc=5",
+   "published": "2026-12-28T22:08:00+00:00"
   },
   {
-   "title": "Cotton Falling the Limit on Trump Comments",
+   "title": "Nat-Gas Prices Plunge on Above-Normal US Winter Temperatures",
    "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WV1pnVkZZSjlOR0FPbUxkZWJxa0pDdmI3clZmeDNLTWNFRHlCM1B1eTBNNWdBN3UwV2RwMWJXV0FOTkppMjZrcUc3QTFnZVZPSWhKbDJVOUtFbVB1VUJIcHpIVjkyQnlSal9DMWducFBrZjNIdnc?oc=5",
-   "published": "2026-12-28T20:00:00+00:00"
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVlQeWpKem5TbHB3SVJ0VWFrVGVtZ3YweVJWQlJ6aVE0d3I1QVRYQzJvSERRQnVTOTJEUXQ2OTBsZk91UW9UTy1tUGM2d0ZPUEZIQ3dLUUZJT0RxMnhhSFJERlQtWW5EN0doM3Z4dV96c2pNRFMzeHpIQ3VaQlNxekdaUzQ3QTRoRHJlaXpLRmFHck0?oc=5",
+   "published": "2026-12-28T22:01:00+00:00"
   },
   {
-   "title": "Soybeans Holding on to Monday Losses Following Trump Comments",
+   "title": "FXY Crosses Critical Technical Indicator",
    "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcThTeExBRzFYaE1QbEVwaF95UWhzMlBHejJWUTlYOS1vRC15WGRwYU9RNUNrWEhYaU1Qd053UnBDQkZhX3FkNHpMVG5lUkhYeXdRUTlIODk2RUc4RFVCUERnSjBGaEpZTkg5S2dWMUstVWhLVWhYeTZtbEZELVdpTkUzSkhjMzI0S01NSm9TVmc?oc=5",
-   "published": "2026-12-28T20:00:00+00:00"
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9lSXdGNDdraUREZ1dyQVluZkRtVHFZaDkxUnM2X0cxREpSTm1SUjlVRGI2emU5TWRZTW5yUFRzSWxESlBMY2V1Q2VmUHVyUDc5d3dTX1NtV3hvWmZBa3lmdEFQQmJmYnNFRXRyQ19oSTNBcU9KN1dndlp2cjQ?oc=5",
+   "published": "2026-12-28T21:56:00+00:00"
   },
   {
-   "title": "Cattle Showing Mixed Monday Trade",
+   "title": "Inogen (INGN) Shares Cross Below 200 DMA",
    "source": "Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52eDdSX2dfbmFQSVdBdG4wVFNFZGFNWnNwRzZPcHZ1WWhHQXpxQlMydDVsWXBQNUJtVkVFWWxydGpsdVNtQjBaREw0TXNVdHk4UkpINDg0dHZCaGZ1QXZEbnF0bjZBcEdBYnVzTXlVTGZ5VHc?oc=5",
-   "published": "2026-12-28T20:00:00+00:00"
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZRFVOc1hwcktiVFlod2ZBMzZhbXhNbUNGaWlxNDVNQWI3NE5EZWtIZGEyT1FBYm5jTUdKZzlHOTBYSTlCNTZhdUFVUGJ6N2NNRDdtbWhVOUtnS3ZHQXhacHFpSWMzQWNsX3YwbXpUSjEyVk9HTzRvUVd3?oc=5",
+   "published": "2026-12-28T21:52:00+00:00"
   },
   {
-   "title": "Nasdaq Sent Lower By Cuba Strike, Chip Bill",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWUpkeFRleENEbUVaajFwcGFHVmo0UndTY0NfREYxLXBOUVBOenRpTmY2aU1aZ092ZEhJWjcyX2stRHRyQzRTYlFiYkpGd0xUQTNzM2YxY2dsS3pZZi1JTDU2alVRWXRuV0NvdU5TMXBiQm9fS05vRjBKQ0U5cmVIXzAyWEtPZ21vYmRoTXVGd0hxei0xVTFtbGV5NA?oc=5",
-   "published": "2026-12-28T19:49:00+00:00"
+   "title": "CHS Enters Oversold Territory (CHSCL)",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDd3FDeHJ0YkR2dGE0V3FaMTlWSUp1ajlKRVRkR1lMN0ZlR0NfSmxfV09DZkM5VFpfak1kLWRkRFZlWEtzWjVwbHhIc05QUW1FZFItajBCNHBtWnpqZ3o5UGcwQ1pzQkFrOFY5VUdKS095R3lsNUE?oc=5",
+   "published": "2026-12-28T21:52:00+00:00"
   },
   {
-   "title": "Micron Is Falling Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027?",
-   "source": "The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY0xmMzdsbnJSc1U1UWJyc2NsOG1Xa0lMZ1NERlhaTW0xbVBoVHc1LXFZMURrR2xzRWFsNHR2bE5lUTFJUGwxVngtWklPd25MY2ZnMVRmOUY5WFpaN3JkNE9weWU3QVF0OTBudFZnVjhfUDd5QWlkbExhcVA3czRSWU0zN3p1OTNDZTU3amszcHFlb0RWbkI2UV8tbUhURWQycTJqdTlWSzNaYWdOaU42b0FCMkpqcDRBSmtRSldR?oc=5",
-   "published": "2026-12-28T19:45:02+00:00"
+   "title": "Court Filings Expose Internal Clashes Over AI Safety at OpenAI and Anthropic",
+   "source": "PYMNTS.com",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVmttVU14VGpLdWtwdmlIcEpDNlJLTmZvTFZyemdEYmtwd0ZnM1RVZEpLSjlqOWQ1UUVXaW93S0VPd3hTMkNUdHhnZVVxazJZN3ZDT0ZBeThSSTBMR2tGMmJ6UXZuS1pDeno3U3M4ZkpTV3BfR0p4cS1YS2xJbko3ZFhJVHZoMTVWaDhPdHVBd2x2dEFuSW82bGh3Nmp5R043b1VXUlR4V19QMW5kTmN0UUFOdmR1aFdFeDdfamtWUVpRdHFQUUozY3RiSG5NT0U?oc=5",
+   "published": "2026-12-28T21:44:39+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-28T20:10:18+00:00",
+  "run_at": "2026-12-28T22:15:22+00:00",
   "session": {
    "date": "2026-12-28",
-   "bar": "provisional"
+   "bar": "final"
   },
   "sources": {
    "calendar:CPI": {
@@ -1624,7 +1624,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-28T20:06:39+00:00"
+    "as_of": "2026-12-28T21:58:21+00:00"
    },
    "fred:BAMLH0A0HYM2": {
     "ok": true,
@@ -1634,65 +1634,65 @@
    "fred:DGS3MO": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-22"
+    "as_of": "2026-12-24"
    },
    "news:GPIQ": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-28T20:00:00+00:00"
+    "as_of": "2026-12-28T22:08:00+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-28T19:17:10+00:00"
+    "as_of": "2026-12-28T21:49:13+00:00"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-28"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-28"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-28T20:10Z"
+    "as_of": "2026-12-28T22:15Z"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-28"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-28"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-28"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-28"
    },
    "yahoo:^VXN": {
     "ok": true,
     "core": true,
-    "bar": "provisional",
+    "bar": "final",
     "as_of": "2026-12-28"
    }
   },
