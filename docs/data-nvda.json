@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-30T12:00:39+00:00",
+ "generated_at": "2026-12-30T20:10:35+00:00",
  "rules_version": 4,
  "ticker": "NVDA",
  "asset": {
   "kind": "stock",
   "name": "Nvidia",
   "ipo": null,
-  "sessions": 1002,
+  "sessions": 1003,
   "too_young": false,
   "validated": true,
   "evidence": "tsla_framework"
  },
  "verdict": {
-  "label": "Mild tailwind - fine day to buy",
-  "summary": "A validated single-stock condition is in your favor on NVDA today. Nothing dramatic - and single-stock risk still dwarfs entry timing. Weights come from the TSLA-validated single-stock framework, applied provisionally to NVDA.",
-  "tone": "ok",
-  "score": 1.5,
-  "score100": 59,
+  "label": "No edge either way",
+  "summary": "None of the scored NVDA conditions are present. Unlike the index funds, this page can't add \"any day is fine\": that logic was proven on diversified indexes, not single companies. Weights come from the TSLA-validated single-stock framework, applied provisionally to NVDA.",
+  "tone": "neutral",
+  "score": 0.0,
+  "score100": 50,
   "weights_max": 4.5
  },
  "meter": {
@@ -32,7 +32,7 @@
    "lean": "neutral",
    "note": "No qualifying pullback. Scores after 3 straight down closes (+1.0) or a 12%+ five-session drop (+2.0) \u2014 thresholds from the TSLA validation (high-vol single name), applied here provisionally. The index's milder \u22123% band is not used.",
    "viz": {
-    "pos": 93.7,
+    "pos": 100.0,
     "labels": [
      "\u221215% in 5d",
      "flat"
@@ -49,13 +49,13 @@
   },
   {
    "name": "Realized volatility vs its past year",
-   "value": "69% ann. (p90)",
-   "score": 1.5,
+   "value": "69% ann. (p89)",
+   "score": 0.0,
    "weight": 1.5,
    "lean": "good",
-   "note": "NVDA's realized volatility is in the top decile of its own past year. The TSLA-validated framework scores this +1.5 (provisional on NVDA): elevated single-name chaos tended to mark better entries on the calibrated name.",
+   "note": "Realized volatility elevated vs NVDA's own past year. Only the top decile scores, but the direction of the evidence says turbulent tapes have been better entries.",
    "viz": {
-    "pos": 90.1,
+    "pos": 89.3,
     "labels": [
      "quiet year",
      "p90+ scores"
@@ -72,13 +72,13 @@
   },
   {
    "name": "Distance from 52-week high",
-   "value": "41.3%",
+   "value": "43.2%",
    "score": 0.0,
    "weight": 1.0,
    "lean": "good",
    "note": "A 35%+ drawdown - the deep-value zone. Validation showed +13pt over the next quarter on average, but the effect was era-fragile (t=1.1) and narrowly missed the scoring bar. Reads good; scores nothing.",
    "viz": {
-    "pos": 82.6,
+    "pos": 86.4,
     "labels": [
      "at the high",
      "\u221250%"
@@ -112,7 +112,7 @@
   },
   {
    "name": "Market backdrop (VIX & fear)",
-   "value": "VIX 15.6 (p19), F&G 49",
+   "value": "VIX 17.1 (p44), F&G 43",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -128,22 +128,16 @@
   }
  ],
  "fund": {
-  "price": 140.11,
-  "as_of": "2026-12-29",
-  "bar": "final",
-  "day_change_pct": -1.23,
-  "sma50": 164.22,
-  "sma200": 197.66,
+  "price": 135.79,
+  "as_of": "2026-12-30",
+  "bar": "provisional",
+  "day_change_pct": -3.08,
+  "sma50": 162.6,
+  "sma200": 197.42,
   "high52w": 239.24,
   "high_label": "52-week high",
-  "drawdown_pct": 41.4,
+  "drawdown_pct": 43.2,
   "series": [
-   {
-    "d": "2026-04-14",
-    "c": 196.51,
-    "t": "neutral",
-    "s": 50
-   },
    {
     "d": "2026-04-15",
     "c": 198.87,
@@ -1217,10 +1211,27 @@
     "c": 140.11,
     "t": "ok",
     "s": 59
+   },
+   {
+    "d": "2026-12-30",
+    "c": 135.79,
+    "t": "neutral",
+    "s": 50
    }
   ]
  },
- "flips": [],
+ "flips": [
+  {
+   "label": "Top-decile volatility",
+   "direction": 1,
+   "text": "20-day realized vol above 69% annualized (now 69%) = top decile of its year (+9 pts)"
+  },
+  {
+   "label": "Short-term pullback",
+   "direction": 1,
+   "text": "NVDA has fallen 2 straight sessions - one more down close = pullback signal (+6 pts)"
+  }
+ ],
  "report_card": {
   "horizon_days": 21,
   "start": "2023-10-27",
@@ -1265,7 +1276,7 @@
   ]
  },
  "income": {
-  "ttm_yield_pct": 0.5424,
+  "ttm_yield_pct": 0.5597,
   "tbill_3mo": 4.5
  },
  "distributions": {
@@ -1349,13 +1360,13 @@
  },
  "underlying": {
   "symbol": "NVDA",
-  "price": 140.11,
-  "sma200": 197.66,
+  "price": 135.79,
+  "sma200": 197.42,
   "above_200d": false
  },
  "vol": {
   "index": "20d realized",
-  "level": 69.1
+  "level": 68.7
  },
  "fomc": {
   "next": "2027-01-27",
@@ -1373,61 +1384,61 @@
  },
  "backtest": {
   "start": "2022-12-30",
-  "end": "2026-12-29",
+  "end": "2026-12-30",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 21000.0,
-  "dca_value": 40068.41,
-  "dca_return_pct": 90.8,
-  "dip_value": 39979.53,
-  "dip_return_pct": 90.38,
+  "dca_value": 38832.98,
+  "dca_return_pct": 84.92,
+  "dip_value": 38746.85,
+  "dip_return_pct": 84.51,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 181,
   "winner": "dca"
  },
  "headlines": [
   {
-   "title": "Indonesia says Nvidia chips intended for domestic use, not re-export",
-   "source": "Anadolu Ajans\u0131",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcndkNWxaa2hzVXdnOHhsN1NpV0ZXTlB0cE5XcDRHN1h0VlhLTEdxdFJKX3lTSEZlbTJLX05XREZFVEZtbTQzTGphZHhtbEtXZ1E0LW9nU2Z1S3MxUm9lam9RRDVaSzJxamNIVVg0ZE1PQUFvQlRfNFR0RzQ1eUxFT1dPLWF5bzdlaEw4SkN4YmlLeEY4VFlKMlZuS1oyeVlHcmY3STR2UDNiRGRDeUE?oc=5",
-   "published": "2026-12-30T11:53:48+00:00"
+   "title": "Big Tech CEOs will testify before House in February on artificial intelligence",
+   "source": "MyCentralOregon.com",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS040aTM3WlRfbm15Z2JHME1OdEhHdUo2WWdhbWNfOUZVS0tWX2NDS1lrdUoyR0R2Y2R5dm9JOE9oQUY0alBIWV9nN3J4RGFpS2RZRG0wTGxON1BzdGJ1bXZZV2NMWTZ6MldaZkxmME4wTGgxN1EtVDRxYmd1QkJaLW5ROHVmT0FraElIMUM4QjIwVEZleDJYUm5pd195aVMxQkk3WUczS2Z6UENVUzAzdWpETzNZZ3NhTFV5RzkwNA?oc=5",
+   "published": "2026-12-30T20:07:42+00:00"
   },
   {
-   "title": "Better Quantum Computing Stock: Nvidia vs. Alphabet",
+   "title": "2027 Issue Preview: Artificial Intelligence in Public Safety",
+   "source": "Conduit Street Blog",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWVRPN0VaQ0t5NjBHXzh4b1pQNFJ2UE5TczMwdTZaLUhUMG9DeTVrT09fUG9oZXNVdkdfNXhHbzNJem85Q0dqbWtVRXV5MUlKcU1aOUdHdDY2bi1TZV92U1poc0MycmFVbDVJa1JxMndaVUpRR0QzZ2xJbU43S0N3RTE5TW5sdFdrQzNUSzI4TkpDUUotYmxlck16elF4Wk9EdVFjS3ZUaE9hbFhM?oc=5",
+   "published": "2026-12-30T20:03:45+00:00"
+  },
+  {
+   "title": "Nvidia vs. SpaceX: My Prediction Is That a $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
    "source": "The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYU1JNVFMdHB1YWdhTHVNdzVkc2Z5YUFoX1RGRFA1ZDRyVDJhUVVNX05oSHBRNzFXM0MwaGRoTkJnUlo2ZjB4Um5vSjJzblpXNDRSX3A1OFpGNUdlVmdkWWxMaUVhcWJYc0NGVEVzR2YzajRmTEtCTEtiUmV6QW5lT3hDMzN2VjlJVGlIMGZNWDcxZHUzclFR?oc=5",
-   "published": "2026-12-30T11:37:01+00:00"
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQYUV1UVNwdndmTDdWQWpPZk1hSl92YmNPQVl0S2tiY19WTl9DZ3kxUnAzVTZIMVV1NzdfTzZaMGk3bmZad0ZLdXZUbmxBR2xZZDdUZVQ0eTA2Q1BtalRFNWZjbk13Yklkb1l6MTFobWJCV3Q1UDlVbExmTExDalF2UWVfSUNONWJ5VldEbDhLLWFGWDVMNjc5bXVfSEdJY2JfYU5xM3lSQnZmeXh4ZGRncThxbXpfa1AxSmgzMzNMRjV0aUNERkNGLUFVc20yQW16VGdINnNET0R2SHh2VEZKVnlLNHFGaTBxS3c?oc=5",
+   "published": "2026-12-30T20:00:02+00:00"
   },
   {
-   "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
-   "published": "2026-12-30T11:13:37+00:00"
+   "title": "Michael Burry Swapped His NVIDIA Calls for Broadcom Last Week. Broadcom Has Climbed 26% in a Month, While NVIDIA Is Falling 3% Today",
+   "source": "24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPcUhWTHJJTkwzOGx6OTF6RGlUTkdzcXl6WWhWaklheFpCUTlMMFlTOFl5aG9FX0xRM3pNYVBkZ1ROT0kxOFQ0bmdsX0JiQVBxYTZFellXaHlEYlFPbGFWV3hPbVFyaFZVUks0MnlqVUNoVjRRWUczRXI1Y25FdG91U3pWSEdXUlMxQnA5bWtGcHN0azhYclZCZFZDUDhsZHJJa2ZPdHA0VmlISkxZOFdZMkRxSTlxNlE0a3gtMGg1S2FveEItcDNuTF9JT2pTelRXb3lrRGNvS1hJanB3ZjFLZjkyV204dXdWTmhKeVhzWDhQeHVrS2tBT2ZMZHRJZVY2VWc?oc=5",
+   "published": "2026-12-30T19:56:00+00:00"
   },
   {
-   "title": "NVIDIA Develops Open-Source VA-API Driver Built Atop Vulkan Video",
-   "source": "Phoronix",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00WGRTU3JhS1JBckdKMVNtbl8xaVpHdm93cktUNzA3NF9nS1ljLVp0S3BTSWhxU3VtQ3VDdU1XNUpZTnFnUVNqamRRZER2aDBFaFhfWmtMaC02dnZiY1paa3BLWQ?oc=5",
-   "published": "2026-12-30T11:11:00+00:00"
+   "title": "Smugglers \"paid off\" Nvidia inspector in scheme to allow $2.5 billion worth of chips to reach China, lawsuit claims",
+   "source": "CBS News",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43ZU1GdTVNdExZTjVDbkEycndxTEtJamR2T3l5UnhSNWY2V1VoTFdOZkdSMUhUaE1WbXo2b25SZlo2TWZMUlJxaEpKZDBFQzRNdThHLUFhYlRURldaRDIzTEo4VUhGZk4xR1lOWHFIMTg5NXJmOENVTXVmaW5HUQ?oc=5",
+   "published": "2026-12-30T19:42:39+00:00"
   },
   {
-   "title": "AM Markets: Nvidia's China channel, Naver deal blocked, and more (SPX)",
-   "source": "Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbkZDclZzd1ExQlhRb0lvbTEzLXhiQnpobEdyOWtVdnZHNXl2XzRTMjRtZzE3SmtKdDM1b2cwYjFqSFk1bS0yOXVaMWVCUzQyMnVDeEZwYmFKc2JtVjJURlh5Znk2MmVUVklGak5ianZ1b2xkcDFxdWdSbF94NTRCLTFDaWNURHBEcnNVeTYzbnZtcVp3TWprVTRnWTR1dk0?oc=5",
-   "published": "2026-12-30T11:05:28+00:00"
-  },
-  {
-   "title": "AM Markets: Nvidia's China channel, Naver deal blocked, and more",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ2tNMVJPMmZDWk9IbGxkdTRWbjdzdGVOTF9oY1NQaW5OMzRveGJSdmJyNnhVNW5jc2FkQTE5aEFVLU01cllvenpJdTNLbTM3dWU4bWxNUDQxVHZyaU5Ia0ZTWmNaU0NGSllZUjN5WEpaSUtiR3lyb2ZhUjhOLVYtc2kzQktrMDRWTFUyOUN5WjZDMnIzeWk0TFlNNWZLMWItdW1XT1V1b1pRVF9IWVg5cHVSU2I2NmdKWnpORTZ2Sk9MZw?oc=5",
-   "published": "2026-12-30T11:05:28+00:00"
+   "title": "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?",
+   "source": "The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOeHM1eHVKSjhpLWtFM1J4U1JYd2dSeXZZNGhOSUxoUDhXTHFMejFOTjkwbHlLTS1DYmlvZ2RrV0QxTTZ2NE5zN2UzdnAyNU5XMVJfZWZEdXY4N0p4MlFUTTkxaG11NFZRTjFWN3U2aEQ0SXFkZWV2YWVnSnZuNDVtVkcyV1lfdWZNSnpMUXVQMFNEVFYwUDFKdl9EYmNRU3BSNE15Sk5kbThOR2VkODBObFN6TEV1SnowNWJENE9XbkZqdXZEWWJz?oc=5",
+   "published": "2026-12-30T19:22:00+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-30T12:00:39+00:00",
+  "run_at": "2026-12-30T20:10:35+00:00",
   "session": {
-   "date": "2026-12-29",
-   "bar": "final"
+   "date": "2026-12-30",
+   "bar": "provisional"
   },
   "sources": {
    "calendar:CPI": {
@@ -1443,7 +1454,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-30T11:43:01+00:00"
+    "as_of": "2026-12-30T20:05:27+00:00"
    },
    "earnings:NVDA": {
     "ok": false,
@@ -1463,7 +1474,7 @@
    "fred:BAMLH0A0HYM2": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-28"
+    "as_of": "2026-12-29"
    },
    "fred:DGS3MO": {
     "ok": true,
@@ -1474,96 +1485,96 @@
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-30T11:46:00+00:00"
+    "as_of": "2026-12-30T20:03:21+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-30T11:47:00+00:00"
+    "as_of": "2026-12-30T20:06:11+00:00"
    },
    "news:NVDA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-30T11:53:48+00:00"
+    "as_of": "2026-12-30T20:07:42+00:00"
    },
    "news:SPCX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-30T11:29:24+00:00"
+    "as_of": "2026-12-30T20:00:02+00:00"
    },
    "news:TSLA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-30T11:08:30+00:00"
+    "as_of": "2026-12-30T19:52:15+00:00"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-29"
+    "bar": "provisional",
+    "as_of": "2026-12-30"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-29"
+    "bar": "provisional",
+    "as_of": "2026-12-30"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-30T12:00Z"
+    "as_of": "2026-12-30T20:10Z"
    },
    "yahoo:NVDA": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-29"
+    "bar": "provisional",
+    "as_of": "2026-12-30"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-29"
+    "bar": "provisional",
+    "as_of": "2026-12-30"
    },
    "yahoo:SPCX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-29"
+    "bar": "provisional",
+    "as_of": "2026-12-30"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-29"
+    "bar": "provisional",
+    "as_of": "2026-12-30"
    },
    "yahoo:TSLA": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-29"
+    "bar": "provisional",
+    "as_of": "2026-12-30"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "prior_close",
-    "as_of": "2026-12-29"
+    "bar": "provisional",
+    "as_of": "2026-12-30"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-29"
+    "bar": "provisional",
+    "as_of": "2026-12-30"
    },
    "yahoo:^VXN": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-29"
+    "bar": "provisional",
+    "as_of": "2026-12-30"
    }
   },
   "degraded": [
