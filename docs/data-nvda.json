@@ -1,22 +1,22 @@
 {
- "generated_at": "2026-12-31T12:00:34+00:00",
+ "generated_at": "2026-12-31T20:10:34+00:00",
  "rules_version": 4,
  "ticker": "NVDA",
  "asset": {
   "kind": "stock",
   "name": "Nvidia",
   "ipo": null,
-  "sessions": 1002,
+  "sessions": 1003,
   "too_young": false,
   "validated": true,
   "evidence": "tsla_framework"
  },
  "verdict": {
-  "label": "No edge either way",
-  "summary": "None of the scored NVDA conditions are present. Unlike the index funds, this page can't add \"any day is fine\": that logic was proven on diversified indexes, not single companies. Weights come from the TSLA-validated single-stock framework, applied provisionally to NVDA.",
-  "tone": "neutral",
-  "score": 0.0,
-  "score100": 50,
+  "label": "Mild tailwind - fine day to buy",
+  "summary": "A validated single-stock condition is in your favor on NVDA today. Nothing dramatic - and single-stock risk still dwarfs entry timing. Weights come from the TSLA-validated single-stock framework, applied provisionally to NVDA.",
+  "tone": "ok",
+  "score": 1.0,
+  "score100": 56,
   "weights_max": 4.5
  },
  "meter": {
@@ -26,13 +26,13 @@
  "signals": [
   {
    "name": "Short-term pullback (reversal)",
-   "value": "no pullback",
-   "score": 0.0,
+   "value": "3 down days",
+   "score": 1.0,
    "weight": 2.0,
-   "lean": "neutral",
-   "note": "No qualifying pullback. Scores after 3 straight down closes (+1.0) or a 12%+ five-session drop (+2.0) \u2014 thresholds from the TSLA validation (high-vol single name), applied here provisionally. The index's milder \u22123% band is not used.",
+   "lean": "good",
+   "note": "NVDA has closed down 3 straight sessions. Under the TSLA single-stock framework this earns +1.0 (provisional on NVDA): three down closes tended to bounce the next day on the calibrated name.",
    "viz": {
-    "pos": 100.0,
+    "pos": 70.6,
     "labels": [
      "\u221215% in 5d",
      "flat"
@@ -55,7 +55,7 @@
    "lean": "good",
    "note": "Realized volatility elevated vs NVDA's own past year. Only the top decile scores, but the direction of the evidence says turbulent tapes have been better entries.",
    "viz": {
-    "pos": 89.3,
+    "pos": 88.9,
     "labels": [
      "quiet year",
      "p90+ scores"
@@ -72,13 +72,13 @@
   },
   {
    "name": "Distance from 52-week high",
-   "value": "42.8%",
+   "value": "43.7%",
    "score": 0.0,
    "weight": 1.0,
    "lean": "good",
    "note": "A 35%+ drawdown - the deep-value zone. Validation showed +13pt over the next quarter on average, but the effect was era-fragile (t=1.1) and narrowly missed the scoring bar. Reads good; scores nothing.",
    "viz": {
-    "pos": 85.6,
+    "pos": 87.4,
     "labels": [
      "at the high",
      "\u221250%"
@@ -112,7 +112,7 @@
   },
   {
    "name": "Market backdrop (VIX & fear)",
-   "value": "VIX 16.8 (p39), F&G 44",
+   "value": "VIX 18.2 (p57), F&G 41",
    "score": 0,
    "weight": 0,
    "lean": "neutral",
@@ -128,22 +128,16 @@
   }
  ],
  "fund": {
-  "price": 136.67,
-  "as_of": "2026-12-30",
-  "bar": "final",
-  "day_change_pct": -2.46,
-  "sma50": 162.61,
-  "sma200": 197.43,
+  "price": 134.595,
+  "as_of": "2026-12-31",
+  "bar": "provisional",
+  "day_change_pct": -1.52,
+  "sma50": 160.98,
+  "sma200": 197.19,
   "high52w": 239.24,
   "high_label": "52-week high",
-  "drawdown_pct": 42.9,
+  "drawdown_pct": 43.7,
   "series": [
-   {
-    "d": "2026-04-15",
-    "c": 198.87,
-    "t": "neutral",
-    "s": 50
-   },
    {
     "d": "2026-04-16",
     "c": 198.35,
@@ -1217,15 +1211,16 @@
     "c": 136.67,
     "t": "neutral",
     "s": 50
+   },
+   {
+    "d": "2026-12-31",
+    "c": 134.595,
+    "t": "ok",
+    "s": 56
    }
   ]
  },
  "flips": [
-  {
-   "label": "Short-term pullback",
-   "direction": 1,
-   "text": "NVDA has fallen 2 straight sessions - one more down close = pullback signal (+6 pts)"
-  },
   {
    "label": "Top-decile volatility",
    "direction": 1,
@@ -1276,7 +1271,7 @@
   ]
  },
  "income": {
-  "ttm_yield_pct": 0.5561,
+  "ttm_yield_pct": 0.5647,
   "tbill_3mo": 4.47
  },
  "distributions": {
@@ -1360,13 +1355,13 @@
  },
  "underlying": {
   "symbol": "NVDA",
-  "price": 136.67,
-  "sma200": 197.43,
+  "price": 134.595,
+  "sma200": 197.19,
   "above_200d": false
  },
  "vol": {
   "index": "20d realized",
-  "level": 68.5
+  "level": 68.0
  },
  "fomc": {
   "next": "2027-01-27",
@@ -1384,61 +1379,61 @@
  },
  "backtest": {
   "start": "2023-01-03",
-  "end": "2026-12-30",
+  "end": "2026-12-31",
   "weekly_amount": 100.0,
   "dip_threshold_pct": 3.0,
   "invested": 20900.0,
-  "dca_value": 38144.82,
-  "dca_return_pct": 82.51,
-  "dip_value": 38035.13,
-  "dip_return_pct": 81.99,
+  "dca_value": 37565.68,
+  "dca_return_pct": 79.74,
+  "dip_value": 37457.66,
+  "dip_return_pct": 79.22,
   "dip_cash_uninvested": 0.0,
   "dip_buy_days": 181,
   "winner": "dca"
  },
  "headlines": [
   {
-   "title": "55 ETFs Add to NVIDIA (NVDA) on Dec. 29",
-   "source": "GuruFocus",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZEdLTlhYZzlGVENvcTlBMFFWS0pJMDUzT0ZmcEwtYmdSTThlYTNhTlhGMkpVUlpENzgzQ2wwem5hZV9OYU9OdUNoTFo4WEFxa1dFb3d4R3NWclJHbFRndG5wekNDWU44alVraFhSS0NDTDRVUHgzb2ZNWTgtVU5rMg?oc=5",
-   "published": "2026-12-31T11:54:53+00:00"
+   "title": "Jay Philbrick \u201925 selected for 2027 Marshall Scholarship",
+   "source": "Brown Daily Herald",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeWFlUld4dTJvUXlHaXJINE4tVEJLMGtuYXVDei1Sa3BsNGNOTXNKN0dyMXpDem9CcnRGMFJqTWVmd2FKOUt0VUFVdW03VmFQMWlKSWxKcGd0NC1DR1ktNmlxMU9JNlg0aXpKemNPUjk0SjdLekN2ODFRQnZobzZ1OFJ0OE5Pd2c1OWpUbGdBcm1HcU9lR3FMV0l2NTNBWEVPSXdJel9QNHo?oc=5",
+   "published": "2026-12-31T20:07:06+00:00"
   },
   {
-   "title": "How Artificial Intelligence Changes the Work of Software Engineers",
-   "source": "infoq.com",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORlRGZHBFRVBSRmtVOWRGdTZQdTllMVgwckhteUNkcTVVQldEVERrVDBkcXZaY2Vja2dtem9JUVRtUVlRbkZhOWJOWkJ4QzNqNXVTNUUxSHBONzlSZm4wZW9JSnlOZWxLc044RUJn?oc=5",
-   "published": "2026-12-31T11:53:15+00:00"
+   "title": "Data Center Space Race: Nvidia-Backed Starcloud Challenges Musk\u2019s SpaceX",
+   "source": "Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDhfMS1TcV9kSWlJUlhqX1hOZHNpRnM0VGZHcHl2dm9wam5tYWdkWS05anlxaG1fNzR5Y2Y1b2ZCRUxHZUswbGxvQU1Dd1l3REcxTUFCYmlHRTJoMDlCdUhPVTFVaWdjSXVPTXpCa3F2aWlERW9rOGZ6cnprQVFaU1BqRVJKbDIxd2w3bU9OcThOMEVCQ1IteXZiQktFaFJrT0VZUUJ3?oc=5",
+   "published": "2026-12-31T19:44:00+00:00"
   },
   {
-   "title": "Hyperscale Data unit gets Nvidia B300 server install at Michigan site",
-   "source": "StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeDl1VTJYVFZ4dFN5NldWeVFvazd2d0tTd25kSktxQXZacktpTnc1X0xEU1VTN2l5cURkVXNvTERhMmZXSWtOdHM4SC1TOVJGek0tZ0s0UTFZZGhjVHFfVDVrNS1JZVBtUHVQS1FvNVk5aVpHVnZ5d05udGN0YmxNX0xMNDFzZEhBcnRHZzdCVWFRMHJFV0YxQzZuTUdnZ1IyVHVoZVVtX3gwa3VKeEN1d1NEaUYteVNzR3ZFTDdjQ1g0NnlCeVpB?oc=5",
-   "published": "2026-12-31T11:46:13+00:00"
+   "title": "Starcloud, backed by Nvidia, gets FCC approval for orbital data centers (NVDA)",
+   "source": "Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUhybWRFaUlEMlhBcWg3ZDNiVV9fclFjSzB3WHQxa3RqRmtBd2RsNVVpWThXV0pncmNTTGM5X1dNRWRVVlY4UzdFcGhFVGw2UDhTei1VLW1Ec1gyVzA1NXRFNlhJeFRZYWpCX1ZmcG8zeFQ0ZDQ3QVJFU3J4UUFMSHZHTmk0U2w5TEdiR3Vza3hsdjFEVmpZSTlub1NtMnpaT3BuVVVwWjVVVW8?oc=5",
+   "published": "2026-12-31T19:37:07+00:00"
   },
   {
-   "title": "Hyperscale Data's Alliance Cloud Services Announces Existing Neocloud Customer Has Completed First Installation of NVIDIA B300 Servers at Michigan Data Center",
-   "source": "Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMmtGV0N1cGdpVzV3djJoQ0JxYWxoT0tIUVlzSEVjbG5HYkxMRWJMZzdkdzZ6eGtQdnJnWVY3bTBoQ3h0alEzOEpTMEdYN0xxYTFsOV9SNFN6LXVsQ0ZmRFBhUS1hV2cwclMwbi1CVUxRa05MYjRmWmFHdUJEaHhWWFNBUUNKX1h3TUFFMEFjZ2hDYXc?oc=5",
-   "published": "2026-12-31T11:45:00+00:00"
+   "title": "NVIDIA & D-Wave: 2 Explosive Tech Stocks to Buy in 2027",
+   "source": "Zacks Investment Research",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRDR2Zy1fUGIzM2k1ZTV3RllLdDRWTUNLUldFSnRhVTRvRFJId1ZPOTRwaTlabTlQd2FTYlRnSUtzUlgxVzRDWWZRUk1SVVBuNmMwZGJYNjZ4blRabnAwSEp4TnBFOUxpVFpOUFBFNHdnSGtReENadWxvQmxUZkRxWnZqeFJBYmlMVUNVaVd0blpxNklnZk9OSQ?oc=5",
+   "published": "2026-12-31T19:30:37+00:00"
   },
   {
-   "title": "NVIDIA Driver Issues: $3,000 RTX 6090 Claim, Hosts Say",
-   "source": "shattered.io",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT25lUjMtWV9sRGQ4OWU0d2p6dlNPdU82SExEV2RXaDVDUlJINFRPZV8yTk4zNXhBa2NoZ0ZvRHNBX2p6OXJWajJTVHJIVEtDZHQ3ZWdKSzNqcl9pUjRpQ2tnQlpHR3k5VldKbUtaaWpxWkxVNXFCenR6ZXBUaF80ZjA1bUNkdGUt?oc=5",
-   "published": "2026-12-31T11:40:48+00:00"
+   "title": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZFpSV3FoYkJXbE5wVktEMUVvN3RrZncwSnItOTVrS3JBc0p5WGE3VXlZVE5vdVFjSndzYm5LRzUtcnd0OGlFZDFXWXVXdUdPcjVOOTh3MnBFem1LSVV5RmxWZ0dKN3NRVkVlcm5XNUp2eVVZVWg3QnNKekJXQ2xtb28wUXVrSlRyZW5zR1ZvbXowelRhZVU4QnRCYWlqa2RaNWhnWlNIV05YeXpvWDNnYjFKQlZUcXRxWkNGX2RLTXRDamJTSGo3N3NZVUM3LVk3bFJjVg?oc=5",
+   "published": "2026-12-31T19:20:59+00:00"
   },
   {
-   "title": "Prediction: Nvidia Stock Will Be Worth This Much by Year-End 2027",
-   "source": "The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQ3lHM0M0TEJBQmd6cU9jc0lrVTJKZXBwRF82QU5JS1JsSE1OSnBiY1loYW9vQ0dLTXNzNFNhenZ5eHVLbkJtMjhSbDhSUmU3QU9QYjRYc3o0TGU5SGRsREVmOFR2QmZGNTVpRGhuVk9TRi1Ec0pwUWEtcS1Qdkc4dEdnT0ZTWTc2bW5GNWlTaklqNVBuODRCQnBEQjNPemNKSmZGTGhlakFUeDg?oc=5",
-   "published": "2026-12-31T11:30:01+00:00"
+   "title": "Nvidia-Backed Startup Wins FCC Approval for Orbital Data Centers",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMTl5cndna3BrdzNyaTN5S29LUGNRQ3V1dE55TS13YmhfckNDbWl3MGdoUHV5aExUZXVHX1hRU2hNX3V5VU5TWWFjQUlGR2NGS2kwOWJjRDZoeVhCRVhHTEpZUnFELWVtVzFNMHU4WVpUeVhCQmxjOWkxV093Smg5QU1EVU50Q2R3WmdhNWNMLVAzdHFhd1NQVDRHY1lxT2k3NGI1cVB2MTFXYms3bkJ1ckszMW13UQ?oc=5",
+   "published": "2026-12-31T19:17:04+00:00"
   }
  ],
  "health": {
-  "run_at": "2026-12-31T12:00:35+00:00",
+  "run_at": "2026-12-31T20:10:34+00:00",
   "session": {
-   "date": "2026-12-30",
-   "bar": "final"
+   "date": "2026-12-31",
+   "bar": "provisional"
   },
   "sources": {
    "calendar:CPI": {
@@ -1454,7 +1449,7 @@
    "cnn:fear_greed": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-31T11:41:01+00:00"
+    "as_of": "2026-12-31T20:06:33+00:00"
    },
    "earnings:NVDA": {
     "ok": false,
@@ -1474,7 +1469,7 @@
    "fred:BAMLH0A0HYM2": {
     "ok": true,
     "core": true,
-    "as_of": "2026-12-29"
+    "as_of": "2026-12-30"
    },
    "fred:DGS3MO": {
     "ok": true,
@@ -1485,96 +1480,96 @@
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-31T11:46:15+00:00"
+    "as_of": "2026-12-31T19:53:37+00:00"
    },
    "news:GPIX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-31T11:57:11+00:00"
+    "as_of": "2026-12-31T19:43:52+00:00"
    },
    "news:NVDA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-31T11:54:53+00:00"
+    "as_of": "2026-12-31T20:07:06+00:00"
    },
    "news:SPCX": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-31T11:55:13+00:00"
+    "as_of": "2026-12-31T20:08:33+00:00"
    },
    "news:TSLA": {
     "ok": true,
     "core": false,
     "items": 6,
-    "as_of": "2026-12-31T11:09:47+00:00"
+    "as_of": "2026-12-31T18:58:24+00:00"
    },
    "yahoo:GPIQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-30"
+    "bar": "provisional",
+    "as_of": "2026-12-31"
    },
    "yahoo:GPIX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-30"
+    "bar": "provisional",
+    "as_of": "2026-12-31"
    },
    "yahoo:KRW=X": {
     "ok": true,
     "core": false,
-    "as_of": "2026-12-31T12:00Z"
+    "as_of": "2026-12-31T20:10Z"
    },
    "yahoo:NVDA": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-30"
+    "bar": "provisional",
+    "as_of": "2026-12-31"
    },
    "yahoo:QQQ": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-30"
+    "bar": "provisional",
+    "as_of": "2026-12-31"
    },
    "yahoo:SPCX": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-30"
+    "bar": "provisional",
+    "as_of": "2026-12-31"
    },
    "yahoo:SPY": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-30"
+    "bar": "provisional",
+    "as_of": "2026-12-31"
    },
    "yahoo:TSLA": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-30"
+    "bar": "provisional",
+    "as_of": "2026-12-31"
    },
    "yahoo:^VIX": {
     "ok": true,
     "core": true,
-    "bar": "prior_close",
-    "as_of": "2026-12-30"
+    "bar": "provisional",
+    "as_of": "2026-12-31"
    },
    "yahoo:^VIX3M": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-30"
+    "bar": "provisional",
+    "as_of": "2026-12-31"
    },
    "yahoo:^VXN": {
     "ok": true,
     "core": true,
-    "bar": "final",
-    "as_of": "2026-12-30"
+    "bar": "provisional",
+    "as_of": "2026-12-31"
    }
   },
   "degraded": [
